@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T05:26:28.221160+00:00",
+  "updated_at": "2026-11-30T05:30:01.403834+00:00",
   "source": "google-news-rss-eu-filter",
   "window_days": 1095,
   "items": [
@@ -24,6 +24,17 @@
       "source": "EUR-Lex",
       "id": "bfc963d89535e524",
       "google_news_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzZwVW83cTBrNkVtZVlCS0FUNkZSVGhhclRtNEJLOENiRWlvRzJoOGhxVm9KMnBhSXZOR1hLUHRGRVl5QWJsMEFSeW5yVW5LODFHMjNURjdvSTBNUk1jQ1hnRURfZlY4NFE5aGJKaTNIZS0yMng3S0Y2aWM4UlVCRWI3czZWa2YyTEZnWGg1dHVUeTlMSFRzUU5oTUlONGhyUlFLdU02YndzWUZX?oc=5"
+    },
+    {
+      "date": "2026-09-07T07:00:00+00:00",
+      "title": "Genetically modified organisms (GMO) - EUR-Lex",
+      "type": "Automatisk oppdaget oppdatering",
+      "topic": "GMO/NGT",
+      "summary": " Genetically modified organisms (GMO) &nbsp;&nbsp; EUR-Lex ",
+      "url": "https://eur-lex.europa.eu/EN/legal-content/glossary/genetically-modified-organisms-gmo.html",
+      "source": "EUR-Lex",
+      "id": "1ddcaf7dd3e1240c",
+      "google_news_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRVVvajctdXRReVU2dEhwN3NlNjYwbW1SQWpuQkU1ZnNjaERPQUZNR1lCZFJwa2lFb21GMjFGSzJ3dExKdzgxY3cyanFNM1hFQlZ3bndqRzM3NGgxdlM5dEw2dkRrbEZpSEhOWTU0Z0RkVnRjd1R6OWI2Z2FBUzZVY0lxSS1GY2t1N05ONjJJUkRGbGFwT3c?oc=5"
     },
     {
       "date": "2026-08-31T07:00:00+00:00",
