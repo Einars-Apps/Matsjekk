@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-10-26",
+  "updated_at": "2026-11-30",
   "window_years": 3,
   "items": [
+    {
+      "date": "2026-11-25",
+      "title": "Kommisjonen fornyer godkjenningen av GM-soya MON 87769 (mat og fôr)",
+      "type": "Vedtak i kraft (import og foredling, ikke dyrking)",
+      "topic": "GMO/NGT",
+      "summary": "Kommisjonens gjennomføringsbeslutning (EU) 2026/2602 av 25. november 2026, publisert i EU-tidende 27. november 2026, fornyer tillatelsen til å omsette mat, fôr og andre produkter som inneholder, består av eller er produsert fra genmodifisert soya MON 87769 (unik identifikator MON-87769-7). Dyrking er ikke tillatt. Beslutningen gjelder i 10 år fra notifikasjonsdatoen. Merking av organismen skal være «soybean», og for visse merkekrav «with stearidonic acid». Det kreves overvåking etter omsetning for mat. EFSA konkluderte 19. januar 2026 med at fornyelsessøknaden ikke viste nye farer, endret eksponering eller vitenskapelig usikkerhet som endrer vurderingen fra 2014. Beslutningen navngir ingen matmerker og endrer ingen farge i appen.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2602",
+      "source": "EUR-Lex"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Europaparlamentet vedtar forhandlingsposisjon om genmodifiserte mikroorganismer",
+      "type": "Institusjonsvedtak (forhandlingsposisjon, ikke i kraft)",
+      "topic": "GMO/NGT",
+      "summary": "25. november 2026 vedtok Europaparlamentet endringer i første lesning til forslag om endring av direktiv 2001/18/EF og 2010/53/EU om omsetning av genmodifiserte mikroorganismer og prosessering av organer (COM(2025)1031, 2025/0405(COD)). Dette er en forhandlingsposisjon, ikke et ferdig vedtak. Den gjelder ikke NGT-forordningen (EU) 2026/1388, navngir ingen matmerker og endrer ingen farge i appen. Ingen gjennomføringsrettsakt under NGT-forordningen er vedtatt.",
+      "url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0396_en.pdf",
+      "source": "European Parliament"
+    },
     {
       "date": "2026-09-23",
       "title": "Kommisjonen godkjenner GM-soya GMB151 × DAS-44406-6 og MON 94313, og fornyer GM-mais MON 87460 (mat og fôr)",
@@ -32,9 +50,9 @@
     {
       "date": "2026-02-03",
       "title": "EFSA revurderer sikkerheten ved 3-NOP (Bovaer) for melkekyr",
-      "type": "Pågående risikovurdering (ikke vedtak)",
+      "type": "Pågående publisering (uttalelse ikke publisert)",
       "topic": "Bovaer",
-      "summary": "Etter danske rapporter om fordøyelses- og stoffskifteproblemer hos melkekyr fikk EFSA mandat fra Kommisjonen til å vurdere om godkjenningen av 3-NOP fortsatt oppfyller kravene til sikkerhet for målartene (EFSA-Q-2026-00024). EFSA samlet inn data 3.2.–10.4.2026. Uttalelsen var planlagt 30.6.2026, men er utsatt. Status er fortsatt pågående risikovurdering. Offisiell frist er 30. november 2026 (sjekket 26. oktober 2026). Godkjenningen gjelder fortsatt i mellomtiden.",
+      "summary": "Etter danske rapporter om fordøyelses- og stoffskifteproblemer hos melkekyr fikk EFSA mandat fra Kommisjonen til å vurdere om godkjenningen av 3-NOP fortsatt oppfyller kravene til sikkerhet for målartene (EFSA-Q-2026-00024). EFSA samlet inn data 3.2.–10.4.2026. Uttalelsen var planlagt 30.6.2026, men fristen ble utsatt til 30.11.2026. Lest 30.11.2026: Open EFSA viser status «Publishing» fra 25.11.2026, frist 30.11.2026, og «No Output has been formed yet». Ingen uttalelse er publisert. Godkjenningen gjelder fortsatt i mellomtiden, og ingen farge er endret.",
       "url": "https://open.efsa.europa.eu/questions/EFSA-Q-2026-00024",
       "source": "EFSA"
     },
