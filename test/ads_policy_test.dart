@@ -16,4 +16,13 @@ void main() {
     // flutter test does not pass --flavor, so the Play path is what we verify.
     expect(adsEnabled, isTrue);
   });
+
+  test('ad-free purchase is offered only where ads exist', () {
+    expect(adFreePurchaseOfferedFor(flavor: 'play'), isTrue);
+    expect(adFreePurchaseOfferedFor(flavor: null), isTrue);
+    expect(adFreePurchaseOfferedFor(flavor: 'huawei'), isFalse);
+    for (final f in ['play', 'huawei', null]) {
+      expect(adFreePurchaseOfferedFor(flavor: f), adsEnabledFor(flavor: f));
+    }
+  });
 }
