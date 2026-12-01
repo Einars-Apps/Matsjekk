@@ -1216,6 +1216,7 @@ class _ScannerScreenState extends State<ScannerScreen>
                   _visLandDialog();
                 },
               ),
+              if (adFreePurchaseOffered)
               ListTile(
                 leading: const Icon(Icons.block),
                 title: Text(purchaseMenuTitle(
@@ -2347,14 +2348,18 @@ class _ScannerScreenState extends State<ScannerScreen>
                       onAddManualItem: (item) =>
                           _handleManualListInput(activeList, item),
                       premiumActive: premiumActive,
-                      onRemoveAds: () => Navigator.push(
-                          context,
-                          MaterialPageRoute(
-                              builder: (_) => PremiumScreen(
-                                    innstillingerBox: innstillingerBox,
-                                    onPremiumChanged: (v) =>
-                                        setState(() => premiumActive = v),
-                                  ))),
+                      // No ad-free purchase on Huawei: null hides the
+                      // shopping list button and info bar.
+                      onRemoveAds: adFreePurchaseOffered
+                          ? () => Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                  builder: (_) => PremiumScreen(
+                                        innstillingerBox: innstillingerBox,
+                                        onPremiumChanged: (v) =>
+                                            setState(() => premiumActive = v),
+                                      )))
+                          : null,
                       adBanner: (!premiumActive &&
                               _listBannerLoaded &&
                               _listBannerAd != null)

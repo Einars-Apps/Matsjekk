@@ -1270,6 +1270,9 @@ class _HandlelisteOverlayState extends State<HandlelisteOverlay> {
                         foregroundColor: Colors.white,
                         automaticallyImplyLeading: false,
                         actions: [
+                          // Hidden when this build sells no ad-free
+                          // purchase (Huawei flavor): onRemoveAds is null.
+                          if (widget.onRemoveAds != null)
                           IconButton(
                               tooltip: widget.premiumActive
                                   ? 'Annonsefri er aktiv'
@@ -1294,7 +1297,7 @@ class _HandlelisteOverlayState extends State<HandlelisteOverlay> {
                               onPressed: widget.onClose)
                         ]),
                     // Info bar: "Fjern annonser for mer plass i handlelisten"
-                    if (!widget.premiumActive)
+                    if (!widget.premiumActive && widget.onRemoveAds != null)
                       GestureDetector(
                         onTap: widget.onRemoveAds,
                         child: Container(
