@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-02T05:33:42.209634+00:00",
+  "updated_at": "2026-12-03T05:34:16.753619+00:00",
   "source": "google-news-rss-eu-filter",
   "window_days": 1095,
   "items": [
     {
-      "date": "2026-12-01T17:40:56+00:00",
+      "date": "2026-12-02T13:56:04+00:00",
       "title": "Conference on Innovation and Resilience in the Agrifood Chain - Regulation on Plants Obtained by New Genomic Techniques. - food.ec.europa.eu",
       "type": "Automatisk oppdaget oppdatering",
       "topic": "GMO/NGT",
@@ -136,17 +136,6 @@
       "google_news_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tWHhlWkt3Y3JNRWh5X0lGOUlLc3FXZHBiVHpLNzlFNVN4LXFOaTFQUVBnMDFpa1Q0WGx1aTUwUE5ZU2dIQlZpY0U0ZTE5RDRSRE0yNW9OWE9QZ2JJRWlGeU1PV01TSVNoZ0FCU25pS0szTHNDOTRxSlR5SVA?oc=5"
     },
     {
-      "date": "2024-11-07T08:00:00+00:00",
-      "title": "Plants obtained by certain new genomic techniques and their food and feed – Amendments adopted by the Eu - EUR-Lex",
-      "type": "Automatisk oppdaget oppdatering",
-      "topic": "GMO/NGT",
-      "summary": " Plants obtained by certain new genomic techniques and their food and feed – Amendments adopted by the Eu &nbsp;&nbsp; EUR-Lex ",
-      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52024AP0067",
-      "source": "EUR-Lex",
-      "id": "b728d19d56a95238",
-      "google_news_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qeTFiV1E0Z0RjSVUzN0ZKR2ZZOTk4bXU4UEtTdG9kUEdyNV9ucGxTM0kyZzZQaThJODNzTUw1Q3NrNEQyMUxXbmxIek04cjBLYkJnMjJDQVhEREdvWDZWVlBnUy1mcU5hc0swNkM3SlJ6WEFWbGk1QzhlVk5DQQ?oc=5"
-    },
-    {
       "date": "2024-10-02T22:12:39+00:00",
       "title": "Approval of another insect/insect-derived food as a Novel Food - food.ec.europa.eu",
       "type": "Automatisk oppdaget oppdatering",
@@ -167,6 +156,17 @@
       "source": "food.ec.europa.eu",
       "id": "407ad03db6a92783",
       "google_news_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR2pBaEpCekhoVU1SanJYUWpGcjltazlZTmFCSWNsallOX0RzMURKVWdaNTROWGhYYnQxTDZwVG1IUlFWb21DeUJBSGJUYUZKMC12Vjhjc0NqV0V6WkVNcnJKcnZKX3p0cDUzbDR1UFJpa2tPSUlxczM1TF9JWmw4T0ZrSjFxb2RMYkJOaWE0RnhEUE1X?oc=5"
+    },
+    {
+      "date": "2024-08-08T15:53:53+00:00",
+      "title": "1 EN ANNEX ‘ANNEX Template cover letter accompanying an application for novel food EUROPEAN COMMISSION Directorate General Di - EUR-Lex",
+      "type": "Automatisk oppdaget oppdatering",
+      "topic": "Insektsmel",
+      "summary": " 1 EN ANNEX ‘ANNEX Template cover letter accompanying an application for novel food EUROPEAN COMMISSION Directorate General Di &nbsp;&nbsp; EUR-Lex ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZWNmdWhGeW9sbkNzY3hBZFV6SlYzQ2FWTFpKUzVpbDk1NERhRjNMajVCS05oeTFBcVRSdE9sWFR0cHRaSEJKRTZLbkRVSGVJWjlBak9EbE5VTVJsTUwzdmtSNjlUODAzbExsaDVXRmpfbjVqcUhwRWM0NExTdUxIb0dGYUZMMTJSN2pQaVBBcklPVy00bnNOWVo4b294Z1RmWGFnZFFQRklGai1Bd21kSW9R?oc=5",
+      "source": "EUR-Lex",
+      "id": "886ebc435756833d",
+      "google_news_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZWNmdWhGeW9sbkNzY3hBZFV6SlYzQ2FWTFpKUzVpbDk1NERhRjNMajVCS05oeTFBcVRSdE9sWFR0cHRaSEJKRTZLbkRVSGVJWjlBak9EbE5VTVJsTUwzdmtSNjlUODAzbExsaDVXRmpfbjVqcUhwRWM0NExTdUxIb0dGYUZMMTJSN2pQaVBBcklPVy00bnNOWVo4b294Z1RmWGFnZFFQRklGai1Bd21kSW9R?oc=5"
     },
     {
       "date": "2024-02-07T08:00:00+00:00",
