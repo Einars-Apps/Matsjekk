@@ -1,5 +1,10 @@
 name: Issue → direkte til dataset
 
+# Kjører bare når en vedlikeholder setter labelen create-data-pr.
+# Labelene submission og report starter ikke denne jobben, og
+# auto-moderate setter ikke create-data-pr på offentlige skjema
+# (submitted_from: "public-form").
+
 on:
   issues:
     types: [labeled]

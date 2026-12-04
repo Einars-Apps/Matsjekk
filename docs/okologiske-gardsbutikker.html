@@ -53,19 +53,28 @@
     .result-map-btn{padding:6px 10px;border:1px solid #d7dee7;border-radius:8px;background:#fff;color:#123;text-decoration:none;font-size:.84rem}
     .result-map-btn:hover{background:#f4f8fb}
     .content-grid{display:flex;gap:12px;align-items:flex-start}
-    .side-rail{flex:0 0 280px;display:flex;flex-direction:column;gap:10px}
+    .side-rail{flex:0 0 340px;display:flex;flex-direction:column;gap:10px}
     .ad-slot{min-height:160px;border:1px dashed #c8d3df;border-radius:10px;background:#f8fbff;padding:12px;color:#4c5b6a;font-size:.9rem}
     .ad-slot strong{display:block;margin-bottom:6px;color:#213}
-    .feedback-panel{border:1px solid #dbe4ef;border-radius:10px;background:#fff;padding:10px}
+    .feedback-panel{position:relative;border:1px solid #dbe4ef;border-radius:10px;background:#fff;padding:10px}
     .feedback-panel h3{margin:0 0 8px;font-size:1rem;color:#16283a}
     .feedback-panel p{margin:0 0 8px;font-size:.85rem;color:#4d5c6a;line-height:1.4}
     .feedback-field{display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
     .feedback-field label{font-size:.82rem;color:#2f3f50}
-    .feedback-field input,.feedback-field textarea{border:1px solid #ccd8e6;border-radius:8px;padding:8px;font:inherit}
+    .feedback-field input,.feedback-field textarea{width:100%;box-sizing:border-box;border:1px solid #ccd8e6;border-radius:8px;padding:8px;font:inherit}
     .feedback-field textarea{min-height:76px;resize:vertical}
+    .feedback-note{margin:-2px 0 8px;font-size:.75rem;color:#6b7c8d;line-height:1.35}
+    .feedback-check{display:flex;gap:8px;align-items:flex-start;font-size:.82rem;color:#2f3f50;margin:4px 0 8px}
+    .feedback-check input{margin-top:2px}
     .feedback-btn{width:100%;padding:8px 10px;border:1px solid #c6d6e8;border-radius:8px;background:#f4f9ff;color:#14324b;cursor:pointer;font-weight:600}
     .feedback-btn:hover{background:#e9f4ff}
+    .feedback-btn:disabled{opacity:.65;cursor:progress}
     .feedback-status{margin-top:8px;font-size:.82rem;color:#516274;line-height:1.35}
+    .feedback-status.is-ok{color:#146c2e;font-weight:600}
+    .feedback-status.is-err{color:#9b1c1c;font-weight:600}
+    .feedback-secondary{margin:8px 0 0;font-size:.78rem;line-height:1.35}
+    .feedback-secondary a{color:#1d4f91}
+    .hp-field{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
     .list{flex:1 1 auto;min-width:0;max-height:720px;overflow:auto;border:1px solid #e6e9ee;border-radius:12px;padding:10px;background:#fafbfc}
     .item{padding:10px 12px;border:1px solid #e6e9ee;border-radius:10px;background:#fff;margin-bottom:8px}
     .item:last-child{margin-bottom:0}
@@ -186,54 +195,110 @@
     <div class="content-grid">
       <div class="list" id="list"></div>
       <div class="side-rail">
-        <section class="feedback-panel" aria-labelledby="suggestionHeading">
+        <form id="suggestionForm" class="feedback-panel" aria-labelledby="suggestionHeading" autocomplete="off" novalidate>
           <h3 id="suggestionHeading">Foreslå nytt sted</h3>
           <p id="suggestionIntro">Mangler det en økologisk gårdsbutikk? Send inn navn, kommune og land til moderering.</p>
           <div class="feedback-field">
             <label for="suggestName" id="suggestNameLabel">Navn</label>
-            <input id="suggestName" type="text" placeholder="F.eks. Solheim gård" />
-          </div>
-          <div class="feedback-field">
-            <label for="suggestMunicipality" id="suggestMunicipalityLabel">Kommune</label>
-            <input id="suggestMunicipality" type="text" placeholder="F.eks. Asker" />
+            <input id="suggestName" name="name" type="text" placeholder="F.eks. Solheim gård" required />
           </div>
           <div class="feedback-field">
             <label for="suggestCountry" id="suggestCountryLabel">Land</label>
-            <input id="suggestCountry" type="text" placeholder="F.eks. Norway" />
+            <input id="suggestCountry" name="country" type="text" placeholder="F.eks. Norway" required />
+          </div>
+          <div class="feedback-field">
+            <label for="suggestRegion" id="suggestRegionLabel">Fylke/region</label>
+            <input id="suggestRegion" name="region" type="text" placeholder="F.eks. Akershus" />
+          </div>
+          <div class="feedback-field">
+            <label for="suggestMunicipality" id="suggestMunicipalityLabel">Kommune</label>
+            <input id="suggestMunicipality" name="municipality" type="text" placeholder="F.eks. Asker" />
           </div>
           <div class="feedback-field">
             <label for="suggestAddress" id="suggestAddressLabel">Adresse (anbefalt)</label>
-            <input id="suggestAddress" type="text" placeholder="F.eks. Gate 1, Poststed" />
+            <input id="suggestAddress" name="address" type="text" placeholder="F.eks. Gate 1, Poststed" />
           </div>
           <div class="feedback-field">
             <label for="suggestWebsite" id="suggestWebsiteLabel">Hjemmeside (anbefalt)</label>
-            <input id="suggestWebsite" type="url" placeholder="https://..." />
+            <input id="suggestWebsite" name="website" type="text" inputmode="url" placeholder="https://..." />
           </div>
-          <button id="submitSuggestionBtn" class="feedback-btn" type="button">Send forslag til moderering</button>
-          <div id="suggestionStatus" class="feedback-status" aria-live="polite"></div>
-        </section>
-        <section class="feedback-panel" aria-labelledby="reportHeading">
+          <div class="feedback-field">
+            <label for="suggestProducts" id="suggestProductsLabel">Hva selger de?</label>
+            <textarea id="suggestProducts" name="products" placeholder="F.eks. egg, ost, grønnsaker"></textarea>
+          </div>
+          <div class="feedback-field">
+            <label for="suggestEmail" id="suggestEmailLabel">E-post (valgfri)</label>
+            <input id="suggestEmail" name="email" type="text" inputmode="email" autocomplete="email" placeholder="deg@example.com" />
+          </div>
+          <p id="suggestEmailNote" class="feedback-note">Valgfri. Brukes bare hvis vi må spørre om noe. Innsendingen blir en offentlig GitHub-issue.</p>
+          <div class="hp-field" aria-hidden="true">
+            <label for="suggestHp">Company</label>
+            <input id="suggestHp" name="hp_field" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+          <label class="feedback-check">
+            <input id="suggestHumanCheck" name="humanCheck" type="checkbox" />
+            <span id="suggestHumanCheckLabel">Jeg bekrefter at jeg ikke er en robot</span>
+          </label>
+          <button id="submitSuggestionBtn" class="feedback-btn" type="submit">Send forslag til moderering</button>
+          <div id="suggestionStatus" class="feedback-status" role="status" aria-live="polite"></div>
+          <p class="feedback-secondary">
+            <a id="suggestionGithubLink" href="https://github.com/Einars-Apps/Matsjekk/issues/new?template=farmshop_suggestion.md&amp;labels=submission" target="_blank" rel="noopener">Har du GitHub-konto? Åpne issue der i stedet.</a>
+          </p>
+        </form>
+        <form id="reportForm" class="feedback-panel" aria-labelledby="reportHeading" autocomplete="off" novalidate>
           <h3 id="reportHeading">Rapporter feil oppføring</h3>
           <p id="reportIntro">Rapporter steder som ikke bør være listet. Endringer gjøres først etter manuell kontroll.</p>
           <div class="feedback-field">
             <label for="reportName" id="reportNameLabel">Stedsnavn</label>
-            <input id="reportName" type="text" placeholder="F.eks. Farm shop 12345" />
+            <input id="reportName" name="name" type="text" placeholder="F.eks. Farm shop 12345" required />
           </div>
           <div class="feedback-field">
-            <label for="reportReason" id="reportReasonLabel">Hva er feil?</label>
-            <textarea id="reportReason" placeholder="Kort begrunnelse"></textarea>
+            <label for="reportShopId" id="reportShopIdLabel">Oppføring-id (valgfri)</label>
+            <input id="reportShopId" name="shopId" type="text" placeholder="Fylles ut fra Rapporter på en butikk" />
+          </div>
+          <div class="feedback-field">
+            <label for="reportCountry" id="reportCountryLabel">Land (hvis kjent)</label>
+            <input id="reportCountry" name="country" type="text" placeholder="F.eks. Norge" />
+          </div>
+          <div class="feedback-field">
+            <label for="reportRegion" id="reportRegionLabel">Fylke/region (hvis kjent)</label>
+            <input id="reportRegion" name="region" type="text" placeholder="F.eks. Akershus" />
+          </div>
+          <div class="feedback-field">
+            <label for="reportMunicipality" id="reportMunicipalityLabel">Kommune (hvis kjent)</label>
+            <input id="reportMunicipality" name="municipality" type="text" placeholder="F.eks. Asker" />
           </div>
           <div class="feedback-field">
             <label for="reportAddress" id="reportAddressLabel">Adresse (hvis kjent)</label>
-            <input id="reportAddress" type="text" placeholder="F.eks. Gate 1, Poststed" />
+            <input id="reportAddress" name="address" type="text" placeholder="F.eks. Gate 1, Poststed" />
           </div>
           <div class="feedback-field">
             <label for="reportWebsite" id="reportWebsiteLabel">Hjemmeside (hvis kjent)</label>
-            <input id="reportWebsite" type="url" placeholder="https://..." />
+            <input id="reportWebsite" name="website" type="text" inputmode="url" placeholder="https://..." />
           </div>
-          <button id="submitReportBtn" class="feedback-btn" type="button">Send rapport til moderering</button>
-          <div id="reportStatus" class="feedback-status" aria-live="polite"></div>
-        </section>
+          <div class="feedback-field">
+            <label for="reportReason" id="reportReasonLabel">Hva er feil?</label>
+            <textarea id="reportReason" name="reason" placeholder="Kort begrunnelse" required></textarea>
+          </div>
+          <div class="feedback-field">
+            <label for="reportEmail" id="reportEmailLabel">E-post (valgfri)</label>
+            <input id="reportEmail" name="email" type="text" inputmode="email" autocomplete="email" placeholder="deg@example.com" />
+          </div>
+          <p id="reportEmailNote" class="feedback-note">Valgfri. Brukes bare hvis vi må spørre om noe. Innsendingen blir en offentlig GitHub-issue.</p>
+          <div class="hp-field" aria-hidden="true">
+            <label for="reportHp">Company</label>
+            <input id="reportHp" name="hp_field" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+          <label class="feedback-check">
+            <input id="reportHumanCheck" name="humanCheck" type="checkbox" />
+            <span id="reportHumanCheckLabel">Jeg bekrefter at jeg ikke er en robot</span>
+          </label>
+          <button id="submitReportBtn" class="feedback-btn" type="submit">Send rapport til moderering</button>
+          <div id="reportStatus" class="feedback-status" role="status" aria-live="polite"></div>
+          <p class="feedback-secondary">
+            <a id="reportGithubLink" href="https://github.com/Einars-Apps/Matsjekk/issues/new?template=farmshop_report.md&amp;labels=report" target="_blank" rel="noopener">Har du GitHub-konto? Åpne issue der i stedet.</a>
+          </p>
+        </form>
       </div>
     </div>
   </main>
@@ -299,6 +364,7 @@
   <script src="js/ads-loader.js"></script>
   <script src="js/analytics-loader.js"></script>
   <script src="consent.js"></script>
-  <script src="js/gardsbutikker.js?v=20260307b"></script>
+  <script src="js/farmshop-feedback-strings.js?v=20261204a"></script>
+  <script src="js/gardsbutikker.js?v=20261204a"></script>
 </body>
 </html>

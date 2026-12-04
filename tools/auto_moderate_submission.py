@@ -51,6 +51,20 @@ def http_head(url, timeout=8):
         return 0
 
 
+PUBLIC_FORM_MARKER = 'submitted_from: "public-form"'
+
+
+def is_public_form_submission(entry, body=''):
+    """Public form issues must be reviewed by hand. They must not auto-commit."""
+    source = str((entry or {}).get('submitted_from') or '').strip().lower()
+    if source == 'public-form':
+        return True
+    auto_process = str((entry or {}).get('auto_process') or '').strip().lower()
+    if auto_process in ('false', 'no', '0'):
+        return True
+    return PUBLIC_FORM_MARKER in (body or '')
+
+
 def extract_yaml_block(body):
     m = re.search(r'```yaml\s*(.*?)\s*```', body or '', re.S)
     if m:
@@ -305,6 +319,58 @@ def check_nominatim(entry):
         return None, f'Ikke funnet i Nominatim (kan mangle fra OSM — ikke avgjørende)'
 
 
+def hold_public_form(entry, number, token, repo, maintainer):
+    """Comment and stop. Do not add create-data-pr and do not approve."""
+    lines = [
+        '### 🤖 Matsjekk Moderasjonsbot',
+        '',
+        '## ⏸️ Offentlig skjema — ingen automatisk endring',
+        '',
+        'Denne saken kommer fra det offentlige skjemaet på matsjekk.com (`submitted_from: public-form`).',
+        'Den blir **ikke** lagt inn i datasettet og lager **ingen** commit til `main`.',
+        'Labelene `submission` og `report` starter ikke skriving til main for disse sakene.',
+        'Etter manuell gjennomgang kan en vedlikeholder sette `create-data-pr` hvis oppføringen skal inn.',
+        '',
+        f'**Navn:** {entry.get("name") or "?"}',
+        f'**Land:** {entry.get("country") or "?"}',
+        f'**Kommune/region:** {entry.get("municipality") or entry.get("region") or "?"}',
+        f'**Oppføring-id:** {entry.get("shop_id") or "—"}',
+    ]
+    comment_body = '\n'.join(lines)
+    print(comment_body)
+
+    if token and repo:
+        print('\nPoster kommentar på GitHub issue...')
+        post_github_comment(repo, number, comment_body, token)
+        print('Legger til label: needs-manual-review (ikke create-data-pr)')
+        add_github_label(repo, number, 'needs-manual-review', token)
+        assign_url = f'https://api.github.com/repos/{repo}/issues/{number}/assignees'
+        assign_payload = json.dumps({'assignees': [maintainer]}).encode()
+        assign_req = urllib.request.Request(
+            assign_url, data=assign_payload, method='POST',
+            headers={
+                'Authorization': f'Bearer {token}',
+                'Accept': 'application/vnd.github+json',
+                'Content-Type': 'application/json',
+                'X-GitHub-Api-Version': '2022-11-28',
+            }
+        )
+        try:
+            with urllib.request.urlopen(assign_req, timeout=10):
+                print(f'  Tildelt @{maintainer}')
+        except Exception as e:
+            print(f'  Advarsel: kunne ikke tildele: {e}')
+    else:
+        print('\n(Ingen GH_TOKEN/GITHUB_REPO — kjører kun lokalt)')
+
+    gh_output = os.environ.get('GITHUB_OUTPUT', '')
+    if gh_output:
+        with open(gh_output, 'a') as f:
+            f.write('approved=false\n')
+            f.write('public_form=true\n')
+    return 0
+
+
 # ── main ──────────────────────────────────────────────────────────────────────
 
 def main():
@@ -331,6 +397,10 @@ def main():
         entry = {}
 
     print(f'  Felter: {list(entry.keys())}')
+
+    if is_public_form_submission(entry, body):
+        print('  Offentlig skjema — hopper over auto-godkjenning og commit til main')
+        return hold_public_form(entry, number, token, repo, maintainer)
 
     results = []
     approved = True

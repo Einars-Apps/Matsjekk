@@ -1,5 +1,8 @@
 name: Auto-label submissions and reports
 
+# Setter bare label. Denne jobben committer ikke, og den pusher ikke til main.
+# submission/report alene skal ikke skrive datasettet. Se auto-moderate-submission.yml.
+
 on:
   issues:
     types: [opened]
