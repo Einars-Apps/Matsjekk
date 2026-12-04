@@ -1,5 +1,9 @@
 name: Auto-moderation av innsendte forslag
 
+# Offentlige skjema (submitted_from: "public-form") skal ikke skrives til main.
+# Labelene submission og report alene er ikke nok til å committe slike saker.
+# Commit-stegene under er sperret selv om skriptet skulle sette approved=true.
+
 on:
   issues:
     types: [opened, labeled]
@@ -43,14 +47,16 @@ jobs:
         run: python tools/auto_moderate_submission.py
 
       - name: Auto-add approved shop to dataset
-        if: steps.moderate.outputs.approved == 'true'
+        if: >-
+          ${{ steps.moderate.outputs.approved == 'true' && !contains(github.event.issue.body, 'submitted_from: "public-form"') }}
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: python tools/auto_add_shop.py
 
       - name: Commit and push dataset update
-        if: steps.moderate.outputs.approved == 'true'
+        if: >-
+          ${{ steps.moderate.outputs.approved == 'true' && !contains(github.event.issue.body, 'submitted_from: "public-form"') }}
         run: |
           git config user.email "matsjekk-bot@noreply.github.com"
           git config user.name "Matsjekk Bot"
@@ -59,7 +65,8 @@ jobs:
           git push
 
       - name: Close issue with success comment
-        if: steps.moderate.outputs.approved == 'true'
+        if: >-
+          ${{ steps.moderate.outputs.approved == 'true' && !contains(github.event.issue.body, 'submitted_from: "public-form"') }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

@@ -9,3 +9,4 @@ These rules apply to farm shops and immigrant shops.
 5. Keep source links in the record when available for traceability.
 6. Obvious errors (for example dead links, clear spam, duplicates) may be marked for expedited review, but still remain pending until a moderator approves.
 7. Record moderation decision and rationale in the issue thread for auditability.
+8. Issues from the public farm-shop form are marked `submitted_from: "public-form"` and labeled `submission` or `report`. Those labels must not commit to `main`. Add `create-data-pr` only after a person has reviewed the issue.

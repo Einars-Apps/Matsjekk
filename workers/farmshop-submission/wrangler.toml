@@ -1,0 +1,13 @@
+name = "matsjekk-farmshop-submission"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+workers_dev = true
+
+# GITHUB_TOKEN is a Worker secret, not a var.
+# Set it with: npx wrangler secret put GITHUB_TOKEN
+# Do not commit the token. Do not set SUBMISSION_DRY_RUN in production.
+
+[vars]
+ALLOWED_ORIGINS = "https://matsjekk.com,https://www.matsjekk.com,https://einars-apps.github.io"
+GITHUB_REPO = "Einars-Apps/Matsjekk"
+MAX_SUBMISSIONS_PER_HOUR = "5"

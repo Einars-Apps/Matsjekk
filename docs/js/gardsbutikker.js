@@ -1950,6 +1950,11 @@
       quickReportDefaultReason: 'ดูเหมือนไม่ใช่ร้านฟาร์มจริง',
     },
   };
+  const feedbackStrings = (typeof window !== 'undefined' && window.MAT_SJEKK_FEEDBACK_STRINGS) || {};
+  Object.entries(feedbackStrings).forEach(([code, extra]) => {
+    if (!extra || typeof extra !== 'object' || !PAGE_TRANSLATIONS[code]) return;
+    Object.assign(PAGE_TRANSLATIONS[code], extra);
+  });
   if (pageConfig.translationOverrides && typeof pageConfig.translationOverrides === 'object') {
     Object.entries(pageConfig.translationOverrides).forEach(([code, overrides]) => {
       if (!overrides || typeof overrides !== 'object') return;
@@ -2025,6 +2030,39 @@
     } catch (_) {
       // history.replaceState may be unavailable in some embeddings.
     }
+  }
+
+  function applyFeedbackCopy() {
+    const text = (id, key) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = translate(key);
+    };
+    const placeholder = (id, key) => {
+      const el = document.getElementById(id);
+      if (el) el.placeholder = translate(key);
+    };
+    text('suggestRegionLabel', 'suggestRegionLabel');
+    placeholder('suggestRegion', 'suggestRegionPlaceholder');
+    text('suggestProductsLabel', 'suggestProductsLabel');
+    placeholder('suggestProducts', 'suggestProductsPlaceholder');
+    text('suggestEmailLabel', 'suggestEmailLabel');
+    placeholder('suggestEmail', 'suggestEmailPlaceholder');
+    text('suggestEmailNote', 'emailPrivacyNote');
+    text('suggestHumanCheckLabel', 'humanCheckLabel');
+    text('suggestionGithubLink', 'suggestionGithubLink');
+    text('reportCountryLabel', 'reportCountryLabel');
+    placeholder('reportCountry', 'reportCountryPlaceholder');
+    text('reportRegionLabel', 'reportRegionLabel');
+    placeholder('reportRegion', 'reportRegionPlaceholder');
+    text('reportMunicipalityLabel', 'reportMunicipalityLabel');
+    placeholder('reportMunicipality', 'reportMunicipalityPlaceholder');
+    text('reportEmailLabel', 'reportEmailLabel');
+    placeholder('reportEmail', 'reportEmailPlaceholder');
+    text('reportEmailNote', 'emailPrivacyNote');
+    text('reportShopIdLabel', 'reportShopIdLabel');
+    placeholder('reportShopId', 'reportShopIdPlaceholder');
+    text('reportHumanCheckLabel', 'humanCheckLabel');
+    text('reportGithubLink', 'reportGithubLink');
   }
 
   function applyPageLanguage(languageCode) {
@@ -2110,6 +2148,7 @@
     if (reportAddressEl) reportAddressEl.placeholder = translate('reportAddressPlaceholder');
     if (reportWebsiteEl) reportWebsiteEl.placeholder = translate('reportWebsitePlaceholder');
     if (submitReportBtn) submitReportBtn.textContent = translate('submitReportBtn');
+    applyFeedbackCopy();
 
     const homeLinkEl = document.getElementById('homeLink');
     const newsLinkEl = document.getElementById('newsLink');
@@ -3933,37 +3972,44 @@
     return `${GITHUB_ISSUE_BASE_URL}?${params.toString()}`;
   }
 
-  function openModerationIssue(url) {
-    window.open(url, '_blank', 'noopener');
-  }
-
-  function createSuggestionIssueUrl(name, municipality, country, address, website) {
+  function createSuggestionIssueUrl(name, municipality, country, address, website, extra = {}) {
     const issueTitle = `[Suggestion] ${name}`;
     const yamlBody = [
       '```yaml',
       `name: ${yamlQuoted(name)}`,
       `country: ${yamlQuoted(country)}`,
+      `region: ${yamlQuoted(extra.region || '')}`,
       `municipality: ${yamlQuoted(municipality)}`,
       `address: ${yamlQuoted(address || '')}`,
       `website: ${yamlQuoted(website || '')}`,
+      `products: ${yamlQuoted(extra.products || '')}`,
+      `contact_email: ${yamlQuoted(extra.email || '')}`,
+      'submitted_from: "public-form"',
+      'auto_process: "false"',
       'notes: "Submitted from gardsbutikker page"',
       '```',
       '',
-      'Verification links (optional):',
-      '- '
+      'Please review this listing before any change is merged.',
     ].join('\n');
     return buildIssueUrl('farmshop_suggestion.md', issueTitle, yamlBody);
   }
 
-  function createReportIssueUrl(placeName, reason, selectedCountryCode, address, website) {
+  function createReportIssueUrl(placeName, reason, selectedCountryCode, address, website, extra = {}) {
     const issueTitle = `[Report] ${placeName}`;
     const yamlBody = [
       '```yaml',
       `name: ${yamlQuoted(placeName)}`,
+      `country: ${yamlQuoted(extra.country || '')}`,
       `country_code: ${yamlQuoted(selectedCountryCode || '')}`,
+      `region: ${yamlQuoted(extra.region || '')}`,
+      `municipality: ${yamlQuoted(extra.municipality || '')}`,
       `reason: ${yamlQuoted(reason)}`,
       `address: ${yamlQuoted(address || '')}`,
       `website: ${yamlQuoted(website || '')}`,
+      `contact_email: ${yamlQuoted(extra.email || '')}`,
+      `shop_id: ${yamlQuoted(extra.shopId || '')}`,
+      'submitted_from: "public-form"',
+      'auto_process: "false"',
       '```',
       '',
       'Please review this listing before any change is merged.',
@@ -4053,7 +4099,7 @@
           ${websiteBtn}
           <a class="item-link" href="${mapsUrl}" target="_blank" rel="noopener">🗺 Kart</a>
           <a class="item-link" href="${searchUrl}" target="_blank" rel="noopener">🔍 Google</a>
-          <button class="item-link report-entry-btn" type="button" data-shop-name="${escapeHtml(shop.name)}">${escapeHtml(translate('quickReportBtn'))}</button>
+          <button class="item-link report-entry-btn" type="button" data-shop-name="${escapeHtml(shop.name)}" data-shop-id="${escapeHtml(shop.id == null ? '' : String(shop.id))}" data-shop-country="${escapeHtml(shop.country || '')}" data-shop-region="${escapeHtml(shop.region || '')}" data-shop-municipality="${escapeHtml(shop.municipality || '')}" data-shop-address="${escapeHtml(shop.address || '')}" data-shop-website="${escapeHtml(shop.website && !isFallbackWebsite(shop.website) ? shop.website : '')}">${escapeHtml(translate('quickReportBtn'))}</button>
         </div>
       `;
       listEl.appendChild(div);
@@ -5314,52 +5360,251 @@ out center tags 150;
       if (!target.classList.contains('report-entry-btn')) return;
       const placeName = target.dataset.shopName || '';
       if (reportNameEl) reportNameEl.value = placeName;
+      const assignIfPresent = (id, value) => {
+        const el = document.getElementById(id);
+        if (el && value) el.value = value;
+      };
+      const shopIdEl = document.getElementById('reportShopId');
+      if (shopIdEl) shopIdEl.value = target.dataset.shopId || '';
+      assignIfPresent('reportCountry', target.dataset.shopCountry || '');
+      assignIfPresent('reportRegion', target.dataset.shopRegion || '');
+      assignIfPresent('reportMunicipality', target.dataset.shopMunicipality || '');
+      assignIfPresent('reportAddress', target.dataset.shopAddress || '');
+      assignIfPresent('reportWebsite', target.dataset.shopWebsite || '');
       if (reportReasonEl && !reportReasonEl.value.trim()) {
         reportReasonEl.value = translate('quickReportDefaultReason');
       }
-      if (reportStatusEl) reportStatusEl.textContent = '';
+      if (reportStatusEl) {
+        reportStatusEl.textContent = '';
+        reportStatusEl.classList.remove('is-ok', 'is-err');
+      }
       reportNameEl?.focus();
       reportNameEl?.scrollIntoView({ behavior: 'smooth', block: 'center' });
     });
   }
 
-  if (submitSuggestionBtn) {
-    submitSuggestionBtn.addEventListener('click', () => {
-      // Auto-fill country from main dropdown if user left it blank
-      if (suggestCountryEl && !suggestCountryEl.value.trim()) {
-        const code = resolveCountryCode(countrySelect.value);
-        const name = code ? countryNameByCode(code) : '';
-        if (name) suggestCountryEl.value = name;
+  function farmshopSubmissionEndpoint() {
+    const configured = (pageConfig.farmshopSubmissionUrl || '').toString().trim();
+    if (configured) return configured;
+    const host = window.location.hostname;
+    if (host === 'localhost' || host === '127.0.0.1') {
+      const protocol = window.location.protocol === 'https:' ? 'https:' : 'http:';
+      return `${protocol}//${host}:8787/`;
+    }
+    return 'https://matsjekk-farmshop-submission.matsjekk-apps.workers.dev/';
+  }
+
+  function submissionPageId() {
+    const path = (window.location.pathname || '').toLowerCase();
+    return path.includes('okologiske') ? 'okologiske-gardsbutikker' : 'gardsbutikker';
+  }
+
+  function fieldValue(id) {
+    return (document.getElementById(id)?.value || '').trim();
+  }
+
+  function emailLooksValid(value) {
+    if (!value) return true;
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+  }
+
+  function setFeedbackStatus(el, key, tone) {
+    if (!el) return;
+    el.classList.remove('is-ok', 'is-err');
+    if (tone) el.classList.add(tone);
+    el.textContent = key ? translate(key) : '';
+  }
+
+  function blankFromFilter(inputId, selectEl) {
+    const input = document.getElementById(inputId);
+    if (!input || input.value.trim() || !selectEl?.value) return;
+    input.value = selectedText(selectEl);
+  }
+
+  async function postFarmshopSubmission(payload, statusEl, button, keys) {
+    setFeedbackStatus(statusEl, keys.sending, '');
+    if (button) button.disabled = true;
+    try {
+      const response = await fetch(farmshopSubmissionEndpoint(), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      let data = {};
+      try { data = await response.json(); } catch (_) { data = {}; }
+      if (response.ok && data.ok) {
+        setFeedbackStatus(statusEl, keys.success, 'is-ok');
+        return true;
       }
-      const name = (suggestNameEl?.value || '').trim();
-      const municipality = (suggestMunicipalityEl?.value || '').trim();
-      const country = (suggestCountryEl?.value || '').trim();
-      const address = (suggestAddressEl?.value || '').trim();
-      const website = (suggestWebsiteEl?.value || '').trim();
-      if (!name || !municipality || !country) {
-        if (suggestionStatusEl) suggestionStatusEl.textContent = translate('suggestionMissingFields');
-        return;
+      const code = data.code || '';
+      if (response.status === 429 || code === 'rate_limit') {
+        setFeedbackStatus(statusEl, keys.rateLimit, 'is-err');
+      } else if (code === 'invalid_email') {
+        setFeedbackStatus(statusEl, keys.invalidEmail, 'is-err');
+      } else if (response.status === 400) {
+        setFeedbackStatus(statusEl, keys.invalid, 'is-err');
+      } else {
+        setFeedbackStatus(statusEl, keys.error, 'is-err');
       }
-      if (suggestionStatusEl) suggestionStatusEl.textContent = translate('suggestionOpeningIssue');
-      const url = createSuggestionIssueUrl(name, municipality, country, address, website);
-      openModerationIssue(url);
+      return false;
+    } catch (_) {
+      setFeedbackStatus(statusEl, keys.error, 'is-err');
+      return false;
+    } finally {
+      if (button) button.disabled = false;
+    }
+  }
+
+  function clearFields(ids) {
+    ids.forEach((id) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      if (el.type === 'checkbox') el.checked = false;
+      else el.value = '';
     });
   }
 
-  if (submitReportBtn) {
-    submitReportBtn.addEventListener('click', () => {
-      const placeName = (reportNameEl?.value || '').trim();
-      const reason = (reportReasonEl?.value || '').trim();
-      const address = (reportAddressEl?.value || '').trim();
-      const website = (reportWebsiteEl?.value || '').trim();
-      if (!placeName || !reason) {
-        if (reportStatusEl) reportStatusEl.textContent = translate('reportMissingFields');
+  const suggestionForm = document.getElementById('suggestionForm');
+  if (suggestionForm) {
+    suggestionForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (suggestCountryEl && !suggestCountryEl.value.trim()) syncSuggestCountry();
+      blankFromFilter('suggestRegion', regionSelect);
+      blankFromFilter('suggestMunicipality', muniSelect);
+      const name = fieldValue('suggestName');
+      const municipality = fieldValue('suggestMunicipality');
+      const region = fieldValue('suggestRegion');
+      const country = fieldValue('suggestCountry');
+      const email = fieldValue('suggestEmail');
+      if (!name || !country || (!municipality && !region)) {
+        setFeedbackStatus(suggestionStatusEl, 'suggestionInvalid', 'is-err');
         return;
       }
-      if (reportStatusEl) reportStatusEl.textContent = translate('reportOpeningIssue');
+      if (!emailLooksValid(email)) {
+        setFeedbackStatus(suggestionStatusEl, 'suggestionInvalidEmail', 'is-err');
+        return;
+      }
+      if (!document.getElementById('suggestHumanCheck')?.checked) {
+        setFeedbackStatus(suggestionStatusEl, 'humanCheckMissing', 'is-err');
+        return;
+      }
+      const ok = await postFarmshopSubmission({
+        kind: 'suggestion',
+        name,
+        country,
+        region,
+        municipality,
+        address: fieldValue('suggestAddress'),
+        website: fieldValue('suggestWebsite'),
+        products: fieldValue('suggestProducts'),
+        email,
+        page: submissionPageId(),
+        humanCheck: true,
+        hp_field: fieldValue('suggestHp'),
+      }, suggestionStatusEl, submitSuggestionBtn, {
+        sending: 'suggestionSending',
+        success: 'suggestionSuccess',
+        error: 'suggestionError',
+        invalid: 'suggestionInvalid',
+        rateLimit: 'suggestionRateLimit',
+        invalidEmail: 'suggestionInvalidEmail',
+      });
+      if (ok) {
+        clearFields([
+          'suggestName', 'suggestRegion', 'suggestMunicipality', 'suggestAddress',
+          'suggestWebsite', 'suggestProducts', 'suggestEmail', 'suggestHp', 'suggestHumanCheck',
+        ]);
+      }
+    });
+  }
+
+  const suggestionGithubLink = document.getElementById('suggestionGithubLink');
+  if (suggestionGithubLink) {
+    suggestionGithubLink.addEventListener('click', () => {
+      suggestionGithubLink.href = createSuggestionIssueUrl(
+        fieldValue('suggestName') || 'Nytt gårdsutsalg',
+        fieldValue('suggestMunicipality'),
+        fieldValue('suggestCountry'),
+        fieldValue('suggestAddress'),
+        fieldValue('suggestWebsite'),
+        {
+          region: fieldValue('suggestRegion'),
+          products: fieldValue('suggestProducts'),
+          email: fieldValue('suggestEmail'),
+        },
+      );
+    });
+  }
+
+  const reportForm = document.getElementById('reportForm');
+  if (reportForm) {
+    reportForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const placeName = fieldValue('reportName');
+      const reason = fieldValue('reportReason');
+      const email = fieldValue('reportEmail');
+      if (!placeName || !reason) {
+        setFeedbackStatus(reportStatusEl, 'reportInvalid', 'is-err');
+        return;
+      }
+      if (!emailLooksValid(email)) {
+        setFeedbackStatus(reportStatusEl, 'reportInvalidEmail', 'is-err');
+        return;
+      }
+      if (!document.getElementById('reportHumanCheck')?.checked) {
+        setFeedbackStatus(reportStatusEl, 'humanCheckMissing', 'is-err');
+        return;
+      }
       const countryCode = resolveCountryCode(countrySelect?.value || '');
-      const url = createReportIssueUrl(placeName, reason, countryCode, address, website);
-      openModerationIssue(url);
+      const ok = await postFarmshopSubmission({
+        kind: 'report',
+        name: placeName,
+        country: fieldValue('reportCountry'),
+        region: fieldValue('reportRegion'),
+        municipality: fieldValue('reportMunicipality'),
+        address: fieldValue('reportAddress'),
+        website: fieldValue('reportWebsite'),
+        reason,
+        email,
+        shopId: fieldValue('reportShopId'),
+        page: submissionPageId(),
+        humanCheck: true,
+        hp_field: fieldValue('reportHp'),
+      }, reportStatusEl, submitReportBtn, {
+        sending: 'reportSending',
+        success: 'reportSuccess',
+        error: 'reportError',
+        invalid: 'reportInvalid',
+        rateLimit: 'reportRateLimit',
+        invalidEmail: 'reportInvalidEmail',
+      });
+      if (ok) {
+        clearFields([
+          'reportName', 'reportShopId', 'reportCountry', 'reportRegion', 'reportMunicipality',
+          'reportAddress', 'reportWebsite', 'reportReason', 'reportEmail', 'reportHp', 'reportHumanCheck',
+        ]);
+      }
+    });
+  }
+
+  const reportGithubLink = document.getElementById('reportGithubLink');
+  if (reportGithubLink) {
+    reportGithubLink.addEventListener('click', () => {
+      const countryCode = resolveCountryCode(countrySelect?.value || '');
+      reportGithubLink.href = createReportIssueUrl(
+        fieldValue('reportName') || 'Feil oppføring',
+        fieldValue('reportReason'),
+        countryCode,
+        fieldValue('reportAddress'),
+        fieldValue('reportWebsite'),
+        {
+          country: fieldValue('reportCountry'),
+          region: fieldValue('reportRegion'),
+          municipality: fieldValue('reportMunicipality'),
+          email: fieldValue('reportEmail'),
+          shopId: fieldValue('reportShopId'),
+        },
+      );
     });
   }
 
