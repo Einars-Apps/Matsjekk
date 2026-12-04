@@ -202,6 +202,8 @@ NORWAY_NAME_OVERRIDES = {
     'vinnulstad gard': {'municipality': 'Asker', 'region': 'Akershus'},
     'wettre bryggeri': {'municipality': 'Asker', 'region': 'Akershus'},
     'wettre bryggeri as': {'municipality': 'Asker', 'region': 'Akershus'},
+    'på engen gårdsbutikk': {'municipality': 'Asker', 'region': 'Akershus'},
+    'pa engen gardsbutikk': {'municipality': 'Asker', 'region': 'Akershus'},
 }
 
 NORWAY_ASKER_ALLOWED_NAMES = {
@@ -232,6 +234,8 @@ NORWAY_ASKER_ALLOWED_NAMES = {
     'vinnulstad gard',
     'wettre bryggeri',
     'wettre bryggeri as',
+    'på engen gårdsbutikk',
+    'pa engen gardsbutikk',
 }
 
 NORWAY_MANUAL_SEEDS = [
@@ -494,6 +498,19 @@ NORWAY_MANUAL_SEEDS = [
         'lon': 10.4261885,
         'address': None,
         'source': 'https://www.google.com/maps/place/Vinnulstad+G%C3%A5rd/',
+    },
+    {
+        'id': 'manual_asker_pa_engen_gardsbutikk',
+        'name': 'På Engen Gårdsbutikk',
+        'country': 'Norway',
+        'region': 'Akershus',
+        'municipality': 'Asker',
+        'products': ['Kjøtt'],
+        'website': None,
+        'lat': 59.7366155,
+        'lon': 10.4018364,
+        'address': 'Liverudveien 4, 3440 Røyken',
+        'source': 'https://www.shops1000.com/NO/R%C3%B8yken/100905675485559/P%C3%A5-Engen-g%C3%A5rd',
     },
 ]
 
