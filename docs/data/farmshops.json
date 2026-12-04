@@ -858756,5 +858756,20 @@
     "lat": 49.5190933,
     "lon": 6.0984462,
     "address": null
+  },
+  {
+    "id": "manual_asker_pa_engen_gardsbutikk",
+    "name": "På Engen Gårdsbutikk",
+    "country": "Norway",
+    "region": "Akershus",
+    "municipality": "Asker",
+    "products": [
+      "Kjøtt"
+    ],
+    "website": null,
+    "lat": 59.7366155,
+    "lon": 10.4018364,
+    "address": "Liverudveien 4, 3440 Røyken",
+    "source": "https://www.shops1000.com/NO/R%C3%B8yken/100905675485559/P%C3%A5-Engen-g%C3%A5rd"
   }
 ]
