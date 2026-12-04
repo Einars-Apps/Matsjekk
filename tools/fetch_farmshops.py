@@ -11,6 +11,7 @@ Resilience features:
 - fallback to last successful country slice from existing output
 - optional country subset via FARMSHOP_COUNTRIES env (codes or names, comma separated)
 """
+import importlib.util
 import json
 import os
 import random
@@ -94,6 +95,26 @@ def _build_session():
 
 
 SESSION = _build_session()
+
+
+def _load_farmshop_quality():
+    path = Path(__file__).resolve().parent / 'farmshop_quality.py'
+    spec = importlib.util.spec_from_file_location('farmshop_quality', path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+_quality = _load_farmshop_quality()
+clean_shop_record = _quality.clean_shop_record
+merge_cross_source = _quality.merge_cross_source
+prepare_norway_items = _quality.prepare_norway_items
+osm_closure_reason = _quality.osm_closure_reason
+source_record_closure_reason = _quality.source_record_closure_reason
+repair_shop_coordinates = _quality.repair_shop_coordinates
+kartverket_geocode = _quality.kartverket_geocode
+is_excluded_source = _quality.is_excluded_source
+reset_quality_report = _quality.reset_report
 
 
 def _reset_fetch_runtime_state():
@@ -729,10 +750,18 @@ def load_archive_items_by_code():
     return grouped
 
 
+def _prepare_archived_items(code, items):
+    cleaned = [clean_shop_record(item) for item in items if isinstance(item, dict)]
+    if code == 'NO':
+        cleaned = [item for item in cleaned if not is_excluded_source(item)]
+        return merge_cross_source(cleaned)[:MAX_ARCHIVE_ITEMS_PER_COUNTRY]
+    return dedupe(cleaned)[:MAX_ARCHIVE_ITEMS_PER_COUNTRY]
+
+
 def save_archive_items_by_code(grouped):
     ARCHIVE_FILE.parent.mkdir(parents=True, exist_ok=True)
     serializable = {
-        code: dedupe(items)[:MAX_ARCHIVE_ITEMS_PER_COUNTRY]
+        code: _prepare_archived_items(code, items)
         for code, items in grouped.items()
         if code in COUNTRY_NAME_BY_CODE and isinstance(items, list)
     }
@@ -760,7 +789,10 @@ def extract_elem(e):
         if named_hints:
             name = named_hints[0]
 
-    return {
+    phone = tags.get('phone') or tags.get('contact:phone') or tags.get('contact:mobile')
+    description = tags.get('description')
+    opening_hours = tags.get('opening_hours')
+    item = {
         'id': e.get('id'),
         'name': name,
         'country': tags.get('addr:country') or None,
@@ -772,6 +804,17 @@ def extract_elem(e):
         'lon': lon,
         'address': tags.get('addr:street') or None,
     }
+    if isinstance(phone, str) and phone.strip():
+        item['phone'] = phone.strip()
+    if isinstance(description, str) and description.strip():
+        item['description'] = description.strip()
+    if isinstance(opening_hours, str) and opening_hours.strip():
+        item['openingHours'] = opening_hours.strip()
+    closure = osm_closure_reason(tags)
+    if closure:
+        item['permanently_closed'] = True
+        item['closure_reason'] = closure
+    return item
 
 
 def _post_overpass(endpoint, query):
@@ -1070,6 +1113,9 @@ def _apply_norway_municipality_policy(current_items, previous_items, archive_ite
     merged = dedupe(current + locked_seed_items + NORWAY_MANUAL_SEEDS)
     merged = _normalize_norway_municipalities(merged)
     merged = _apply_norway_name_overrides(merged)
+    merged = _cleanup_norway_noise(merged)
+    geocoder = None if os.getenv('FARMSHOP_SKIP_GEOCODE') == '1' else kartverket_geocode
+    merged = prepare_norway_items(merged, geocoder=geocoder)
     return _cleanup_norway_noise(merged)
 
 
@@ -1259,8 +1305,8 @@ def fetch_lokalmat_producers():
         municipality = (visiting_address.get('postalPlace') or '').strip() or None
         county = _extract_county_name(list_record.get('county'))
         slug = (list_record.get('slug') or map_record.get('slug') or '').strip()
-
-        merged.append({
+        phone = list_record.get('phoneNumber') or map_record.get('phoneNumber')
+        item = {
             'id': f'lokalmat_{producer_id}',
             'name': name,
             'country': 'Norway',
@@ -1272,7 +1318,14 @@ def fetch_lokalmat_producers():
             'lon': _to_float_or_none(longitude),
             'address': address,
             'source': f'https://www.lokalmat.no/produsenter/{slug}/' if slug else None,
-        })
+        }
+        if isinstance(phone, str) and phone.strip():
+            item['phone'] = phone.strip()
+        closure = source_record_closure_reason(list_record, 'Lokalmat')
+        if closure:
+            item['permanently_closed'] = True
+            item['closure_reason'] = closure
+        merged.append(item)
 
     print(f'Fetched {len(merged)} Lokalmat producers with coordinates')
     return merged
@@ -1315,7 +1368,8 @@ def fetch_hanen_gardsbutikker():
         post_url = (row.get('post_url') or '').strip().strip('/')
         source_url = f'https://www.hanen.no/bedrift/{post_url}/' if post_url else None
 
-        items.append({
+        phone = row.get('phone')
+        item = {
             'id': f'hanen_{row.get("id")}',
             'name': name,
             'country': 'Norway',
@@ -1327,7 +1381,16 @@ def fetch_hanen_gardsbutikker():
             'lon': lon,
             'address': (row.get('shipping_street') or '').strip() or None,
             'source': source_url,
-        })
+        }
+        if isinstance(phone, str) and phone.strip():
+            item['phone'] = phone.strip()
+        closure = source_record_closure_reason(row, 'Hanen')
+        if closure:
+            item['permanently_closed'] = True
+            item['closure_reason'] = closure
+        if os.getenv('FARMSHOP_SKIP_GEOCODE') != '1':
+            item = repair_shop_coordinates(item, geocoder=kartverket_geocode)
+        items.append(item)
 
     print(f'Fetched {len(items)} Hanen gardsbutikker with coordinates')
     return items
@@ -1451,6 +1514,7 @@ def main():
 
         time.sleep(1.2 + random.uniform(0.0, 0.6))
 
+    all_items = [clean_shop_record(item) for item in all_items]
     all_items = dedupe(all_items)
     print('Fetched', len(all_items), 'items')
     if preserved_countries:

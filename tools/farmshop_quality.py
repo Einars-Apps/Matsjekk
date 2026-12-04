@@ -1,0 +1,982 @@
+"""Cross-source matching, text repair and closure handling for farm shops.
+
+Norway is collected from manual seeds, Hanen, Lokalmat and OpenStreetMap.
+Those feeds often describe the same shop. Matching is conservative: the
+normalized name must agree, and the shops must be near each other or share
+a specific address, phone or website. Farms with similar names that sit
+kilometres apart stay separate.
+
+Source priority for conflicting text is seed, then Hanen, then Lokalmat,
+then OSM. Hanen coordinates are the exception: the feed has swapped and
+placeholder positions, so a usable Lokalmat or OSM coordinate wins.
+"""
+import html
+import math
+import os
+import re
+from urllib.parse import urlparse
+
+import requests
+
+# Name + distance. Address, phone and website may extend this, but never past
+# the hard cap. Two farms a few kilometres apart are left alone.
+MERGE_CLOSE_METRES = 300
+MERGE_MAX_METRES = 2000
+
+# æ/ø/å fold to e/o/a so "Kjærland" and the OSM spelling "Kjerland" agree.
+_FOLD = str.maketrans({
+    'æ': 'e', 'ø': 'o', 'å': 'a',
+    'Æ': 'e', 'Ø': 'o', 'Å': 'a',
+})
+_NAME_SUFFIXES = {
+    'as', 'asa', 'gardsbutikk', 'gardsutsalg', 'gardsutsal', 'gardbutikk', 'gard', 'gaard',
+}
+# Bytes 0x80-0x9F decoded as Windows-1252 become punctuation such as ellipsis,
+# not Latin-1 controls. "GÃ…RD" in the file is often G + Ã + U+2026.
+_CP1252_MARKS = (
+    '\u20ac\u201a\u0192\u201e\u2026\u2020\u2021\u02c6\u2030\u0160\u2039\u0152'
+    '\u017d\u2018\u2019\u201c\u201d\u2013\u2014\u02dc\u2122\u0161\u203a\u0153\u017e\u0178'
+)
+_MOJIBAKE = re.compile(
+    r'(?:Ã|Â)(?:[\u0080-\u00ff]|[' + _CP1252_MARKS + r'])|â€.|ï¿½'
+)
+_CONTROL = re.compile(r'[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]')
+_GENERIC_HOSTS = {
+    'facebook.com', 'fb.com', 'instagram.com', 'google.com', 'google.no',
+    'goo.gl', 'maps.google.com', 'linktr.ee', 'youtube.com', 'youtu.be',
+    'shops1000.com', 'lokalmat.no', 'hanen.no', 'openstreetmap.org',
+    'twitter.com', 'x.com', 'tiktok.com',
+}
+_TEXT_FIELDS = ('name', 'address', 'description', 'municipality', 'region', 'website')
+_SOURCE_PRIORITY = {'seed': 0, 'hanen': 1, 'lokalmat': 2, 'osm': 3, 'other': 4}
+# Hanen pins are less trustworthy than Lokalmat and OSM when both exist.
+_COORD_PRIORITY = {'seed': 0, 'lokalmat': 1, 'osm': 2, 'hanen': 3, 'other': 4}
+_CLOSED_STATUS = {'closed', 'inactive', 'rejected', 'archived', 'deleted', 'permanently_closed'}
+
+# Lokalmat has repeated this Bærum point on producers whose addresses are elsewhere.
+LOKALMAT_DEFAULT_LAT = 59.8939224
+LOKALMAT_DEFAULT_LON = 10.7149058
+
+# Gardvegen 30, 6450 Hjelset. Kartverket representasjonspunkt, checked 2026-12-04.
+# https://ws.geonorge.no/adresser/v1/sok?sok=Gardvegen%2030%2C%20Hjelset
+# The Lokalmat API coordinate (61.121, 10.453) is not this address. OSM node
+# 14111616645 sits on the Kartverket point, and https://reinagard.no/ describes
+# the gårdsutsalg at Hjelset.
+NORWAY_COORDINATE_OVERRIDES = {
+    'lokalmat_11863': {'lat': 62.7806277872117, 'lon': 7.489477617897127},
+}
+
+# Confirmed not farm shops, or not open. The nightly fetch would otherwise
+# import them again. Each id is cited in the pull request.
+NORWAY_EXCLUDED_SOURCE_IDS = {
+    '14093764801',  # Johny's Pies, https://johnyspies.no/
+    '14101855902',  # Littbonde nettbutikk, https://littbonde.no/
+    '14197280386',  # Matauk, town shop in Voss, https://mataukvoss.no/
+    '14188647100',  # Grevskapet mosteri is not built yet, https://grevskapet.no/
+    'lokalmat_12010',  # Bakeriet AS
+    'lokalmat_12494',  # Kaffeakademiet
+}
+
+# Shops checked against a primary source and, where they have a street
+# address, against Kartverket. OSM and Hanen ids are reused so the nightly
+# fetch merges with the live record instead of inserting a second row.
+VERIFIED_NEW_SHOPS = [
+    {
+        'id': 14070744101,
+        'name': 'Egeland Familiegård',
+        'country': 'Norway',
+        'region': None,
+        'municipality': 'Kvinesdal',
+        'products': [],
+        'website': 'https://norskegarder.no/egeland-familiegard',
+        'lat': 58.3017381,
+        'lon': 6.9477527,
+        'address': 'Egelandsletta 23',
+        'phone': '+47 992 77 923',
+        'source': 'https://www.openstreetmap.org/node/14070744101',
+    },
+    {
+        'id': 14019555980,
+        'name': 'Grimset Gård',
+        'country': 'Norway',
+        'region': None,
+        'municipality': 'Løten',
+        'products': [],
+        'website': 'https://www.grimset.no/',
+        'lat': 60.7986593,
+        'lon': 11.262329,
+        'address': 'Kongsvegen 736',
+        'source': 'https://www.openstreetmap.org/node/14019555980',
+    },
+    {
+        'id': 14082016270,
+        'name': 'Gårdsbutikk Fokhol',
+        'country': 'Norway',
+        'region': None,
+        'municipality': 'Stange',
+        'products': [],
+        'website': None,
+        'lat': 60.7230497,
+        'lon': 11.1544065,
+        'address': 'Fokholgutua 216',
+        'openingHours': 'Mo-Su 09:00-20:00',
+        'source': 'https://www.openstreetmap.org/node/14082016270',
+    },
+    {
+        'id': 14084416353,
+        'name': 'Ilåven',
+        'country': 'Norway',
+        'region': None,
+        'municipality': 'Kongsberg',
+        'products': [],
+        'website': None,
+        'lat': 59.6067144,
+        'lon': 9.7298449,
+        'address': 'Landeveien 6',
+        'phone': '+47 902 24 904',
+        'openingHours': 'Th 12:00-17:00; Fr 12:00-18:00; Sa 15:00-18:00',
+        'source': 'https://www.openstreetmap.org/node/14084416353',
+    },
+    {
+        'id': 1546906289,
+        'name': 'Kristins Gårdsutsalg',
+        'country': 'Norway',
+        'region': None,
+        'municipality': None,
+        'products': [],
+        'website': None,
+        'lat': 58.1675523,
+        'lon': 7.5564809,
+        'address': None,
+        'source': 'https://www.openstreetmap.org/way/1546906289',
+    },
+    {
+        'id': 1546906296,
+        'name': 'Kristins Gårdsutsalg',
+        'country': 'Norway',
+        'region': None,
+        'municipality': None,
+        'products': [],
+        'website': None,
+        'lat': 58.1674687,
+        'lon': 7.5562136,
+        'address': None,
+        'source': 'https://www.openstreetmap.org/way/1546906296',
+    },
+    {
+        'id': 6341734271,
+        'name': 'Ullandhaug gårdsbutikk',
+        'country': 'Norway',
+        'region': 'Rogaland',
+        'municipality': 'Stavanger',
+        'products': [],
+        'website': 'https://www.ullandhauggardsbutikk.no/',
+        'lat': 58.9712684,
+        'lon': 5.7391782,
+        'address': 'Verksgata 13',
+        'phone': '+47 908 13 588',
+        'openingHours': 'Mo-Fr 10:00-18:00, Sa 10:00-17:00',
+        'source': 'https://www.openstreetmap.org/node/6341734271',
+    },
+    {
+        'id': 'manual_ullandhaug_gardsbutikk_ullandhaugveien',
+        'name': 'Ullandhaug gårdsbutikk',
+        'country': 'Norway',
+        'region': 'Rogaland',
+        'municipality': 'Stavanger',
+        'products': [],
+        'website': 'https://www.ullandhauggardsbutikk.no/',
+        'lat': 58.94217,
+        'lon': 5.70035,
+        'address': 'Ullandhaugveien 150',
+        'phone': '+47 908 18 036',
+        'openingHours': 'Mo-Fr 10:00-17:00; Sa 10:00-16:00',
+        'source': 'https://www.ullandhauggardsbutikk.no/',
+    },
+    {
+        'id': 6346766473,
+        'name': 'Gardsbutikken & gartneriet',
+        'country': 'Norway',
+        'region': None,
+        'municipality': 'Aurland',
+        'products': [],
+        'website': 'https://www.sjh.vgs.no/',
+        'lat': 60.9036411,
+        'lon': 7.2003773,
+        'address': None,
+        'source': 'https://www.openstreetmap.org/node/6346766473',
+    },
+    {
+        'id': 14070450577,
+        'name': 'Hjelmark Gård - Jordbær og ved',
+        'country': 'Norway',
+        'region': None,
+        'municipality': None,
+        'products': [],
+        'website': None,
+        'lat': 59.5545654,
+        'lon': 11.2460586,
+        'address': None,
+        'source': 'https://www.openstreetmap.org/node/14070450577',
+    },
+    {
+        'id': 'hanen_4390',
+        'name': 'Spireriet',
+        'country': 'Norway',
+        'region': 'Vestfold',
+        'municipality': 'Larvik',
+        'products': [],
+        'website': 'https://www.facebook.com/profile.php?id=61586120230478',
+        'lat': 59.042701,
+        'lon': 10.125665,
+        'address': 'Østbyveien 144',
+        'phone': '48118149',
+        'source': 'https://www.hanen.no/bedrift/spireriet/',
+    },
+    {
+        'id': 'hanen_4413',
+        'name': 'Jåbekk Gård AS',
+        'country': 'Norway',
+        'region': None,
+        'municipality': 'Mandal',
+        'products': [],
+        'website': 'https://jabekk.no',
+        'lat': 58.03173587586031,
+        'lon': 7.509313016854909,
+        'address': 'Tregdeveien 58',
+        'phone': '95188328',
+        'source': 'https://www.hanen.no/bedrift/jaabekk-gaard-as/',
+    },
+    {
+        'id': 'hanen_4457',
+        'name': 'Vang Gård Gårdsutsalg',
+        'country': 'Norway',
+        'region': 'Oppland',
+        'municipality': 'Skreia',
+        'products': [],
+        'website': 'https://nordrevang.no',
+        'lat': 60.645889,
+        'lon': 10.997833,
+        'address': 'Totenvegen 1293',
+        'phone': '90049069',
+        'source': 'https://www.hanen.no/bedrift/vang-gaard-gaardsutsalg/',
+    },
+    {
+        'id': 14308813035,
+        'name': 'Eplehagen Havna',
+        'country': 'Norway',
+        'region': None,
+        'municipality': 'Hvaler',
+        'products': [],
+        'website': 'https://www.eplehagenhavna.no',
+        'lat': 59.0783873,
+        'lon': 10.9018707,
+        'address': 'Havna 31',
+        'openingHours': 'Sa-Su 12:00-15:00',
+        'source': 'https://www.openstreetmap.org/node/14308813035',
+    },
+    {
+        'id': 14111616645,
+        'name': 'Reina Fruktgård',
+        'country': 'Norway',
+        'region': None,
+        'municipality': 'Molde',
+        'products': [],
+        'website': 'https://reinagard.no/',
+        'lat': 62.780696,
+        'lon': 7.4893525,
+        'address': 'Gardvegen 30',
+        'phone': '+47 971 80 405',
+        'openingHours': 'Mo-Sa 10:00-18:00',
+        'source': 'https://www.openstreetmap.org/node/14111616645',
+    },
+]
+
+_report = {
+    'merges': [],
+    'unrepaired_text': [],
+    'unrepaired_coordinates': [],
+    'removed_closed': [],
+    'closure_conflicts': [],
+}
+_geocode_cache = {}
+
+
+def reset_report():
+    for rows in _report.values():
+        rows.clear()
+
+
+def quality_report():
+    return _report
+
+
+def clean_text(value):
+    """Repair text we can prove is encoding damage. Leave the rest untouched."""
+    if not isinstance(value, str):
+        return value
+    # Mojibake repair has to run before NBSP is folded to a normal space.
+    # U+00A0 is the second byte of characters such as "à" when UTF-8 was read as Latin-1.
+    text = html.unescape(html.unescape(value))
+    if not _has_bad_encoding(text):
+        text = _normalize_whitespace(text)
+        return text
+    repaired = _repair_mojibake(text)
+    if repaired is None:
+        return text
+    if _has_bad_encoding(repaired):
+        return _normalize_whitespace(text)
+    return _normalize_whitespace(repaired)
+
+
+def _normalize_whitespace(text):
+    text = text.replace('\u00a0', ' ').replace('\u00ad', '')
+    text = text.replace('\u200b', '').replace('\u200c', '').replace('\u200d', '').replace('\ufeff', '')
+    text = text.replace('\r\n', ' ').replace('\r', ' ').replace('\n', ' ').replace('\t', ' ')
+    text = _CONTROL.sub('', text)
+    text = re.sub(r'(?<=\w)`(?=\w)', "'", text)
+    return re.sub(r'[ ]+', ' ', text).strip()
+
+
+def clean_shop_record(item):
+    if not isinstance(item, dict):
+        return item
+    cleaned = dict(item)
+    ident = cleaned.get('id')
+    for field in _TEXT_FIELDS:
+        raw = cleaned.get(field)
+        if not isinstance(raw, str) or not raw:
+            continue
+        fixed = clean_text(raw)
+        if fixed != raw and _has_bad_encoding(raw) and _has_bad_encoding(fixed):
+            _report['unrepaired_text'].append({'id': ident, 'field': field, 'value': raw})
+            continue
+        if _has_bad_encoding(fixed):
+            _report['unrepaired_text'].append({'id': ident, 'field': field, 'value': raw})
+            continue
+        cleaned[field] = fixed
+    products = cleaned.get('products')
+    if isinstance(products, list):
+        fixed_products = []
+        for product in products:
+            if not isinstance(product, str):
+                fixed_products.append(product)
+                continue
+            fixed = clean_text(product)
+            if _has_bad_encoding(fixed):
+                _report['unrepaired_text'].append({'id': ident, 'field': 'products', 'value': product})
+                fixed_products.append(product)
+            else:
+                fixed_products.append(fixed)
+        cleaned['products'] = fixed_products
+    return cleaned
+
+
+def match_name(value):
+    text = clean_text(value or '').lower().translate(_FOLD)
+    text = re.sub(r'\ba\s*/\s*s\b', 'as', text)
+    text = text.replace('&', ' og ')
+    text = re.sub(r'[^a-z0-9]+', ' ', text)
+    tokens = [token for token in text.split() if token]
+    while tokens and tokens[-1] in _NAME_SUFFIXES:
+        tokens.pop()
+    return ' '.join(tokens)
+
+
+def match_address(value):
+    text = clean_text(value or '').lower().translate(_FOLD)
+    if not text:
+        return ''
+    text = re.sub(r'\b\d{4}\b', ' ', text)
+    text = re.sub(r'veien\b', 'vegen', text)
+    text = re.sub(r'\bvn\b', 'vegen', text)
+    text = re.sub(r'[^a-z0-9]+', ' ', text)
+    tokens = [token for token in text.split() if token and token not in {'norge', 'norway'}]
+    if not any(any(char.isdigit() for char in token) for token in tokens):
+        return ''
+    normalized = ' '.join(tokens)
+    if len(normalized) < 6:
+        return ''
+    return normalized
+
+
+def match_phone(value):
+    digits = re.sub(r'\D', '', value or '')
+    if digits.startswith('0047'):
+        digits = digits[4:]
+    elif digits.startswith('47') and len(digits) > 8:
+        digits = digits[2:]
+    if len(digits) < 8:
+        return ''
+    return digits[-8:]
+
+
+def match_domain(value):
+    raw = (value or '').strip()
+    if not raw:
+        return ''
+    try:
+        host = urlparse(raw if '://' in raw else f'https://{raw}').hostname or ''
+    except ValueError:
+        return ''
+    host = host.lower()
+    if host.startswith('www.'):
+        host = host[4:]
+    if not host or host in _GENERIC_HOSTS or any(host.endswith('.' + generic) for generic in _GENERIC_HOSTS):
+        return ''
+    return host
+
+
+def shop_source_kind(item):
+    ident = str((item or {}).get('id') or '')
+    if ident.startswith('manual_'):
+        return 'seed'
+    if ident.startswith('hanen_'):
+        return 'hanen'
+    if ident.startswith('lokalmat_'):
+        return 'lokalmat'
+    source = ((item or {}).get('source') or '').lower()
+    if 'hanen.no' in source and not ident.isdigit():
+        return 'hanen'
+    if 'lokalmat.no' in source and not ident.isdigit():
+        return 'lokalmat'
+    if ident.isdigit() or 'openstreetmap.org' in source:
+        return 'osm'
+    return 'other'
+
+
+def osm_closure_reason(tags):
+    """Return a short reason when an OSM element is permanently closed."""
+    if not isinstance(tags, dict):
+        return None
+    for key, value in tags.items():
+        lowered = str(key).lower()
+        if lowered.startswith(('disused:', 'abandoned:', 'was:', 'razed:')):
+            return f'OSM {key}={value}'
+        if lowered in {'disused', 'abandoned', 'razed'} and str(value).strip().lower() in {'yes', 'true', '1'}:
+            return f'OSM {key}={value}'
+    hours = str(tags.get('opening_hours') or '').strip().lower()
+    if hours in {'closed', 'off'}:
+        return f'OSM opening_hours={tags.get("opening_hours")}'
+    return None
+
+
+def source_record_closure_reason(record, source_name):
+    """Honour a closure flag when the upstream record actually has one."""
+    if not isinstance(record, dict):
+        return None
+    status = str(record.get('status') or '').strip().lower()
+    if status in _CLOSED_STATUS:
+        return f'{source_name} status={record.get("status")}'
+    for key in ('permanently_closed', 'is_closed', 'closed'):
+        if key in record and str(record.get(key)).strip().lower() in {'1', 'true', 'yes', 'closed'}:
+            return f'{source_name} {key}={record.get(key)}'
+    if 'active' in record and str(record.get('active')).strip().lower() in {'0', 'false', 'no'}:
+        return f'{source_name} active={record.get("active")}'
+    return None
+
+
+def pick_address_hit(query, hits, place_hint=None):
+    """Choose one Kartverket hit when the street and house number agree."""
+    query_tokens = _address_tokens(query)
+    numbers = [token for token in query_tokens if token.isdigit()]
+    streets = [token for token in query_tokens if not token.isdigit()]
+    if not numbers or not streets:
+        return None
+    matched = []
+    for hit in hits or []:
+        tokens = _address_tokens(hit.get('adressetekst') or '')
+        if not all(number in tokens for number in numbers):
+            continue
+        if not all(street in tokens for street in streets):
+            continue
+        matched.append(hit)
+    if place_hint:
+        hint = _fold(place_hint)
+        hinted = [
+            hit for hit in matched
+            if _fold(hit.get('poststed')) == hint or _fold(hit.get('kommunenavn')) == hint
+        ]
+        if len(hinted) == 1:
+            return hinted[0]
+        if len(hinted) > 1:
+            return None
+    if len(matched) == 1:
+        return matched[0]
+    return None
+
+
+def kartverket_geocode(address, place_hint=None):
+    """Return (lat, lon) from the official address search, or None."""
+    query = (address or '').strip()
+    if not query or os.getenv('FARMSHOP_SKIP_GEOCODE') == '1':
+        return None
+    cache_key = (query.lower(), _fold(place_hint or ''))
+    if cache_key in _geocode_cache:
+        return _geocode_cache[cache_key]
+    search = query if not place_hint else f'{query}, {place_hint}'
+    try:
+        response = requests.get(
+            'https://ws.geonorge.no/adresser/v1/sok',
+            params={'sok': search, 'fuzzy': 'false', 'treffPerSide': 8},
+            timeout=20,
+            headers={'User-Agent': 'matsjekk-farmshops/1.0'},
+        )
+        response.raise_for_status()
+        payload = response.json()
+    except (requests.RequestException, ValueError):
+        _geocode_cache[cache_key] = None
+        return None
+    hits = []
+    for row in payload.get('adresser') or []:
+        if not isinstance(row, dict):
+            continue
+        point = row.get('representasjonspunkt') or {}
+        lat = _to_float(point.get('lat'))
+        lon = _to_float(point.get('lon'))
+        if lat is None or lon is None:
+            continue
+        hits.append({
+            'adressetekst': row.get('adressetekst') or '',
+            'postnummer': str(row.get('postnummer') or ''),
+            'poststed': row.get('poststed') or '',
+            'kommunenavn': row.get('kommunenavn') or '',
+            'lat': lat,
+            'lon': lon,
+        })
+    chosen = pick_address_hit(query, hits, place_hint)
+    result = None if not chosen else (chosen['lat'], chosen['lon'])
+    _geocode_cache[cache_key] = result
+    return result
+
+
+def repair_shop_coordinates(item, geocoder=None):
+    """Swap reversed Norway pins and replace known bad coordinates."""
+    if not isinstance(item, dict):
+        return item
+    repaired = dict(item)
+    override = NORWAY_COORDINATE_OVERRIDES.get(str(repaired.get('id') or ''))
+    if override:
+        repaired['lat'] = override['lat']
+        repaired['lon'] = override['lon']
+        return repaired
+
+    lat = _to_float(repaired.get('lat'))
+    lon = _to_float(repaired.get('lon'))
+    if lat is None or lon is None:
+        return repaired
+    if _in_norway(lon, lat) and not _in_norway(lat, lon):
+        lat, lon = lon, lat
+        repaired['lat'], repaired['lon'] = lat, lon
+    if _is_placeholder(lat, lon):
+        geocoded = _geocode_shop(repaired, geocoder)
+        if geocoded:
+            repaired['lat'], repaired['lon'] = geocoded
+        elif geocoder is not None:
+            repaired['lat'], repaired['lon'] = None, None
+            _report['unrepaired_coordinates'].append({
+                'id': repaired.get('id'),
+                'name': repaired.get('name'),
+                'reason': 'placeholder 58,7 without a Kartverket hit',
+            })
+        return repaired
+    if _is_lokalmat_default(lat, lon) and geocoder is not None:
+        geocoded = _geocode_shop(repaired, geocoder)
+        if geocoded and not _is_lokalmat_default(geocoded[0], geocoded[1]):
+            repaired['lat'], repaired['lon'] = geocoded
+        elif not geocoded:
+            _report['unrepaired_coordinates'].append({
+                'id': repaired.get('id'),
+                'name': repaired.get('name'),
+                'address': repaired.get('address'),
+                'reason': 'repeated Lokalmat coordinate without a Kartverket hit',
+            })
+    return repaired
+
+
+def merge_cross_source(items):
+    """Collapse records of the same shop. Distant same-name farms stay put."""
+    rows = [item for item in items if isinstance(item, dict)]
+    parent = list(range(len(rows)))
+
+    def find(index):
+        while parent[index] != index:
+            parent[index] = parent[parent[index]]
+            index = parent[index]
+        return index
+
+    def union(left, right):
+        root_left, root_right = find(left), find(right)
+        if root_left != root_right:
+            parent[root_right] = root_left
+
+    edges = []
+    for left in range(len(rows)):
+        for right in range(left + 1, len(rows)):
+            distance = _pair_distance(rows[left], rows[right])
+            if _should_merge(rows[left], rows[right], distance):
+                edges.append((left, right, distance))
+                union(left, right)
+
+    groups = {}
+    for index in range(len(rows)):
+        groups.setdefault(find(index), []).append(index)
+
+    # A chain of loose links must not pull shops more than the hard cap apart
+    # into one record. Rebuild those groups from the short links only.
+    for root, indexes in list(groups.items()):
+        if _span(rows, indexes) <= MERGE_MAX_METRES:
+            continue
+        for index in indexes:
+            parent[index] = index
+        for left, right, distance in edges:
+            if left not in indexes or right not in indexes:
+                continue
+            if distance is not None and distance <= MERGE_CLOSE_METRES:
+                union(left, right)
+            elif str(rows[left].get('id')) == str(rows[right].get('id')) and distance is not None and distance <= MERGE_MAX_METRES:
+                union(left, right)
+        for index in indexes:
+            groups.setdefault(find(index), [])
+        rebuilt = {}
+        for index in indexes:
+            rebuilt.setdefault(find(index), []).append(index)
+        del groups[root]
+        groups.update(rebuilt)
+
+    merged = []
+    seen = set()
+    for index in range(len(rows)):
+        root = find(index)
+        if root in seen:
+            continue
+        seen.add(root)
+        members = [rows[member] for member in groups.get(root, [index])]
+        combined = _combine_members(members)
+        if combined is not None:
+            merged.append(combined)
+    return merged
+
+
+def prepare_norway_items(items, geocoder=None):
+    """Clean, repair coordinates and merge one Norway collection."""
+    prepared = []
+    for item in list(items) + list(VERIFIED_NEW_SHOPS):
+        if not isinstance(item, dict) or is_excluded_source(item):
+            continue
+        prepared.append(repair_shop_coordinates(clean_shop_record(dict(item)), geocoder=geocoder))
+    return merge_cross_source(prepared)
+
+
+def is_excluded_source(item):
+    if not isinstance(item, dict):
+        return False
+    if str(item.get('id') or '') in NORWAY_EXCLUDED_SOURCE_IDS:
+        return True
+    for source in item.get('sources') or []:
+        if isinstance(source, dict) and str(source.get('id') or '') in NORWAY_EXCLUDED_SOURCE_IDS:
+            return True
+    return False
+
+
+def _combine_members(members):
+    active = []
+    closed = []
+    for member in members:
+        reason = member.get('closure_reason') if member.get('permanently_closed') else None
+        if reason:
+            closed.append(member)
+        else:
+            active.append(member)
+    if closed and not active:
+        kept = _preferred_member(closed)
+        _report['removed_closed'].append({
+            'id': kept.get('id'),
+            'name': kept.get('name'),
+            'reason': kept.get('closure_reason'),
+            'ids': [member.get('id') for member in closed],
+        })
+        return None
+    if closed and active:
+        kept = _preferred_member(active)
+        _report['closure_conflicts'].append({
+            'id': kept.get('id'),
+            'name': kept.get('name'),
+            'closed_reasons': [member.get('closure_reason') for member in closed],
+            'active_ids': [member.get('id') for member in active],
+        })
+        members = active
+
+    ordered = sorted(enumerate(members), key=lambda pair: (
+        _SOURCE_PRIORITY.get(shop_source_kind(pair[1]), 9),
+        0 if pair[1].get('address') else 1,
+        pair[0],
+    ))
+    base = dict(ordered[0][1])
+    for _, member in ordered[1:]:
+        for field in ('name', 'region', 'municipality', 'address', 'website', 'source', 'phone', 'openingHours', 'description'):
+            if _blank(base.get(field)) and not _blank(member.get(field)):
+                base[field] = member.get(field)
+        if _is_directory_website(base.get('website')) and not _is_directory_website(member.get('website')) and member.get('website'):
+            base['website'] = member.get('website')
+    products = []
+    for member in [item for _, item in ordered]:
+        for product in member.get('products') or []:
+            if product and product not in products:
+                products.append(product)
+    base['products'] = products
+    coordinates = _best_coordinates([item for _, item in ordered])
+    if coordinates:
+        base['lat'], base['lon'] = coordinates
+    sources = _source_list(members)
+    if len(members) > 1:
+        base['sources'] = sources
+        distance = _span_members(members)
+        _report['merges'].append({
+            'id': base.get('id'),
+            'name': base.get('name'),
+            'merged_ids': [member.get('id') for member in members],
+            'distance_m': None if distance is None else round(distance),
+        })
+    base.pop('permanently_closed', None)
+    base.pop('closure_reason', None)
+    return base
+
+
+def _source_list(members):
+    rows = []
+    seen = set()
+    ordered = sorted(members, key=lambda item: _SOURCE_PRIORITY.get(shop_source_kind(item), 9))
+    for member in ordered:
+        for entry in member.get('sources') or []:
+            if not isinstance(entry, dict):
+                continue
+            key = str(entry.get('id'))
+            if key in seen:
+                continue
+            seen.add(key)
+            rows.append({key_name: entry.get(key_name) for key_name in ('id', 'kind', 'url') if entry.get(key_name) not in (None, '')})
+        ident = member.get('id')
+        key = str(ident)
+        if key in seen:
+            continue
+        seen.add(key)
+        row = {'id': ident, 'kind': shop_source_kind(member)}
+        if member.get('source'):
+            row['url'] = member.get('source')
+        rows.append(row)
+    return rows
+
+
+def _should_merge(left, right, distance):
+    if distance is not None and distance > MERGE_MAX_METRES:
+        return False
+    same_id = str(left.get('id')) == str(right.get('id')) and str(left.get('id')) not in {'', 'None'}
+    if same_id and distance is not None and distance <= MERGE_MAX_METRES:
+        return True
+    left_name = match_name(left.get('name'))
+    right_name = match_name(right.get('name'))
+    if not left_name or not right_name:
+        return False
+    names_equal = left_name == right_name
+    subset = _name_subset(left_name, right_name)
+    if not names_equal and not subset:
+        return False
+    if distance is not None and distance <= MERGE_CLOSE_METRES and names_equal:
+        return True
+    if distance is not None and distance <= MERGE_CLOSE_METRES and subset and _same_address(left, right):
+        return True
+    if not names_equal:
+        return False
+    if distance is not None and distance > MERGE_CLOSE_METRES and not _places_compatible(left, right):
+        return False
+    close_enough = distance is None or distance <= MERGE_MAX_METRES
+    if not close_enough:
+        return False
+    if _same_address(left, right) and (distance is not None or _same_place_name(left, right)):
+        return True
+    if match_phone(left.get('phone')) and match_phone(left.get('phone')) == match_phone(right.get('phone')):
+        if distance is not None or _same_place_name(left, right):
+            return True
+    if match_domain(left.get('website')) and match_domain(left.get('website')) == match_domain(right.get('website')):
+        if distance is not None or _same_place_name(left, right):
+            return True
+    return False
+
+
+def _name_subset(left, right):
+    left_tokens = left.split()
+    right_tokens = right.split()
+    if not left_tokens or not right_tokens or left_tokens == right_tokens:
+        return False
+    short, long = (left_tokens, right_tokens) if len(left_tokens) <= len(right_tokens) else (right_tokens, left_tokens)
+    if len(' '.join(short)) < 6:
+        return False
+    return all(token in long for token in short)
+
+
+def _same_address(left, right):
+    address = match_address(left.get('address'))
+    return bool(address) and address == match_address(right.get('address'))
+
+
+def _same_place_name(left, right):
+    left_place = _fold(left.get('municipality'))
+    right_place = _fold(right.get('municipality'))
+    return bool(left_place) and left_place == right_place
+
+
+def _places_compatible(left, right):
+    left_place = _fold(left.get('municipality'))
+    right_place = _fold(right.get('municipality'))
+    if not left_place or not right_place:
+        return True
+    return left_place == right_place
+
+
+def _pair_distance(left, right):
+    left_point = _stored_point(left)
+    right_point = _stored_point(right)
+    if not left_point or not right_point:
+        return None
+    return _haversine_metres(left_point, right_point)
+
+
+def _stored_point(item):
+    lat = _to_float(item.get('lat'))
+    lon = _to_float(item.get('lon'))
+    if lat is None or lon is None:
+        return None
+    if (item.get('country') or '') == 'Norway' or _in_norway(lat, lon) or _in_norway(lon, lat):
+        return norway_point(lat, lon)
+    if lat == 0.0 or lon == 0.0:
+        return None
+    return (lat, lon)
+
+
+def norway_point(lat, lon):
+    if _is_placeholder(lat, lon):
+        return None
+    if _in_norway(lat, lon):
+        return (lat, lon)
+    if _in_norway(lon, lat):
+        return (lon, lat)
+    return None
+
+
+def _best_coordinates(members):
+    ordered = sorted(members, key=lambda item: _COORD_PRIORITY.get(shop_source_kind(item), 9))
+    for item in ordered:
+        point = _stored_point(item)
+        if point and not _is_lokalmat_default(point[0], point[1]):
+            return point
+    for item in ordered:
+        point = _stored_point(item)
+        if point:
+            return point
+    return None
+
+
+def _preferred_member(members):
+    return sorted(members, key=lambda item: _SOURCE_PRIORITY.get(shop_source_kind(item), 9))[0]
+
+
+def _span(rows, indexes):
+    return _span_members([rows[index] for index in indexes])
+
+
+def _span_members(members):
+    points = [point for point in (_stored_point(member) for member in members) if point]
+    span = 0.0
+    for left in range(len(points)):
+        for right in range(left + 1, len(points)):
+            span = max(span, _haversine_metres(points[left], points[right]))
+    return span
+
+
+def _geocode_shop(item, geocoder):
+    if geocoder is None:
+        return None
+    address = item.get('address')
+    if not address:
+        return None
+    return geocoder(address, item.get('municipality'))
+
+
+def _has_bad_encoding(value):
+    return bool(_MOJIBAKE.search(value)) or '\ufffd' in value
+
+
+def _repair_mojibake(value):
+    current = value
+    for _ in range(2):
+        if not _MOJIBAKE.search(current):
+            break
+        nxt = _mojibake_once(current)
+        if not nxt or nxt == current or len(_MOJIBAKE.findall(nxt)) >= len(_MOJIBAKE.findall(current)):
+            break
+        current = nxt
+    if current != value and not _MOJIBAKE.search(current) and '\ufffd' not in current:
+        return current
+    return None
+
+
+def _mojibake_once(value):
+    for encoding in ('latin-1', 'cp1252'):
+        try:
+            candidate = value.encode(encoding).decode('utf-8')
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            continue
+        if candidate != value:
+            return candidate
+    return None
+
+
+def _fold(value):
+    return clean_text(value or '').lower().translate(_FOLD)
+
+
+def _address_tokens(value):
+    text = _fold(value)
+    text = re.sub(r'veien\b', 'vegen', text)
+    text = re.sub(r'vei\b', 'veg', text)
+    text = re.sub(r'[^a-z0-9]+', ' ', text)
+    return [token for token in text.split() if token]
+
+
+def _blank(value):
+    return value is None or value == '' or value == []
+
+
+def _is_directory_website(value):
+    return not match_domain(value) and bool((value or '').strip())
+
+
+def _is_placeholder(lat, lon):
+    return abs(lat - 58.0) < 1e-6 and abs(lon - 7.0) < 1e-6
+
+
+def _is_lokalmat_default(lat, lon):
+    return abs(lat - LOKALMAT_DEFAULT_LAT) < 0.0002 and abs(lon - LOKALMAT_DEFAULT_LON) < 0.0002
+
+
+def _in_norway(lat, lon):
+    return 57.5 <= lat <= 81.0 and 4.0 <= lon <= 34.0
+
+
+def _to_float(value):
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        return None
+
+
+def _haversine_metres(left, right):
+    lat1, lon1 = left
+    lat2, lon2 = right
+    radius = 6371000.0
+    phi1, phi2 = math.radians(lat1), math.radians(lat2)
+    dphi = math.radians(lat2 - lat1)
+    dlambda = math.radians(lon2 - lon1)
+    height = math.sin(dphi / 2) ** 2 + math.cos(phi1) * math.cos(phi2) * math.sin(dlambda / 2) ** 2
+    return 2 * radius * math.asin(min(1.0, math.sqrt(height)))

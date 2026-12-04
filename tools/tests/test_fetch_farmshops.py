@@ -130,3 +130,240 @@ def test_deadline_does_not_call_overpass(monkeypatch):
         module._fetch_overpass_filtered('[out:json];', 'FR')
 
     assert calls == []
+
+
+def _shop(**overrides):
+    item = {
+        'id': 'x',
+        'name': 'Testgård',
+        'country': 'Norway',
+        'region': None,
+        'municipality': 'Ulvik',
+        'products': [],
+        'website': None,
+        'lat': 60.5,
+        'lon': 6.9,
+        'address': None,
+        'source': None,
+    }
+    item.update(overrides)
+    return item
+
+
+def test_clean_text_repairs_mojibake_entities_and_controls():
+    module = load_module()
+
+    assert module.clean_shop_record({'name': 'VÃ¥rsol gartneri'})['name'] == 'Vårsol gartneri'
+    assert module.clean_shop_record({'name': 'KjÃ¦rland gÃ¥rdsbutikk'})['name'] == 'Kjærland gårdsbutikk'
+    assert module.clean_shop_record({'name': 'Caf&#233; &amp; G&#229;rd'})['name'] == 'Café & Gård'
+    assert module.clean_shop_record({'address': 'Stolt Mat AS\r\n\r\nSjøholtvegen 11'})['address'] == 'Stolt Mat AS Sjøholtvegen 11'
+    assert module.clean_shop_record({'name': 'Wenche`s Bakeri AS'})['name'] == "Wenche's Bakeri AS"
+    assert module.clean_shop_record({'name': 'Øvre Lekve'})['name'] == 'Øvre Lekve'
+    assert module.clean_shop_record({'name': 'SÃ©choir Ã\u00a0 morue'})['name'] == 'Séchoir à morue'
+    assert module.clean_shop_record({'name': 'DYSTER G\u00c3\u2026RD'})['name'] == 'DYSTER GÅRD'
+    assert module.clean_shop_record({'municipality': '\u00c3\u2026S'})['municipality'] == 'ÅS'
+    assert module.clean_shop_record({'name': 'Ã\u00ff'})['name'] == 'Ã\u00ff'
+
+
+def test_hardanger_lokalmat_and_hanen_merge_to_one_shop():
+    module = load_module()
+    module.reset_quality_report()
+    lokalmat = _shop(
+        id='lokalmat_11230',
+        name='Hardanger Saft og Siderfabrikk',
+        products=['Drikkevarer'],
+        lat=60.574374,
+        lon=6.956612,
+        address='Øvre Lekve 17',
+        source='https://www.lokalmat.no/produsenter/hardanger-saft-og-siderfabrikk-as/',
+    )
+    hanen = _shop(
+        id='hanen_4074',
+        name='Hardanger saft og siderfabrikk AS',
+        website='https://www.hardangersider.no',
+        lat=60.574256,
+        lon=6.956374,
+        address='Øvre Lekve 17',
+        source='https://www.hanen.no/bedrift/hardanger-saft-og-siderfabrikk-as/',
+    )
+
+    merged = module.merge_cross_source([lokalmat, hanen])
+
+    assert len(merged) == 1
+    assert merged[0]['id'] == 'hanen_4074'
+    assert merged[0]['website'] == 'https://www.hardangersider.no'
+    assert merged[0]['products'] == ['Drikkevarer']
+    assert {str(source['id']) for source in merged[0]['sources']} == {'hanen_4074', 'lokalmat_11230'}
+
+
+def test_same_name_far_apart_does_not_merge():
+    module = load_module()
+    south = _shop(id=9385768348, name='Haugen gård', municipality=None, lat=59.7579, lon=9.5845)
+    north = _shop(
+        id='hanen_848',
+        name='Haugen Gård',
+        municipality='Kvål',
+        lat=63.26,
+        lon=10.41,
+        source='https://www.hanen.no/bedrift/haugen/',
+    )
+
+    merged = module.merge_cross_source([south, north])
+
+    assert {item['id'] for item in merged} == {9385768348, 'hanen_848'}
+    assert all('sources' not in item for item in merged)
+
+
+def test_kjerland_spelling_and_valmsnes_subset_merge_when_close():
+    module = load_module()
+    kjerland = module.merge_cross_source([
+        _shop(id=4348427927, name='Kjerland Gardsbutikk', municipality='Voss', lat=60.53072, lon=6.73483),
+        _shop(id='manual_kjaerland_gardsbutikk', name='Kjærland gårdsbutikk', municipality='Voss', lat=60.53072, lon=6.73483),
+    ])
+    assert len(kjerland) == 1
+    assert kjerland[0]['id'] == 'manual_kjaerland_gardsbutikk'
+
+    valmsnes = module.merge_cross_source([
+        _shop(
+            id='lokalmat_11068',
+            name='Valmsnes gård',
+            municipality='Osen',
+            lat=61.250179,
+            lon=11.744697,
+            address='Valmen 54',
+        ),
+        _shop(
+            id='hanen_4398',
+            name='Valmsnes gårdsmeieri',
+            municipality='Osen',
+            lat=61.25018,
+            lon=11.74470,
+            address='Valmen 54',
+            website='https://www.valmsnes.no',
+            source='https://www.hanen.no/bedrift/valmsnes-gaardsmeieri/',
+        ),
+    ])
+    assert len(valmsnes) == 1
+    assert valmsnes[0]['website'] == 'https://www.valmsnes.no'
+
+
+def test_phone_or_domain_does_not_merge_distant_shops():
+    module = load_module()
+    near = module.merge_cross_source([
+        _shop(id='lokalmat_1', name='Solvang gård', lat=60.0, lon=10.0, phone='900 11 222'),
+        _shop(id='hanen_1', name='Solvang', lat=60.008, lon=10.0, phone='+47 90011222', source='https://www.hanen.no/bedrift/solvang/'),
+    ])
+    assert len(near) == 1
+
+    far = module.merge_cross_source([
+        _shop(id='lokalmat_1', name='Solvang gård', lat=60.0, lon=10.0, website='https://solvang.example'),
+        _shop(id='hanen_1', name='Solvang gård', lat=63.0, lon=10.0, website='https://www.solvang.example'),
+    ])
+    assert len(far) == 2
+
+
+def test_facebook_domain_is_not_an_identity():
+    module = load_module()
+    merged = module.merge_cross_source([
+        _shop(id='lokalmat_1', name='Bakken gård', lat=60.0, lon=10.0, website='https://facebook.com/bakken'),
+        _shop(id='hanen_1', name='Elven gård', lat=60.001, lon=10.0, website='https://facebook.com/elven'),
+    ])
+    assert len(merged) == 2
+
+
+def test_swapped_and_placeholder_coordinates_are_repaired():
+    module = load_module()
+    swapped = module.repair_shop_coordinates(_shop(
+        id='hanen_4390',
+        name='Spireriet',
+        lat=10.125665,
+        lon=59.042701,
+        address='Østbyveien 144',
+        municipality='Larvik',
+    ))
+    assert swapped['lat'] == 59.042701
+    assert swapped['lon'] == 10.125665
+
+    def geocoder(address, place):
+        assert 'Tregdeveien 58' in address
+        return (58.03173587586031, 7.509313016854909)
+
+    placeholder = module.repair_shop_coordinates(
+        _shop(id='hanen_4413', name='Jåbekk Gård AS', lat=58.0, lon=7.0, address='Tregdeveien 58', municipality='Mandal'),
+        geocoder=geocoder,
+    )
+    assert placeholder['lat'] == 58.03173587586031
+    assert placeholder['lon'] == 7.509313016854909
+
+
+def test_reina_coordinate_override_replaces_the_bad_lokalmat_pin():
+    module = load_module()
+    repaired = module.repair_shop_coordinates(_shop(
+        id='lokalmat_11863',
+        name='Reina Fruktgård',
+        lat=61.1209689,
+        lon=10.4530406,
+        address='Gardvegen 30',
+        municipality='HJELSET',
+    ))
+    assert repaired['lat'] == 62.7806277872117
+    assert repaired['lon'] == 7.489477617897127
+
+
+def test_kartverket_hit_requires_the_same_house_number():
+    module = load_module()
+    hits = [
+        {'adressetekst': 'Tregdeveien 580', 'poststed': 'MANDAL', 'kommunenavn': 'LINDESNES', 'lat': 58.01, 'lon': 7.57},
+        {'adressetekst': 'Tregdeveien 58', 'poststed': 'MANDAL', 'kommunenavn': 'LINDESNES', 'lat': 58.0317, 'lon': 7.5093},
+        {'adressetekst': 'Gamle Tregdevei 58', 'poststed': 'MANDAL', 'kommunenavn': 'LINDESNES', 'lat': 58.0104, 'lon': 7.5482},
+    ]
+    chosen = module._quality.pick_address_hit('Tregdeveien 58', hits, 'Mandal')
+    assert chosen['adressetekst'] == 'Tregdeveien 58'
+
+
+def test_closed_osm_shop_is_removed_unless_another_source_is_active():
+    module = load_module()
+    module.reset_quality_report()
+    closed = _shop(
+        id=100,
+        name='Nedlagt gård',
+        permanently_closed=True,
+        closure_reason='OSM opening_hours=closed',
+    )
+    assert module.merge_cross_source([closed]) == []
+
+    active = _shop(
+        id='hanen_9',
+        name='Nedlagt gård',
+        source='https://www.hanen.no/bedrift/nedlagt/',
+        website='https://nedlagt.example',
+    )
+    kept = module.merge_cross_source([closed, active])
+    assert len(kept) == 1
+    assert kept[0]['id'] == 'hanen_9'
+    assert kept[0].get('permanently_closed') is None
+    assert module._quality.quality_report()['closure_conflicts']
+
+
+def test_osm_closure_tags_and_source_flags():
+    module = load_module()
+    assert module.osm_closure_reason({'disused:shop': 'farm', 'name': 'Gammel'}) == 'OSM disused:shop=farm'
+    assert module.osm_closure_reason({'opening_hours': 'closed'}) == 'OSM opening_hours=closed'
+    assert module.osm_closure_reason({'opening_hours': 'Mo-Fr 10:00-16:00'}) is None
+    assert module.source_record_closure_reason({'status': 'closed'}, 'Lokalmat') == 'Lokalmat status=closed'
+    assert module.source_record_closure_reason({'status': 'approved'}, 'Lokalmat') is None
+    assert module.source_record_closure_reason({'active': False}, 'Hanen') == 'Hanen active=False'
+
+
+def test_excluded_non_farm_is_not_prepared_into_norway():
+    module = load_module()
+    pies = _shop(
+        id=14093764801,
+        name="Johny's Pies",
+        lat=59.6159055,
+        lon=10.4679639,
+        website='https://johnyspies.no/',
+    )
+    prepared = module.prepare_norway_items([pies], geocoder=None)
+    assert all(str(item['id']) != '14093764801' for item in prepared)
+    assert any(str(item.get('id')) == '14070744101' for item in prepared)
