@@ -367,3 +367,52 @@ def test_excluded_non_farm_is_not_prepared_into_norway():
     prepared = module.prepare_norway_items([pies], geocoder=None)
     assert all(str(item['id']) != '14093764801' for item in prepared)
     assert any(str(item.get('id')) == '14070744101' for item in prepared)
+
+
+def test_norway_directory_seeds_survive_nightly_merge_and_keep_directory_sources(monkeypatch):
+    monkeypatch.setenv('FARMSHOP_SKIP_GEOCODE', '1')
+    module = load_module()
+    seeds = module.NORWAY_DIRECTORY_SEEDS
+    assert len(seeds) == 108
+    assert len({item['id'] for item in seeds}) == 108
+
+    seed = next(item for item in seeds if item['id'] == 'manual_bondens_kolonial_kristiansand')
+    duplicate = _shop(
+        id='hanen_999001',
+        name='Bondens Kolonial AS',
+        region='Agder',
+        municipality='Kristiansand',
+        products=['Ost'],
+        website='https://www.example-not-seed.no/',
+        lat=seed['lat'] + 0.0003,
+        lon=seed['lon'],
+        address='Annen vei 2',
+        source='https://www.hanen.no/bedrift/bondens-kolonial/',
+    )
+    merged = module._apply_norway_municipality_policy([duplicate], [], [])
+
+    rows = [row for row in merged if 'bondens kolonial' in (row.get('name') or '').lower()]
+    assert len(rows) == 1
+    kept = rows[0]
+    assert kept['id'] == seed['id']
+    assert kept['name'] == seed['name']
+    assert kept['address'] == seed['address']
+    assert kept['lat'] == seed['lat']
+    assert kept['lon'] == seed['lon']
+    assert kept['sales_channel'] == ['gardsbutikk']
+    assert kept['seasonal'] == 'yes'
+    assert 'Ost' in kept['products']
+    kinds = {entry.get('kind') for entry in kept.get('sources') or []}
+    assert 'directory:Tuni' in kinds
+    assert 'hanen' in kinds
+
+    output_ids = {str(row.get('id')) for row in merged}
+    assert all(item['id'] in output_ids for item in seeds)
+
+    # The next nightly load already contains the seed, then appends it again.
+    again = module.merge_cross_source([dict(seed), dict(seed)])
+    assert len(again) == 1
+    again_kinds = [entry.get('kind') for entry in again[0].get('sources') or []]
+    assert 'directory:Tuni' in again_kinds
+    assert again[0]['sales_channel'] == seed['sales_channel']
+    assert again[0]['seasonal'] == seed['seasonal']

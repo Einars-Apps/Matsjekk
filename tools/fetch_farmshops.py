@@ -535,6 +535,22 @@ NORWAY_MANUAL_SEEDS = [
     },
 ]
 
+
+def _load_norway_directory_seeds():
+    """Directory rows that are not in OSM, Hanen or Lokalmat.
+
+    The nightly Norway pass appends these before the cross-source merge, so
+    they stay on the map after docs/data/farmshops_by_country/no.json is rebuilt.
+    """
+    path = Path(__file__).resolve().parent / 'data' / 'norway_directory_seeds.json'
+    payload = json.loads(path.read_text(encoding='utf-8'))
+    if not isinstance(payload, list):
+        raise ValueError(f'{path.name} must be a JSON list')
+    return [item for item in payload if isinstance(item, dict)]
+
+
+NORWAY_DIRECTORY_SEEDS = _load_norway_directory_seeds()
+
 ITALY_MANUAL_SEEDS = [
     {
         'id': 'manual_it_issue_47_podere_il_casale',
@@ -1110,7 +1126,9 @@ def _apply_norway_municipality_policy(current_items, previous_items, archive_ite
             item['region'] = locked.get('region')
 
     # Ensure locked municipality items are preserved in final output.
-    merged = dedupe(current + locked_seed_items + NORWAY_MANUAL_SEEDS)
+    # Directory seeds are appended here, not only in the published JSON, so the
+    # nightly rebuild keeps them. prepare_norway_items merges collisions.
+    merged = dedupe(current + locked_seed_items + NORWAY_MANUAL_SEEDS + NORWAY_DIRECTORY_SEEDS)
     merged = _normalize_norway_municipalities(merged)
     merged = _apply_norway_name_overrides(merged)
     merged = _cleanup_norway_noise(merged)

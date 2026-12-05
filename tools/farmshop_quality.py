@@ -751,13 +751,16 @@ def _source_list(members):
         for entry in member.get('sources') or []:
             if not isinstance(entry, dict):
                 continue
-            key = str(entry.get('id'))
+            # Directory lines reuse the shop id with another kind. Keying on id
+            # alone would drop Rett fra Bonden / Tuni / Gårdstur when the seed
+            # is merged with itself on the next nightly run.
+            key = (str(entry.get('id')), str(entry.get('kind') or ''))
             if key in seen:
                 continue
             seen.add(key)
             rows.append({key_name: entry.get(key_name) for key_name in ('id', 'kind', 'url') if entry.get(key_name) not in (None, '')})
         ident = member.get('id')
-        key = str(ident)
+        key = (str(ident), shop_source_kind(member))
         if key in seen:
             continue
         seen.add(key)
