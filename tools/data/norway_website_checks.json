@@ -73,6 +73,12 @@
       "final_url": "https://no.casinomidnight.com/",
       "checked_at": "2026-12-05T16:28:24Z"
     },
+    "http://www.mosstovobakst.no/": {
+      "verdict": "ok",
+      "reason": "ok",
+      "final_url": "http://www.mosstovobakst.no/",
+      "checked_at": "2026-12-05T17:17:09Z"
+    },
     "http://www.nylendegard.weebly.com/": {
       "verdict": "ok",
       "reason": "ok",
@@ -444,6 +450,12 @@
       "reason": "blokkert",
       "final_url": "https://landrolensvik.wordpress.com/",
       "checked_at": "2026-12-05T16:28:17Z"
+    },
+    "https://larsastova.no/": {
+      "verdict": "ok",
+      "reason": "ok",
+      "final_url": "https://larsastova.no/",
+      "checked_at": "2026-12-05T17:17:09Z"
     },
     "https://lillelunden.no/": {
       "verdict": "ok",

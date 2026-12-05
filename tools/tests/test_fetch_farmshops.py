@@ -373,8 +373,8 @@ def test_norway_directory_seeds_survive_nightly_merge_and_keep_directory_sources
     monkeypatch.setenv('FARMSHOP_SKIP_GEOCODE', '1')
     module = load_module()
     seeds = module.NORWAY_DIRECTORY_SEEDS
-    assert len(seeds) == 108
-    assert len({item['id'] for item in seeds}) == 108
+    assert len(seeds) == 110
+    assert len({item['id'] for item in seeds}) == 110
 
     seed = next(item for item in seeds if item['id'] == 'manual_bondens_kolonial_kristiansand')
     duplicate = _shop(
@@ -416,6 +416,42 @@ def test_norway_directory_seeds_survive_nightly_merge_and_keep_directory_sources
     assert 'directory:Tuni' in again_kinds
     assert again[0]['sales_channel'] == seed['sales_channel']
     assert again[0]['seasonal'] == seed['seasonal']
+
+
+def test_owner_requested_folkedal_shops_keep_websites_and_source(monkeypatch):
+    monkeypatch.setenv('FARMSHOP_SKIP_GEOCODE', '1')
+    module = load_module()
+    expected = {
+        'manual_larsastova_voss': 'https://larsastova.no/',
+        'manual_mosstovo_bakst_voss': 'http://www.mosstovobakst.no/',
+    }
+    seeds = {item['id']: item for item in module.NORWAY_DIRECTORY_SEEDS}
+    items = []
+    cache = {'version': 1, 'results': {}}
+    for ident, website in expected.items():
+        seed = seeds[ident]
+        assert seed['website'] == website
+        assert seed['municipality'] == 'Voss'
+        assert seed['region'] == 'Vestland'
+        assert seed['sales_channel'] == ['gardsbutikk']
+        assert seed['country'] == 'Norway'
+        kinds = {entry.get('kind') for entry in seed.get('sources') or []}
+        assert 'manual:owner-request-2026-12-05' in kinds
+        again = module.merge_cross_source([dict(seed), dict(seed)])
+        assert len(again) == 1
+        again_kinds = {entry.get('kind') for entry in again[0].get('sources') or []}
+        assert 'manual:owner-request-2026-12-05' in again_kinds
+        assert again[0]['website'] == website
+        items.append(dict(seed))
+        cache['results'][module._website_checks.cache_key(website)] = {
+            'verdict': 'ok',
+            'reason': 'ok',
+            'final_url': website,
+            'checked_at': '2026-12-05T17:20:00Z',
+        }
+
+    kept = module._website_checks.clear_dead_websites(items, cache)
+    assert [item['website'] for item in kept] == list(expected.values())
 
 
 def test_eidfjord_closures_and_cached_dead_websites_survive_the_merge(monkeypatch, tmp_path):
