@@ -24510,5 +24510,81 @@
       "selvplukk"
     ],
     "seasonal": "yes"
+  },
+  {
+    "id": "manual_larsastova_voss",
+    "name": "Larsastova",
+    "country": "Norway",
+    "region": "Vestland",
+    "municipality": "Voss",
+    "products": [
+      "Storfe",
+      "Økologisk ammekalv",
+      "Hjort",
+      "Innmat",
+      "Honning",
+      "Pølse",
+      "Gris",
+      "Ved",
+      "Grindbygg",
+      "Kledning",
+      "Plank"
+    ],
+    "website": "https://larsastova.no/",
+    "lat": 60.50200428469883,
+    "lon": 6.629110239225611,
+    "address": "Folkedalsvegen 243",
+    "phone": "+47 452 32 535 / +47 926 20 136",
+    "source": "https://larsastova.no/kontakt/",
+    "sources": [
+      {
+        "id": "manual_larsastova_voss",
+        "kind": "seed"
+      },
+      {
+        "id": "manual_larsastova_voss",
+        "kind": "manual:owner-request-2026-12-05",
+        "url": "https://larsastova.no/produkt/"
+      }
+    ],
+    "sales_channel": [
+      "gardsbutikk"
+    ],
+    "seasonal": "unknown"
+  },
+  {
+    "id": "manual_mosstovo_bakst_voss",
+    "name": "Mosstovo bakst",
+    "country": "Norway",
+    "region": "Vestland",
+    "municipality": "Voss",
+    "products": [
+      "Flatbrød",
+      "Potetkaker",
+      "Krotakaker",
+      "Nordlandslefse",
+      "Grovbrød"
+    ],
+    "website": "http://www.mosstovobakst.no/",
+    "lat": 60.49639491657232,
+    "lon": 6.6415365731769676,
+    "address": "Smidjehaugen 29",
+    "phone": "+47 988 82 187",
+    "source": "http://www.mosstovobakst.no/",
+    "sources": [
+      {
+        "id": "manual_mosstovo_bakst_voss",
+        "kind": "seed"
+      },
+      {
+        "id": "manual_mosstovo_bakst_voss",
+        "kind": "manual:owner-request-2026-12-05",
+        "url": "http://www.mosstovobakst.no/"
+      }
+    ],
+    "sales_channel": [
+      "gardsbutikk"
+    ],
+    "seasonal": "unknown"
   }
 ]
