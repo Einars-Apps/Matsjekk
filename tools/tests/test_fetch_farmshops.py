@@ -416,3 +416,152 @@ def test_norway_directory_seeds_survive_nightly_merge_and_keep_directory_sources
     assert 'directory:Tuni' in again_kinds
     assert again[0]['sales_channel'] == seed['sales_channel']
     assert again[0]['seasonal'] == seed['seasonal']
+
+
+def test_eidfjord_closures_and_cached_dead_websites_survive_the_merge(monkeypatch, tmp_path):
+    monkeypatch.setenv('FARMSHOP_SKIP_GEOCODE', '1')
+    monkeypatch.delenv('FARMSHOP_WEBSITE_CHECK_SECONDS', raising=False)
+    module = load_module()
+    cache_path = tmp_path / 'norway_website_checks.json'
+    module._website_checks.CACHE_PATH = cache_path
+    module._website_checks.save_cache({
+        'version': 1,
+        'results': {
+            module._website_checks.cache_key('https://gone.example/'): {
+                'verdict': 'dead',
+                'reason': 'HTTP 404',
+                'final_url': 'https://gone.example/',
+                'checked_at': '2026-12-05T00:00:00Z',
+            },
+            module._website_checks.cache_key('https://alive.example/'): {
+                'verdict': 'ok',
+                'reason': 'ok',
+                'final_url': 'https://alive.example/',
+                'checked_at': '2026-12-05T00:00:00Z',
+            },
+        },
+    })
+
+    incoming = [
+        _shop(
+            id='osm_fjak_dup',
+            name='Fjaak sjokolade',
+            municipality='Eidfjord kommune',
+            address='Kvednavegen 4',
+            lat=60.50,
+            lon=7.20,
+            website='https://fjak.example/',
+        ),
+        _shop(
+            id='lokalmat_10764',
+            name='Fjåk sjokolade',
+            municipality='Eidfjord',
+            address='Kvednavegen 4',
+            lat=60.466629,
+            lon=7.0685183,
+            website='https://www.lokalmat.no/produsenter/fjaak-sjokolade/',
+        ),
+        _shop(
+            id='osm_fjak_oslo',
+            name='Fjåk sjokolade',
+            municipality='Oslo',
+            address='Karl Johans gate 1',
+            lat=59.91,
+            lon=10.75,
+            website='https://alive.example/',
+        ),
+        _shop(
+            id='osm_fjak_finneidfjord',
+            name='Fjåk sjokolade',
+            municipality='Finneidfjord',
+            address='Kvednavegen 4',
+            lat=67.12,
+            lon=15.01,
+            website='https://alive.example/',
+        ),
+        _shop(
+            id='osm_draopar_dup',
+            name='Draopar',
+            municipality='Øvre Eidfjord',
+            address='Traavegen 11',
+            lat=60.4593,
+            lon=7.0746,
+            website='https://draopar.example/',
+        ),
+        _shop(
+            id='organic_debio_28212',
+            name='Hardanger Bieri',
+            municipality='Øvre Eidfjord',
+            lat=60.4216,
+            lon=7.1307,
+            website='https://True',
+        ),
+        _shop(
+            id='bieri_bergen',
+            name='Hardanger Bieri',
+            municipality='Bergen',
+            address='Strandgaten 1',
+            lat=60.39,
+            lon=5.32,
+            website='https://alive.example/',
+        ),
+        _shop(
+            id='osm_other',
+            name='Annen gard',
+            municipality='Eidfjord',
+            address='Annen veg 1',
+            lat=60.45,
+            lon=7.08,
+            website='https://alive.example/',
+        ),
+        _shop(
+            id='osm_dead',
+            name='Død lenke',
+            municipality='Voss',
+            address='Vossvegen 1',
+            lat=60.63,
+            lon=6.42,
+            website='https://gone.example/',
+        ),
+    ]
+
+    merged = module._apply_norway_municipality_policy(incoming, [], [])
+
+    assert not any(row.get('id') in {'osm_fjak_dup', 'lokalmat_10764'} for row in merged)
+    assert not any(
+        row.get('name') in {'Fjåk sjokolade', 'Fjaak sjokolade'} and (row.get('municipality') or '').endswith('Eidfjord')
+        for row in merged
+    )
+    oslo = next(row for row in merged if row.get('id') == 'osm_fjak_oslo')
+    assert oslo['name'] == 'Fjåk sjokolade'
+    assert oslo['municipality'] == 'Oslo'
+    assert oslo['address'] == 'Karl Johans gate 1'
+    assert oslo['website'] == 'https://alive.example/'
+    assert oslo['lat'] == 59.91
+    finneid = next(row for row in merged if row.get('id') == 'osm_fjak_finneidfjord')
+    assert finneid['website'] == 'https://alive.example/'
+    assert finneid['municipality'] == 'Finneidfjord'
+
+    draopar = [row for row in merged if module._norway_rule_name(row.get('name')) == 'draopar']
+    assert draopar
+    assert all(row.get('website') is None for row in draopar)
+    assert any(row.get('address') == 'Tråavegen 11' for row in draopar)
+
+    bieri = [row for row in merged if row.get('id') == 'organic_debio_28212']
+    assert len(bieri) == 1
+    assert bieri[0]['website'] is None
+    assert bieri[0]['name'] == 'Hardanger Bieri'
+    assert bieri[0]['lat'] == 60.4216
+    bergen = next(row for row in merged if row.get('id') == 'bieri_bergen')
+    assert bergen['website'] == 'https://alive.example/'
+    assert bergen['municipality'] == 'Bergen'
+
+    other = next(row for row in merged if row.get('id') == 'osm_other')
+    assert other['website'] == 'https://alive.example/'
+    assert other['address'] == 'Annen veg 1'
+    dead = next(row for row in merged if row.get('id') == 'osm_dead')
+    assert dead['website'] is None
+    assert dead['name'] == 'Død lenke'
+    assert dead['address'] == 'Vossvegen 1'
+    assert dead['lat'] == 60.63
+

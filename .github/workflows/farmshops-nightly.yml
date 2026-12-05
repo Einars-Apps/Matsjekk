@@ -17,6 +17,10 @@ env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
   # Script gives up and keeps stored country data before the step timeout.
   FARMSHOP_FETCH_DEADLINE_SECONDS: "1200"
+  # After the Norway merge, confirm only new website URLs. Known dead links
+  # are already in tools/data/norway_website_checks.json. 0 would skip the
+  # network and still apply that cache.
+  FARMSHOP_WEBSITE_CHECK_SECONDS: "75"
 
 permissions:
   contents: write
@@ -61,7 +65,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/farmshops.json docs/data/farmshops_area_cache.json docs/data/farmshops_country_archive.json docs/data/farmshops_by_country
+          git add docs/data/farmshops.json docs/data/farmshops_area_cache.json docs/data/farmshops_country_archive.json docs/data/farmshops_by_country tools/data/norway_website_checks.json
           if git diff --cached --quiet; then
             echo "pushed=false" >> "$GITHUB_OUTPUT"
             echo "No farmshops changes to publish."

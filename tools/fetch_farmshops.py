@@ -105,7 +105,16 @@ def _load_farmshop_quality():
     return module
 
 
+def _load_norway_website_check():
+    path = Path(__file__).resolve().parent / 'norway_website_check.py'
+    spec = importlib.util.spec_from_file_location('norway_website_check', path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
 _quality = _load_farmshop_quality()
+_website_checks = _load_norway_website_check()
 clean_shop_record = _quality.clean_shop_record
 merge_cross_source = _quality.merge_cross_source
 prepare_norway_items = _quality.prepare_norway_items
@@ -1095,6 +1104,180 @@ def _cleanup_norway_noise(items):
     return cleaned
 
 
+# Shops the owner has confirmed should stay out of the published Norway file.
+# Matched after dedupe and the cross-source merge, on the folded name plus
+# municipality, and confirmed with the source id, address or coordinates.
+# "aa" is folded like "å" so an ASCII duplicate of the same shop is included.
+NORWAY_PLACE_MATCH_METRES = 2000
+NORWAY_REMOVED_SHOPS = [
+    {
+        'name': 'Fjåk sjokolade',
+        'names': ['Fjåk sjokolade', 'Fjaak sjokolade'],
+        'municipality': 'Eidfjord',
+        'address': 'Kvednavegen 4',
+        'lat': 60.466629,
+        'lon': 7.068518300000051,
+        'ids': ['lokalmat_10764'],
+    },
+]
+# Websites removed even when the host still answers. Draopar is the owner's
+# request. Hardanger Bieri is shown from the organic file; its stored website
+# is the broken value "https://True", and a later farm-shop source must not
+# put a website back on the same shop.
+NORWAY_WEBSITE_CLEARS = [
+    {
+        'name': 'Draopar',
+        'municipality': 'Eidfjord',
+        'address': 'Tråavegen 11',
+        'lat': 60.4591606,
+        'lon': 7.0744812,
+        'ids': ['manual_draopar_eidfjord_eidfjord'],
+    },
+    {
+        'name': 'Hardanger Bieri',
+        'municipality': 'Eidfjord',
+        'lat': 60.4215386,
+        'lon': 7.1306012,
+        'ids': ['organic_debio_28212'],
+    },
+]
+_NORWAY_RULE_FOLD = str.maketrans({
+    'æ': 'e', 'ø': 'o', 'å': 'a',
+    'Æ': 'e', 'Ø': 'o', 'Å': 'a',
+})
+
+
+def _norway_rule_name(value):
+    return _quality.match_name(value).replace('aa', 'a')
+
+
+def _norway_municipality_key(value):
+    text = (value or '').strip().lower().translate(_NORWAY_RULE_FOLD).replace('aa', 'a')
+    text = re.sub(r'[^a-z0-9]+', ' ', text)
+    tokens = [token for token in text.split() if token not in {'kommune', 'municipality', 'herad'}]
+    return ' '.join(tokens)
+
+
+def _norway_shop_ids(item):
+    found = set()
+    ident = str(item.get('id') or '')
+    if ident:
+        found.add(ident)
+    for source in item.get('sources') or []:
+        if isinstance(source, dict):
+            sid = str(source.get('id') or '')
+            if sid:
+                found.add(sid)
+    return found
+
+
+def _norway_municipalities_compatible(item, rule):
+    item_key = _norway_municipality_key(item.get('municipality'))
+    rule_key = _norway_municipality_key(rule.get('municipality'))
+    if not item_key or not rule_key:
+        return False
+    return (
+        item_key == rule_key
+        or item_key.endswith(' ' + rule_key)
+        or rule_key.endswith(' ' + item_key)
+    )
+
+
+def _norway_distance_metres(item, rule):
+    lat = _to_float_or_none(item.get('lat'))
+    lon = _to_float_or_none(item.get('lon'))
+    rule_lat = _to_float_or_none(rule.get('lat'))
+    rule_lon = _to_float_or_none(rule.get('lon'))
+    if None in (lat, lon, rule_lat, rule_lon):
+        return None
+    return _quality._haversine_metres((lat, lon), (rule_lat, rule_lon))
+
+
+def _matches_norway_shop_rule(item, rule):
+    names = rule.get('names') or [rule.get('name')]
+    item_name = _norway_rule_name(item.get('name'))
+    if not item_name or item_name not in {_norway_rule_name(name) for name in names if name}:
+        return False
+    municipality_ok = _norway_municipalities_compatible(item, rule)
+    id_ok = bool(_norway_shop_ids(item) & {str(value) for value in rule.get('ids') or []})
+    item_address = _quality.match_address(item.get('address'))
+    rule_address = _quality.match_address(rule.get('address'))
+    address_ok = bool(item_address and rule_address and item_address == rule_address)
+    distance = _norway_distance_metres(item, rule)
+    coordinate_ok = distance is not None and distance <= NORWAY_PLACE_MATCH_METRES
+    has_location = bool(item_address) or _to_float_or_none(item.get('lat')) is not None
+    municipality_missing = not _norway_municipality_key(item.get('municipality'))
+    confirmed = address_ok or coordinate_ok or id_ok
+    if confirmed and (municipality_ok or municipality_missing):
+        return True
+    if municipality_ok and not has_location:
+        return True
+    return False
+
+
+def _website_check_budget_seconds():
+    raw = os.getenv('FARMSHOP_WEBSITE_CHECK_SECONDS', '').strip()
+    if not raw:
+        return 0
+    try:
+        return max(0, int(raw))
+    except ValueError:
+        return 0
+
+
+def _clear_cached_dead_websites(items):
+    """Drop websites the cache has already confirmed dead. Never raises."""
+    try:
+        cache = _website_checks.load_cache()
+        websites = [(item.get('website') or '').strip() for item in items]
+        budget = _website_check_budget_seconds()
+        _website_checks.refresh_cache(
+            websites,
+            cache=cache,
+            seconds=budget,
+            max_age_days=None,
+        )
+        if budget > 0:
+            try:
+                _website_checks.save_cache(cache)
+            except Exception as error:
+                print(f'Norway website cache was not saved: {error}', file=sys.stderr)
+        before = [(item.get('website') or '').strip() for item in items]
+        updated = _website_checks.clear_dead_websites(items, cache)
+        cleared = sum(1 for previous, item in zip(before, updated) if previous and not item.get('website'))
+        return updated, cleared
+    except Exception as error:
+        print(f'Norway website check skipped: {error}', file=sys.stderr)
+        return items, 0
+
+
+def _apply_norway_durable_corrections(items):
+    """Apply owner fixes and cached dead websites after the Norway merge."""
+    removed = 0
+    kept = []
+    for item in items:
+        if any(_matches_norway_shop_rule(item, rule) for rule in NORWAY_REMOVED_SHOPS):
+            removed += 1
+            continue
+        kept.append(item)
+    kept, dead_cleared = _clear_cached_dead_websites(kept)
+    explicit = 0
+    adjusted = []
+    for item in kept:
+        if item.get('website') and any(_matches_norway_shop_rule(item, rule) for rule in NORWAY_WEBSITE_CLEARS):
+            item = dict(item)
+            item['website'] = None
+            explicit += 1
+        adjusted.append(item)
+    if removed or dead_cleared or explicit:
+        print(
+            f'Norway corrections: removed {removed} closed shops, '
+            f'cleared {dead_cleared} dead websites, '
+            f'cleared {explicit} requested websites'
+        )
+    return adjusted
+
+
 def _apply_norway_municipality_policy(current_items, previous_items, archive_items):
     current = _apply_norway_name_overrides(_normalize_norway_municipalities(current_items))
     previous = _normalize_norway_municipalities(previous_items)
@@ -1134,7 +1317,10 @@ def _apply_norway_municipality_policy(current_items, previous_items, archive_ite
     merged = _cleanup_norway_noise(merged)
     geocoder = None if os.getenv('FARMSHOP_SKIP_GEOCODE') == '1' else kartverket_geocode
     merged = prepare_norway_items(merged, geocoder=geocoder)
-    return _cleanup_norway_noise(merged)
+    merged = _cleanup_norway_noise(merged)
+    # Closed shops and dead websites are removed after the merge, so Lokalmat,
+    # OSM, Hanen, seeds and the archive cannot put them back on the next run.
+    return _apply_norway_durable_corrections(merged)
 
 
 def _apply_italy_submission_seeds(items):

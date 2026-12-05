@@ -75,6 +75,7 @@ NORWAY_EXCLUDED_SOURCE_IDS = {
     '14188647100',  # Grevskapet mosteri is not built yet, https://grevskapet.no/
     'lokalmat_12010',  # Bakeriet AS
     'lokalmat_12494',  # Kaffeakademiet
+    'lokalmat_10764',  # Fjåk sjokolade, Kvednavegen 4, Eidfjord, permanently closed
 }
 
 # Shops checked against a primary source and, where they have a street
