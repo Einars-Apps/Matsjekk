@@ -104,18 +104,6 @@
     ]
   },
   {
-    "id": 1852898210,
-    "name": "Sand Gård",
-    "country": "Norway",
-    "region": "Akershus",
-    "municipality": "Asker",
-    "products": [],
-    "website": null,
-    "lat": 59.5645078,
-    "lon": 10.4634836,
-    "address": null
-  },
-  {
     "id": "hanen_3984",
     "name": "Lofoten Gårdsysteri",
     "country": "Norway",
@@ -24580,6 +24568,37 @@
         "id": "manual_mosstovo_bakst_voss",
         "kind": "manual:owner-request-2026-12-05",
         "url": "http://www.mosstovobakst.no/"
+      }
+    ],
+    "sales_channel": [
+      "gardsbutikk"
+    ],
+    "seasonal": "unknown"
+  },
+  {
+    "id": "manual_kadn_alde_ulvik",
+    "name": "Kàdn & Alde",
+    "country": "Norway",
+    "region": "Vestland",
+    "municipality": "Ulvik",
+    "products": [
+      "Bakverk",
+      "Brød"
+    ],
+    "website": "https://www.facebook.com/share/1QpzCFponn/",
+    "lat": 60.574913,
+    "lon": 6.940709,
+    "address": "Apalvegen 81, 5730 Ulvik",
+    "source": "https://www.ulvik.kommune.no/tenester/kultur-idrett-og-fritid/cittaslowbygda-ulvik/cittaslow-sertifiserte-bedrifter/",
+    "sources": [
+      {
+        "id": "manual_kadn_alde_ulvik",
+        "kind": "seed"
+      },
+      {
+        "id": "manual_kadn_alde_ulvik",
+        "kind": "manual:issue-86",
+        "url": "https://www.facebook.com/share/1QpzCFponn/"
       }
     ],
     "sales_channel": [

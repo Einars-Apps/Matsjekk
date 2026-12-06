@@ -3406,5 +3406,36 @@
    "gardsbutikk"
   ],
   "seasonal": "unknown"
+ },
+ {
+  "id": "manual_kadn_alde_ulvik",
+  "name": "Kàdn & Alde",
+  "country": "Norway",
+  "region": "Vestland",
+  "municipality": "Ulvik",
+  "products": [
+   "Bakverk",
+   "Brød"
+  ],
+  "website": "https://www.facebook.com/share/1QpzCFponn/",
+  "lat": 60.574913,
+  "lon": 6.940709,
+  "address": "Apalvegen 81, 5730 Ulvik",
+  "source": "https://www.ulvik.kommune.no/tenester/kultur-idrett-og-fritid/cittaslowbygda-ulvik/cittaslow-sertifiserte-bedrifter/",
+  "sources": [
+   {
+    "id": "manual_kadn_alde_ulvik",
+    "kind": "seed"
+   },
+   {
+    "id": "manual_kadn_alde_ulvik",
+    "kind": "manual:issue-86",
+    "url": "https://www.facebook.com/share/1QpzCFponn/"
+   }
+  ],
+  "sales_channel": [
+   "gardsbutikk"
+  ],
+  "seasonal": "unknown"
  }
 ]
