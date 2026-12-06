@@ -5056,28 +5056,6 @@
       "source": "https://www.lokalmat.no/produsenter/fiskum-fruktpresseri-as/"
     },
     {
-      "id": "lokalmat_10764",
-      "name": "Fjåk sjokolade",
-      "country": "Norway",
-      "region": "Vestland",
-      "municipality": "Eidfjord",
-      "products": [
-        "Annet"
-      ],
-      "website": null,
-      "lat": 60.466629,
-      "lon": 7.068518300000051,
-      "address": "Kvednavegen 4",
-      "source": "https://www.lokalmat.no/produsenter/fjaak-sjokolade/",
-      "sources": [
-        {
-          "id": "lokalmat_10764",
-          "kind": "lokalmat",
-          "url": "https://www.lokalmat.no/produsenter/fjaak-sjokolade/"
-        }
-      ]
-    },
-    {
       "id": "lokalmat_10930",
       "name": "Fjellestad Gardskjøken",
       "country": "Norway",
@@ -21201,6 +21179,3414 @@
           "url": "https://www.hanen.no/bedrift/vang-gaard-gaardsutsalg/"
         }
       ]
+    },
+    {
+      "id": "manual_bondens_kolonial_kristiansand",
+      "name": "Bondens Kolonial",
+      "country": "Norway",
+      "region": "Agder",
+      "municipality": "Kristiansand",
+      "products": [],
+      "website": "https://www.bondens-kolonial.no/",
+      "lat": 58.0959832,
+      "lon": 7.8156055,
+      "address": "Tangvallveien 1",
+      "source": "https://www.bondens-kolonial.no/",
+      "sources": [
+        {
+          "id": "manual_bondens_kolonial_kristiansand",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_bondens_kolonial_kristiansand",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/agder/bondens-kolonial"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_det_lille_mosteriet_lillesand",
+      "name": "Det Lille Mosteriet",
+      "country": "Norway",
+      "region": "Agder",
+      "municipality": "Lillesand",
+      "products": [],
+      "website": "https://www.dmos.no",
+      "lat": 58.2123661,
+      "lon": 8.2536758,
+      "address": "Steindalsveien 38",
+      "source": "https://www.dmos.no/policies/terms-of-service",
+      "sources": [
+        {
+          "id": "manual_det_lille_mosteriet_lillesand",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_det_lille_mosteriet_lillesand",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/det-lille-mosteriet"
+        },
+        {
+          "id": "manual_det_lille_mosteriet_lillesand",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/det-lille-mosteriet"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_enklere_bondeliv_iveland",
+      "name": "Enklere bondeliv",
+      "country": "Norway",
+      "region": "Agder",
+      "municipality": "Iveland",
+      "products": [],
+      "website": "https://enklerebondeliv.no/",
+      "lat": 58.4548412,
+      "lon": 7.8172584,
+      "address": "Odderstølveien 48",
+      "source": "https://enklerebondeliv.no/",
+      "sources": [
+        {
+          "id": "manual_enklere_bondeliv_iveland",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_enklere_bondeliv_iveland",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/agder/enklere-bondeliv"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "no"
+    },
+    {
+      "id": "manual_farmors_marked_johannesen_farsund",
+      "name": "Farmors Marked Johannesen",
+      "country": "Norway",
+      "region": "Agder",
+      "municipality": "Farsund",
+      "products": [],
+      "website": "https://facebook.com/p/farmors-marked-100083096600138",
+      "lat": 58.1005497,
+      "lon": 6.7534226,
+      "address": "Nordre vei 436",
+      "source": "https://www.hanen.no/en/bedrift/farmors-marked/",
+      "sources": [
+        {
+          "id": "manual_farmors_marked_johannesen_farsund",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_farmors_marked_johannesen_farsund",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/farmors-marked-johannesen"
+        },
+        {
+          "id": "manual_farmors_marked_johannesen_farsund",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/agder/farmors-marked"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "no"
+    },
+    {
+      "id": "manual_gaardssysleriet_ytre_haegeland_gaard_vennesla",
+      "name": "Gårdssysleriet - Ytre Hægeland Gård",
+      "country": "Norway",
+      "region": "Agder",
+      "municipality": "Vennesla",
+      "products": [],
+      "website": "http://gardssysleriet.no/",
+      "lat": 58.2527908,
+      "lon": 7.7668948,
+      "address": "Stallemovegen 51",
+      "source": "https://www.gardssysleriet.no/gardsbutikk",
+      "sources": [
+        {
+          "id": "manual_gaardssysleriet_ytre_haegeland_gaard_vennesla",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_gaardssysleriet_ytre_haegeland_gaard_vennesla",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/gaardssysleriet-ytre-haegeland-gaard"
+        },
+        {
+          "id": "manual_gaardssysleriet_ytre_haegeland_gaard_vennesla",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/gardssysleriet"
+        },
+        {
+          "id": "manual_gaardssysleriet_ytre_haegeland_gaard_vennesla",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/agder/gardssysleriet"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk",
+        "reko"
+      ],
+      "seasonal": "no"
+    },
+    {
+      "id": "manual_homme_gaard_ovrebo_vennesla",
+      "name": "Homme Gård",
+      "country": "Norway",
+      "region": "Agder",
+      "municipality": "Vennesla",
+      "products": [],
+      "website": "https://www.hommegaard.no",
+      "lat": 58.2746215,
+      "lon": 7.8213926,
+      "address": "Homme 8",
+      "source": "https://hommegaard.no/kontakt",
+      "sources": [
+        {
+          "id": "manual_homme_gaard_ovrebo_vennesla",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_homme_gaard_ovrebo_vennesla",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/homme-gard-ovrebo"
+        },
+        {
+          "id": "manual_homme_gaard_ovrebo_vennesla",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/homme-gard/"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_kalvehagen_jordbaer_grimstad",
+      "name": "Kalvehagen Jordbær",
+      "country": "Norway",
+      "region": "Agder",
+      "municipality": "Grimstad",
+      "products": [],
+      "website": "https://www.facebook.com/kalvehagenbar/",
+      "lat": 58.3383897,
+      "lon": 8.4431439,
+      "address": "Reddal 76",
+      "source": "https://selvplukknorge.com/kalvehagen-jordbaer-reddal/",
+      "sources": [
+        {
+          "id": "manual_kalvehagen_jordbaer_grimstad",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_kalvehagen_jordbaer_grimstad",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/kalvehagen/"
+        },
+        {
+          "id": "manual_kalvehagen_jordbaer_grimstad",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/agder/kalvehagen-jordbaer"
+        }
+      ],
+      "sales_channel": [
+        "selvplukk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_svindal_gaard_farsund",
+      "name": "Svindal Gård",
+      "country": "Norway",
+      "region": "Agder",
+      "municipality": "Farsund",
+      "products": [],
+      "website": "https://www.svindalgard.com",
+      "lat": 58.2036148,
+      "lon": 6.8392507,
+      "address": "Svindalsveien 180",
+      "source": "https://www.svindalgard.com/",
+      "sources": [
+        {
+          "id": "manual_svindal_gaard_farsund",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_svindal_gaard_farsund",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/svindal-gard"
+        },
+        {
+          "id": "manual_svindal_gaard_farsund",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/agder/svindal-gard"
+        },
+        {
+          "id": "manual_svindal_gaard_farsund",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/svindal-gaard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_vesterhus_gaard_lillesand",
+      "name": "Vesterhus gård",
+      "country": "Norway",
+      "region": "Agder",
+      "municipality": "Lillesand",
+      "products": [],
+      "website": "https://www.vesterhusgaard.no/",
+      "lat": 58.1574083,
+      "lon": 8.1862865,
+      "address": "Vesterhusveien 13",
+      "source": "https://www.vesterhusgaard.no/om-oss",
+      "sources": [
+        {
+          "id": "manual_vesterhus_gaard_lillesand",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_vesterhus_gaard_lillesand",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/vesterhus-gaard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_aker_gaard_agent_aas",
+      "name": "Aker Gård Agent",
+      "country": "Norway",
+      "region": "Akershus",
+      "municipality": "Ås",
+      "products": [],
+      "website": "https://www.akergaardsbutikk.no",
+      "lat": 59.6333959,
+      "lon": 10.8515437,
+      "address": "Kroerveien 306",
+      "source": "https://www.akergaardsbutikk.no/pages/gardsbutikken",
+      "sources": [
+        {
+          "id": "manual_aker_gaard_agent_aas",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_aker_gaard_agent_aas",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/aker-gard-agent"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_finnerud_gaard_jevnaker",
+      "name": "Finnerud Gård",
+      "country": "Norway",
+      "region": "Akershus",
+      "municipality": "Jevnaker",
+      "products": [],
+      "website": "https://www.finnerudgard.com/",
+      "lat": 60.2789082,
+      "lon": 10.5111942,
+      "address": "Prestensrudveien 30",
+      "source": "https://www.finnerudgard.com/",
+      "sources": [
+        {
+          "id": "manual_finnerud_gaard_jevnaker",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_finnerud_gaard_jevnaker",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/finnerud-gard"
+        },
+        {
+          "id": "manual_finnerud_gaard_jevnaker",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/finnerud-gard-hadeland/"
+        },
+        {
+          "id": "manual_finnerud_gaard_jevnaker",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/akershus/finnerud-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk",
+        "reko"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_follo_gront_nordre_frogn_frogn",
+      "name": "Follo Grønt",
+      "country": "Norway",
+      "region": "Akershus",
+      "municipality": "Frogn",
+      "products": [],
+      "website": "https://www.follogront.no/",
+      "lat": 59.7567608,
+      "lon": 10.6881555,
+      "address": "Garderveien 20",
+      "source": "https://www.follogront.no/",
+      "sources": [
+        {
+          "id": "manual_follo_gront_nordre_frogn_frogn",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_follo_gront_nordre_frogn_frogn",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/follo-gront-nordre-frogn"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_linnestad_gaard_aas",
+      "name": "Linnestad Gård",
+      "country": "Norway",
+      "region": "Akershus",
+      "municipality": "Ås",
+      "products": [],
+      "website": "https://www.linnestad.org/",
+      "lat": 59.6535254,
+      "lon": 10.7499773,
+      "address": "Børsumveien 51",
+      "source": "https://www.linnestad.org/",
+      "sources": [
+        {
+          "id": "manual_linnestad_gaard_aas",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_linnestad_gaard_aas",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/akershus/linnestad-gard"
+        },
+        {
+          "id": "manual_linnestad_gaard_aas",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/linnestad-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_vestre_frogner_gaard_baerum",
+      "name": "Vestre Frogner Gård",
+      "country": "Norway",
+      "region": "Akershus",
+      "municipality": "Bærum",
+      "products": [],
+      "website": "http://vestrefrognergaard.no",
+      "lat": 59.9265411,
+      "lon": 10.4577369,
+      "address": "Frogner-tandbergveien 18",
+      "source": "https://www.vestrefrognergaard.no/",
+      "sources": [
+        {
+          "id": "manual_vestre_frogner_gaard_baerum",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_vestre_frogner_gaard_baerum",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/akershus/vestre-frogner-gard"
+        }
+      ],
+      "sales_channel": [
+        "selvplukk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_bjorke_gaard_honefoss_hole",
+      "name": "Bjørke Gård",
+      "country": "Norway",
+      "region": "Buskerud",
+      "municipality": "Hole",
+      "products": [],
+      "website": "https://bjorkegard.no/",
+      "lat": 60.1126731,
+      "lon": 10.2748446,
+      "address": "Bjørkeveien 25",
+      "source": "https://bjorkegard.no/",
+      "sources": [
+        {
+          "id": "manual_bjorke_gaard_honefoss_hole",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_bjorke_gaard_honefoss_hole",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/bjorke-gard-honefoss"
+        },
+        {
+          "id": "manual_bjorke_gaard_honefoss_hole",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/buskerud/bjorke-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_buttedal_gaard_lier",
+      "name": "Buttedal gård",
+      "country": "Norway",
+      "region": "Buskerud",
+      "municipality": "Lier",
+      "products": [],
+      "website": "https://buttedalgard.no/",
+      "lat": 59.8212977,
+      "lon": 10.2567766,
+      "address": "Buttedalveien 3",
+      "source": "https://buttedalgard.no/selvplukk/",
+      "sources": [
+        {
+          "id": "manual_buttedal_gaard_lier",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_buttedal_gaard_lier",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/buskerud/buttedal-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_hamarsboen_gard_hol",
+      "name": "Hamarsbøen gard",
+      "country": "Norway",
+      "region": "Buskerud",
+      "municipality": "Hol",
+      "products": [],
+      "website": "https://www.hamarsboen.no",
+      "lat": 60.545641,
+      "lon": 8.1865913,
+      "address": "Havsdalsvegen 212",
+      "source": "https://www.hamarsboen.no/",
+      "sources": [
+        {
+          "id": "manual_hamarsboen_gard_hol",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_hamarsboen_gard_hol",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/hamarsbon-gard/"
+        },
+        {
+          "id": "manual_hamarsboen_gard_hol",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/hamarsboeen-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_haugerud_gaard_ovre_eiker",
+      "name": "Haugerud Gård",
+      "country": "Norway",
+      "region": "Buskerud",
+      "municipality": "Øvre Eiker",
+      "products": [],
+      "website": "https://www.haugerudregenerativ.no",
+      "lat": 59.224941,
+      "lon": 10.9642443,
+      "address": "Haugerudveien 17",
+      "source": "https://haugerudregenerativ.no/",
+      "sources": [
+        {
+          "id": "manual_haugerud_gaard_ovre_eiker",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_haugerud_gaard_ovre_eiker",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/haugerud-gard"
+        }
+      ],
+      "sales_channel": [
+        "reko"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_sondre_roine_gaard_lier",
+      "name": "Søndre Røine Gård",
+      "country": "Norway",
+      "region": "Buskerud",
+      "municipality": "Lier",
+      "products": [],
+      "website": "https://sondreroine.no/",
+      "lat": 59.9347795,
+      "lon": 10.26853,
+      "address": "Røineveien 20",
+      "source": "https://sondreroine.no/",
+      "sources": [
+        {
+          "id": "manual_sondre_roine_gaard_lier",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_sondre_roine_gaard_lier",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/buskerud/sondre-roine-gard"
+        },
+        {
+          "id": "manual_sondre_roine_gaard_lier",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/soendre-roeine-gaard"
+        }
+      ],
+      "sales_channel": [
+        "selvplukk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_tranbyhagen_lier",
+      "name": "Tranbyhagen",
+      "country": "Norway",
+      "region": "Buskerud",
+      "municipality": "Lier",
+      "products": [],
+      "website": "https://tranbyhagen.no",
+      "lat": 59.8313995,
+      "lon": 10.2912491,
+      "address": "Rotuveien 9",
+      "source": "https://tranbyhagen.no/",
+      "sources": [
+        {
+          "id": "manual_tranbyhagen_lier",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_tranbyhagen_lier",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/tranbyhagen"
+        }
+      ],
+      "sales_channel": [
+        "selvplukk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_valdresporten_kro_ringerike",
+      "name": "Valdresporten Kro",
+      "country": "Norway",
+      "region": "Buskerud",
+      "municipality": "Ringerike",
+      "products": [],
+      "website": "https://www.valdresporten.no/",
+      "lat": 60.5843091,
+      "lon": 9.9845631,
+      "address": "Ådalsveien 1365",
+      "source": "https://valdresporten.no/om-oss/",
+      "sources": [
+        {
+          "id": "manual_valdresporten_kro_ringerike",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_valdresporten_kro_ringerike",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/valdresporten-kro/"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "no"
+    },
+    {
+      "id": "manual_aal_markedshage_aal",
+      "name": "Ål Markedshage",
+      "country": "Norway",
+      "region": "Buskerud",
+      "municipality": "Ål",
+      "products": [],
+      "website": "https://aalmarkedshage.no/",
+      "lat": 60.629904,
+      "lon": 8.5250142,
+      "address": "Øvre-Ålsvegen 259",
+      "source": "https://aalmarkedshage.no/category/fa-tak-i-gronnsaker/",
+      "sources": [
+        {
+          "id": "manual_aal_markedshage_aal",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_aal_markedshage_aal",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/aal-markedshage/"
+        },
+        {
+          "id": "manual_aal_markedshage_aal",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/buskerud/al-markedshage"
+        }
+      ],
+      "sales_channel": [
+        "selvplukk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_mathilassi_gaard_alta_alta",
+      "name": "Mathilassi Gård",
+      "country": "Norway",
+      "region": "Finnmark",
+      "municipality": "Alta",
+      "products": [],
+      "website": "https://www.mathilassigard.no",
+      "lat": 69.9453097,
+      "lon": 23.2378212,
+      "address": "Skoddevarre 2",
+      "source": "https://www.mathilassigard.no/vare-produkter/",
+      "sources": [
+        {
+          "id": "manual_mathilassi_gaard_alta_alta",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_mathilassi_gaard_alta_alta",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/mathilassi-gard-alta"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_alm_ostre_gaardsbutikk_stange",
+      "name": "Alm Østre - gårdsbutikk",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Stange",
+      "products": [],
+      "website": "https://almostre.no/salg/salg-gardsprodukter/",
+      "lat": 60.7049481,
+      "lon": 11.141969,
+      "address": "Almsgutua 59",
+      "source": "https://almostre.no/salg/salg-gardsprodukter/",
+      "sources": [
+        {
+          "id": "manual_alm_ostre_gaardsbutikk_stange",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_alm_ostre_gaardsbutikk_stange",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/alm-oestre-gaardsbutikk"
+        },
+        {
+          "id": "manual_alm_ostre_gaardsbutikk_stange",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/alm-ostre-gard"
+        },
+        {
+          "id": "manual_alm_ostre_gaardsbutikk_stange",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/alm-ostre/"
+        },
+        {
+          "id": "manual_alm_ostre_gaardsbutikk_stange",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/innlandet/alm-ostre"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_brennholen_gaard_loten",
+      "name": "Brennholen Gård",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Løten",
+      "products": [],
+      "website": "https://www.brennholengard.no/",
+      "lat": 60.8635251,
+      "lon": 11.3633563,
+      "address": "Heimdalsvegen 202",
+      "source": "https://www.brennholengard.no/utsalgssteder/",
+      "sources": [
+        {
+          "id": "manual_brennholen_gaard_loten",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_brennholen_gaard_loten",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/brennholen-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_fortuna_gaard_tynset",
+      "name": "Fortuna Gård",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Tynset",
+      "products": [],
+      "website": "https://www.fortunagaard.no/",
+      "lat": 62.549883,
+      "lon": 10.335007,
+      "address": "Kvikneveien 4158",
+      "source": "https://www.fortunagaard.no/",
+      "sources": [
+        {
+          "id": "manual_fortuna_gaard_tynset",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_fortuna_gaard_tynset",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/innlandet/fortuna-gard"
+        }
+      ],
+      "sales_channel": [
+        "reko"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_haalistolen_vid_bygdin_sommerstol_vang",
+      "name": "Hålistølen vid Bygdin",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Vang",
+      "products": [],
+      "website": "https://sygarden.no/",
+      "lat": 61.3315227,
+      "lon": 8.7923113,
+      "address": "Bygdisheimvegen 17",
+      "source": "https://sygarden.no/",
+      "sources": [
+        {
+          "id": "manual_haalistolen_vid_bygdin_sommerstol_vang",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_haalistolen_vid_bygdin_sommerstol_vang",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/sygarden-i-halien-halistolen-vid-bygdin/"
+        },
+        {
+          "id": "manual_sygarden_i_haalien_haalistolen_vid_bygdin_vang",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/sygarden-i-haalien-haalistoelen-vid-bygdin"
+        }
+      ],
+      "sales_channel": [
+        "reko"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_jotunheim_fisk_gausdal",
+      "name": "Jotunheim Fisk",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Gausdal",
+      "products": [],
+      "website": "https://jotunheimfisk.no/",
+      "lat": 61.410218,
+      "lon": 9.562296,
+      "address": "Espedalsvegen 1460",
+      "source": "https://jotunheimfisk.no/",
+      "sources": [
+        {
+          "id": "manual_jotunheim_fisk_gausdal",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_jotunheim_fisk_gausdal",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/innlandet/jotunheim-fisk"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_jorstad_hjort_oystre_slidre_oystre_slidre",
+      "name": "Jørstad Hjort",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Øystre Slidre",
+      "products": [],
+      "website": "https://www.ivaldres.no/lokal-mat-valdres/",
+      "lat": 59.8133557,
+      "lon": 5.2652972,
+      "address": "Stølsvegen 12",
+      "source": "https://www.ivaldres.no/lokal-mat-valdres/",
+      "sources": [
+        {
+          "id": "manual_jorstad_hjort_oystre_slidre_oystre_slidre",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_jorstad_hjort_oystre_slidre_oystre_slidre",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/jorstad-hjort-oystre-slidre"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_korsviken_gaard_ringsaker",
+      "name": "Korsviken gård",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Ringsaker",
+      "products": [],
+      "website": "https://www.korsvikengard.no/",
+      "lat": 61.0115705,
+      "lon": 10.5502565,
+      "address": "Nordre Kongsveg 120",
+      "source": "https://www.korsvikengard.no/om-oss",
+      "sources": [
+        {
+          "id": "manual_korsviken_gaard_ringsaker",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_korsviken_gaard_ringsaker",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/innlandet/korsviken-gard"
+        }
+      ],
+      "sales_channel": [
+        "reko"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_kvarstad_gaard_i_ringsaker_ringsaker",
+      "name": "Kvarstad Gård i Ringsaker",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Ringsaker",
+      "products": [],
+      "website": "https://kvarstad-gaard.no/",
+      "lat": 60.8734792,
+      "lon": 10.8553542,
+      "address": "Rørsvegen 240",
+      "source": "https://kvarstad-gaard.no/Gardsbutikk.html",
+      "sources": [
+        {
+          "id": "manual_kvarstad_gaard_i_ringsaker_ringsaker",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_kvarstad_gaard_i_ringsaker_ringsaker",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/innlandet/kvarstad-gard-i-ringsaker"
+        },
+        {
+          "id": "manual_kvarstad_gaard_i_ringsaker_ringsaker",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/kvarstad-sjokolade/"
+        },
+        {
+          "id": "manual_kvarstad_gaard_ringsaker",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/kvarstad-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_molstad_gaard_ringsaker",
+      "name": "Mølstad gård",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Ringsaker",
+      "products": [],
+      "website": "https://www.moelstad.no/",
+      "lat": 60.7677294,
+      "lon": 10.9294381,
+      "address": "Mølstadvegen 118",
+      "source": "https://www.moelstad.no/",
+      "sources": [
+        {
+          "id": "manual_molstad_gaard_ringsaker",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_molstad_gaard_ringsaker",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/innlandet/molstad-gard"
+        },
+        {
+          "id": "manual_molstad_gaard_ringsaker",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/molstad-vestre/"
+        },
+        {
+          "id": "manual_molstad_gaard_ringsaker_2",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/molstad-gard"
+        }
+      ],
+      "sales_channel": [
+        "selvplukk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_nesteby_ovre_alvdal",
+      "name": "Nesteby Øvre",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Alvdal",
+      "products": [],
+      "website": "https://www.facebook.com/profile.php?id=61572266740559",
+      "lat": 62.0922677,
+      "lon": 10.6640143,
+      "address": "Kvebergsveien 63",
+      "source": "https://www.alvdalmiv.no/2025/bygdeliv/na-kan-du-kjope-mjolk-pa-nesteby-ovre-nar-du-vil/",
+      "sources": [
+        {
+          "id": "manual_nesteby_ovre_alvdal",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_nesteby_ovre_alvdal",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/nesteby-ovre/"
+        },
+        {
+          "id": "manual_nesteby_ovre_alvdal",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/innlandet/nesteby-ovre"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "no"
+    },
+    {
+      "id": "manual_ousdal_gaard_norsk_spelt_as_ringsaker",
+      "name": "Ousdal Gård",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Ringsaker",
+      "products": [],
+      "website": "https://www.ousdalgard.no/",
+      "lat": 60.7905871,
+      "lon": 10.9186863,
+      "address": "Duengerhøgda 569",
+      "source": "https://www.ousdalgard.no/",
+      "sources": [
+        {
+          "id": "manual_ousdal_gaard_norsk_spelt_as_ringsaker",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_ousdal_gaard_norsk_spelt_as_ringsaker",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/ousdal-gard-norsk-spelt-as"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_setton_gaard_sondre_land",
+      "name": "Setton Gård",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Søndre Land",
+      "products": [],
+      "website": "https://setton.no/",
+      "lat": 61.4037067,
+      "lon": 10.2034998,
+      "address": "Vestsidevegen 372",
+      "source": "https://setton.no/salgoglevering/",
+      "sources": [
+        {
+          "id": "manual_setton_gaard_sondre_land",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_setton_gaard_sondre_land",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/innlandet/setton-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_sygarden_i_haalien_vang",
+      "name": "Sygarden i Hålien",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Vang",
+      "products": [],
+      "website": "https://sygarden.no",
+      "lat": 61.1453495,
+      "lon": 8.8589299,
+      "address": "Hørevegen 42",
+      "source": "https://sygarden.no/",
+      "sources": [
+        {
+          "id": "manual_sygarden_i_haalien_vang",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_sygarden_i_haalien_vang",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/innlandet/sygarden-i-halien"
+        },
+        {
+          "id": "manual_sygarden_i_haalien_vang",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/sygarden-i-haalien"
+        },
+        {
+          "id": "manual_sygarden_i_haalien_vang",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/sygarden-i-halien/"
+        }
+      ],
+      "sales_channel": [
+        "reko"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_tunnbrottet_gaard_tynset",
+      "name": "Tunnbrottet gård",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Tynset",
+      "products": [],
+      "website": "https://www.tunnbrottet.no/nb_NO/",
+      "lat": 62.3674156,
+      "lon": 10.6257456,
+      "address": "Myrvangveien 140",
+      "source": "https://www.tunnbrottet.no/",
+      "sources": [
+        {
+          "id": "manual_tunnbrottet_gaard_tynset",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_tunnbrottet_gaard_tynset",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/innlandet/tunnbrottet-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_ystelyst_haandverksysteri_gausdal",
+      "name": "Ystelyst Håndverksysteri",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Gausdal",
+      "products": [],
+      "website": "https://www.ystelyst.no/",
+      "lat": 61.1458214,
+      "lon": 10.1752223,
+      "address": "Auggedalsvegen 634",
+      "source": "https://www.ystelyst.no/utsalgssteder-2/",
+      "sources": [
+        {
+          "id": "manual_ystelyst_haandverksysteri_gausdal",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_ystelyst_haandverksysteri_gausdal",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/innlandet/ystelyst-handverksysteri"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk",
+        "reko"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_bjartmars_favorittkro_averoy",
+      "name": "Bjartmars Favorittkro",
+      "country": "Norway",
+      "region": "Møre og Romsdal",
+      "municipality": "Averøy",
+      "products": [],
+      "website": "http://www.favorittkro.no/",
+      "lat": 63.0119075,
+      "lon": 7.4271212,
+      "address": "Utheimsveien 97",
+      "source": "https://favorittkro.no/",
+      "sources": [
+        {
+          "id": "manual_bjartmars_favorittkro_averoy",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_bjartmars_favorittkro_averoy",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/bjartmars-favorittkro"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_klokkargarden_hareid",
+      "name": "Klokkargarden",
+      "country": "Norway",
+      "region": "Møre og Romsdal",
+      "municipality": "Hareid",
+      "products": [],
+      "website": "https://klokkargarden.com",
+      "lat": 62.368951,
+      "lon": 6.0001238,
+      "address": "Hareidsvegen 139A",
+      "source": "https://klokkargarden.com/",
+      "sources": [
+        {
+          "id": "manual_klokkargarden_hareid",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_klokkargarden_hareid",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/klokkargarden"
+        }
+      ],
+      "sales_channel": [
+        "selvplukk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_vollan_gaard_rauma",
+      "name": "Vollan Gård",
+      "country": "Norway",
+      "region": "Møre og Romsdal",
+      "municipality": "Rauma",
+      "products": [],
+      "website": "https://vollangaard.no/",
+      "lat": 62.6269305,
+      "lon": 7.4862095,
+      "address": "Rødvenvegen 555",
+      "source": "https://www.vollangaard.no/",
+      "sources": [
+        {
+          "id": "manual_vollan_gaard_rauma",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_vollan_gaard_rauma",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/vollan-gard/"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_aimees_farm_vestvaagoy",
+      "name": "Aimees Farm",
+      "country": "Norway",
+      "region": "Nordland",
+      "municipality": "Vestvågøy",
+      "products": [],
+      "website": "https://aimeesfarm.no",
+      "lat": 68.1158835,
+      "lon": 13.7910056,
+      "address": "Bakeriveien 34",
+      "source": "https://aimeesfarm.no/gardsbutikk",
+      "sources": [
+        {
+          "id": "manual_aimees_farm_vestvaagoy",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_aimees_farm_vestvaagoy",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/aimees-farm/"
+        },
+        {
+          "id": "manual_aimees_farm_vestvaagoy_2",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/nordland/aimees-farm"
+        },
+        {
+          "id": "manual_aimees_farm_vestvaagoy_3",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/aimees-farm"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk",
+        "reko"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_bygdo_kongsgaard_gaardsbutikk_oslo",
+      "name": "Bygdø Kongsgård",
+      "country": "Norway",
+      "region": "Oslo",
+      "municipality": "Oslo",
+      "products": [],
+      "website": "https://bygdokongsgard.no",
+      "lat": 59.9097909,
+      "lon": 10.6850466,
+      "address": "Museumsveien 15",
+      "source": "https://bygdokongsgard.no/",
+      "sources": [
+        {
+          "id": "manual_bygdo_kongsgaard_gaardsbutikk_oslo",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_bygdo_kongsgaard_gaardsbutikk_oslo",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/bygdo-kongsgard-gardsbutikk"
+        },
+        {
+          "id": "manual_bygdo_kongsgaard_gaardsbutikk_oslo",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/oslo/bygdo-kongsgard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_bakkevig_gard_tysvaer",
+      "name": "Bakkevig Gard",
+      "country": "Norway",
+      "region": "Rogaland",
+      "municipality": "Tysvær",
+      "products": [],
+      "website": "https://bakkevig-gard.no/",
+      "lat": 59.2922094,
+      "lon": 5.6474877,
+      "address": "Liarvågvegen 681",
+      "source": "https://bakkevig-gard.no/Garden/",
+      "sources": [
+        {
+          "id": "manual_bakkevig_gard_tysvaer",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_bakkevig_gard_tysvaer",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/bakkevig-gard/"
+        },
+        {
+          "id": "manual_bakkevig_gard_tysvaer",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/rogaland/bakkevig-gard"
+        },
+        {
+          "id": "manual_bakkevig_gard_tysvaer",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/bakkevig-gard"
+        }
+      ],
+      "sales_channel": [
+        "reko"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_fattnes_bakeri_suldal",
+      "name": "Fattnes Bakeri",
+      "country": "Norway",
+      "region": "Rogaland",
+      "municipality": "Suldal",
+      "products": [],
+      "website": null,
+      "lat": 59.5352119,
+      "lon": 6.2922994,
+      "address": "Fattnesvegen 383",
+      "source": "https://www.visitsuldal.no/mat-overnatting/ryfylkemuseet-museumsbutikk-sand",
+      "sources": [
+        {
+          "id": "manual_fattnes_bakeri_suldal",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_fattnes_bakeri_suldal",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/fattnes-bakeri"
+        },
+        {
+          "id": "manual_fattnes_bakeri_suldal",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/fattnes-bakeri/"
+        },
+        {
+          "id": "manual_fattnes_bakeri_suldal",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/rogaland/fattnes-bakeri"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_hogganvik_landsby_vindafjord",
+      "name": "Hogganvik Landsby",
+      "country": "Norway",
+      "region": "Rogaland",
+      "municipality": "Vindafjord",
+      "products": [],
+      "website": "https://hogganvik.camphill.no/",
+      "lat": 59.4779616,
+      "lon": 5.9242022,
+      "address": "Hogganvikvegen 28",
+      "source": "https://hogganvik.camphill.no/nyhetsarkiv_2/grannaravis-onskjer-velkommen-til-gardsbutikk",
+      "sources": [
+        {
+          "id": "manual_hogganvik_landsby_vindafjord",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_hogganvik_landsby_vindafjord",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/hogganvik-landsby/"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "no"
+    },
+    {
+      "id": "manual_veen_gardsmat_bjerkreim_bjerkreim",
+      "name": "Veen Gardsmat",
+      "country": "Norway",
+      "region": "Rogaland",
+      "municipality": "Bjerkreim",
+      "products": [],
+      "website": "https://www.veengard.no",
+      "lat": 58.7447558,
+      "lon": 6.2159501,
+      "address": "Gloppedalsvegen 1663",
+      "source": "https://www.veengard.no/",
+      "sources": [
+        {
+          "id": "manual_veen_gardsmat_bjerkreim_bjerkreim",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_veen_gardsmat_bjerkreim_bjerkreim",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/veen-gardsmat-bjerkreim"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_hoppestad_mais_skien_skien",
+      "name": "Hoppestad Mais",
+      "country": "Norway",
+      "region": "Telemark",
+      "municipality": "Skien",
+      "products": [],
+      "website": "https://www.hoppestadmais.com",
+      "lat": 59.2565361,
+      "lon": 9.5659203,
+      "address": "Hoppestadvegen 330",
+      "source": "https://www.hoppestadmais.com/",
+      "sources": [
+        {
+          "id": "manual_hoppestad_mais_skien_skien",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_hoppestad_mais_skien_skien",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/hoppestad-mais-skien"
+        },
+        {
+          "id": "manual_hoppestad_mais_skien_skien",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/telemark/hoppestad-mais"
+        }
+      ],
+      "sales_channel": [
+        "selvplukk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_mustvedt_gaard_skien_skien",
+      "name": "Mustvedt Gård",
+      "country": "Norway",
+      "region": "Telemark",
+      "municipality": "Skien",
+      "products": [],
+      "website": "https://www.mustvedt.no",
+      "lat": 59.2297528,
+      "lon": 9.632923,
+      "address": "Børsesjøvegen 115",
+      "source": "https://www.mustvedt.no/",
+      "sources": [
+        {
+          "id": "manual_mustvedt_gaard_skien_skien",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_mustvedt_gaard_skien_skien",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/mustvedt-gard-skien"
+        },
+        {
+          "id": "manual_mustvedt_gaard_skien_skien",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/mustvedt-gard/"
+        },
+        {
+          "id": "manual_mustvedt_gaard_skien_skien",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/telemark/mustvedt-gard"
+        }
+      ],
+      "sales_channel": [
+        "selvplukk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_nylende_gard_nissedal",
+      "name": "Nylende gard",
+      "country": "Norway",
+      "region": "Telemark",
+      "municipality": "Nissedal",
+      "products": [],
+      "website": "http://www.nylendegard.weebly.com/",
+      "lat": 59.1617924,
+      "lon": 8.5338939,
+      "address": "Grimstveitvegen 4",
+      "source": "https://nylendegard.weebly.com/bestill-garingrdsprodukter.html",
+      "sources": [
+        {
+          "id": "manual_nylende_gard_nissedal",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_nylende_gard_nissedal",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/nylende-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_solvang_gaard_midt_telemark",
+      "name": "Solvang Gård",
+      "country": "Norway",
+      "region": "Telemark",
+      "municipality": "Midt-Telemark",
+      "products": [],
+      "website": "https://solvanggard.com",
+      "lat": 59.4213662,
+      "lon": 9.0504504,
+      "address": "Bergenvegen 18",
+      "source": "https://solvanggard.com/",
+      "sources": [
+        {
+          "id": "manual_solvang_gaard_midt_telemark",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_solvang_gaard_midt_telemark",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/solvang-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_vardnes_urtegaard_senja",
+      "name": "Vardnes Urtegård",
+      "country": "Norway",
+      "region": "Troms",
+      "municipality": "Senja",
+      "products": [],
+      "website": "https://embracelife.no",
+      "lat": 69.3617352,
+      "lon": 18.0904181,
+      "address": "Vardnesveien 132",
+      "source": "https://embracelife.no/kontakt.html",
+      "sources": [
+        {
+          "id": "manual_vardnes_urtegaard_senja",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_vardnes_urtegaard_senja",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/vardnes-urtegard"
+        },
+        {
+          "id": "manual_vardnes_urtegaard_senja",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/vardnes-urtegard/"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "no"
+    },
+    {
+      "id": "manual_elvekanten_ysteri_namsskogan_namsskogan",
+      "name": "Elvekanten Ysteri",
+      "country": "Norway",
+      "region": "Trøndelag",
+      "municipality": "Namsskogan",
+      "products": [],
+      "website": "https://gammelerik.no",
+      "lat": 64.9282159,
+      "lon": 13.1595087,
+      "address": "Namsskoganveien 14",
+      "source": "https://gammelerik.no/",
+      "sources": [
+        {
+          "id": "manual_elvekanten_ysteri_namsskogan_namsskogan",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_elvekanten_ysteri_namsskogan_namsskogan",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/elvekanten-ysteri-namsskogan"
+        },
+        {
+          "id": "manual_elvekanten_ysteri_namsskogan_namsskogan",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/gammel-erik/"
+        },
+        {
+          "id": "manual_elvekanten_ysteri_namsskogan_namsskogan",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/trondelag/gammel-erik"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "no"
+    },
+    {
+      "id": "manual_hammer_gaard_aasen_levanger",
+      "name": "Hammer Gård",
+      "country": "Norway",
+      "region": "Trøndelag",
+      "municipality": "Levanger",
+      "products": [],
+      "website": "https://www.hammergard.no",
+      "lat": 63.6260369,
+      "lon": 11.0675044,
+      "address": "Gamle E6 95",
+      "source": "https://www.hammergard.no/gaardsbutikk/",
+      "sources": [
+        {
+          "id": "manual_hammer_gaard_aasen_levanger",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_hammer_gaard_aasen_levanger",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/hammer-gard-asen"
+        },
+        {
+          "id": "manual_hammer_gaard_aasen_levanger",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/hammer-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "no"
+    },
+    {
+      "id": "manual_holstad_gaard_namsos",
+      "name": "Holstad Gård",
+      "country": "Norway",
+      "region": "Trøndelag",
+      "municipality": "Namsos",
+      "products": [],
+      "website": "https://www.holstadgard.no/",
+      "lat": 64.195587,
+      "lon": 11.218257,
+      "address": "Namsosvegen 2564",
+      "source": "https://www.holstadgard.no/livet-paring-holstad-garingrd.html",
+      "sources": [
+        {
+          "id": "manual_holstad_gaard_namsos",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_holstad_gaard_namsos",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/trondelag/holstad-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_lillelunden_gaardskjokken_stjordal_stjordal",
+      "name": "Lillelunden Gårdskjøkken",
+      "country": "Norway",
+      "region": "Trøndelag",
+      "municipality": "Stjørdal",
+      "products": [],
+      "website": "https://lillelunden.no/",
+      "lat": 63.5056286,
+      "lon": 11.07343,
+      "address": "Lundvegen 45",
+      "source": "https://lillelunden.no/",
+      "sources": [
+        {
+          "id": "manual_lillelunden_gaardskjokken_stjordal_stjordal",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_lillelunden_gaardskjokken_stjordal_stjordal",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/lillelunden-gardskjokken-stjordal"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_nordheim_gaard_froya",
+      "name": "Nordheim gård",
+      "country": "Norway",
+      "region": "Trøndelag",
+      "municipality": "Frøya",
+      "products": [],
+      "website": "https://nordheimgard.no",
+      "lat": 63.7020357,
+      "lon": 8.8303336,
+      "address": "Karvikveien 16",
+      "source": "https://www.nordheimgard.no/gardsutsalg/",
+      "sources": [
+        {
+          "id": "manual_nordheim_gaard_froya",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_nordheim_gaard_froya",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/trondelag/nordheim-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_nordmeland_gaardshotell_as_osen",
+      "name": "Nordmeland Gårdshotell as",
+      "country": "Norway",
+      "region": "Trøndelag",
+      "municipality": "Osen",
+      "products": [],
+      "website": "https://nordmeland.no",
+      "lat": 64.290874,
+      "lon": 10.5469622,
+      "address": "Steinsdalsveien 221",
+      "source": "https://nordmeland.no/gardsmat/",
+      "sources": [
+        {
+          "id": "manual_nordmeland_gaardshotell_as_osen",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_nordmeland_gaardshotell_as_osen",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/trondelag/nordmeland-gardshotell-as"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_baertur_hof_vestfold_holmestrand",
+      "name": "Bærtur",
+      "country": "Norway",
+      "region": "Vestfold",
+      "municipality": "Holmestrand",
+      "products": [],
+      "website": "https://www.bertur.no",
+      "lat": 58.9430852,
+      "lon": 5.7310857,
+      "address": "Vassåsveien 20",
+      "source": "https://www.bertur.no/produkter",
+      "sources": [
+        {
+          "id": "manual_baertur_hof_vestfold_holmestrand",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_baertur_hof_vestfold_holmestrand",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/baertur-hof-vestfold"
+        },
+        {
+          "id": "manual_baertur_hof_vestfold_holmestrand",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/vestfold/baertur"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_furu_egg_sandefjord_sandefjord",
+      "name": "Furu Egg",
+      "country": "Norway",
+      "region": "Vestfold",
+      "municipality": "Sandefjord",
+      "products": [],
+      "website": "https://www.furuegg.no",
+      "lat": 59.1085462,
+      "lon": 10.1720725,
+      "address": "Furustadlia 30",
+      "source": "https://furuegg.no/gardsbutikk/",
+      "sources": [
+        {
+          "id": "manual_furu_egg_sandefjord_sandefjord",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_furu_egg_sandefjord_sandefjord",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/furu-egg-sandefjord"
+        },
+        {
+          "id": "manual_furu_egg_sandefjord_sandefjord",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/furu-egg-gardsbutikk/"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_hem_gaard_holmestrand",
+      "name": "Hem Gård",
+      "country": "Norway",
+      "region": "Vestfold",
+      "municipality": "Holmestrand",
+      "products": [],
+      "website": "https://matrikevestfold.no/hem-gard/",
+      "lat": 59.365372,
+      "lon": 10.3728569,
+      "address": "Hemsveien 14",
+      "source": "https://matrikevestfold.no/tag/gardsbutikk/",
+      "sources": [
+        {
+          "id": "manual_hem_gaard_holmestrand",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_hem_gaard_holmestrand",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/hem-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_holt_gaard_undrumsdal_tonsberg",
+      "name": "Holt Gård, Undrumsdal",
+      "country": "Norway",
+      "region": "Vestfold",
+      "municipality": "Tønsberg",
+      "products": [],
+      "website": "http://www.holtgard.no/",
+      "lat": 59.3528308,
+      "lon": 10.3508048,
+      "address": "Grøumveien 229",
+      "source": "https://www.holtgard.no/",
+      "sources": [
+        {
+          "id": "manual_holt_gaard_undrumsdal_tonsberg",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_holt_gaard_undrumsdal_tonsberg",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/holt-gaard-undrumsdal"
+        },
+        {
+          "id": "manual_holt_gaard_undrumsdal_tonsberg",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/holt-gard-tonsberg/"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_lofseik_gaard_eik_tonsberg_tonsberg",
+      "name": "Lofseik Gård",
+      "country": "Norway",
+      "region": "Vestfold",
+      "municipality": "Tønsberg",
+      "products": [],
+      "website": "https://www.lofseik.com",
+      "lat": 59.3015776,
+      "lon": 10.4279417,
+      "address": "Vestbakken 7",
+      "source": "https://www.lofseik.com/om-garden",
+      "sources": [
+        {
+          "id": "manual_lofseik_gaard_eik_tonsberg_tonsberg",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_lofseik_gaard_eik_tonsberg_tonsberg",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/lofseik-gard-eik-tonsberg"
+        },
+        {
+          "id": "manual_lofseik_gaard_eik_tonsberg_tonsberg",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/vestfold/lofseik-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_martinsen_jordbaer_larvik",
+      "name": "Martinsen Jordbær",
+      "country": "Norway",
+      "region": "Vestfold",
+      "municipality": "Larvik",
+      "products": [],
+      "website": "https://tjollinggardane.no/martinsen/",
+      "lat": 59.0745526,
+      "lon": 10.1387934,
+      "address": "Lindhjemveien 171",
+      "source": "https://tjollinggardane.no/om-oss/",
+      "sources": [
+        {
+          "id": "manual_martinsen_jordbaer_larvik",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_martinsen_jordbaer_larvik",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/vestfold/martinsen-jordbaer"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_moskvil_baer_horten",
+      "name": "Moskvil Bær",
+      "country": "Norway",
+      "region": "Vestfold",
+      "municipality": "Horten",
+      "products": [],
+      "website": "https://xn--moskvilbr-n3a.no/",
+      "lat": 59.4095103,
+      "lon": 10.3664857,
+      "address": "Moskvilveien 20",
+      "source": "https://www.xn--moskvilbr-n3a.no/",
+      "sources": [
+        {
+          "id": "manual_moskvil_baer_horten",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_moskvil_baer_horten",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/vestfold/moskvil-baer"
+        }
+      ],
+      "sales_channel": [
+        "selvplukk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_nordre_rod_gaard_holmestrand",
+      "name": "Nordre Rød Gård",
+      "country": "Norway",
+      "region": "Vestfold",
+      "municipality": "Holmestrand",
+      "products": [],
+      "website": "https://nordrerodgaard.no/",
+      "lat": 59.463287,
+      "lon": 10.2587878,
+      "address": "Korsgårdsveien 52",
+      "source": "https://nordrerodgaard.no/",
+      "sources": [
+        {
+          "id": "manual_nordre_rod_gaard_holmestrand",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_nordre_rod_gaard_holmestrand",
+          "kind": "directory:Odelsarv",
+          "url": "https://odelsarv.no/gard/nordre-rod-gard"
+        },
+        {
+          "id": "manual_nordre_rod_gaard_holmestrand",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/vestfold/nordre-rod-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "no"
+    },
+    {
+      "id": "manual_tonsberg_gaards_ysteri_og_bakeri_tonsberg",
+      "name": "Tønsberg Gårds Ysteri og Bakeri",
+      "country": "Norway",
+      "region": "Vestfold",
+      "municipality": "Tønsberg",
+      "products": [],
+      "website": "https://xn--tnsbergbakeriet-5tb.no/",
+      "lat": 59.308776,
+      "lon": 10.3237735,
+      "address": "Ramnesveien 133",
+      "source": "https://xn--tnsbergbakeriet-5tb.no/vareutvalg/",
+      "sources": [
+        {
+          "id": "manual_tonsberg_gaards_ysteri_og_bakeri_tonsberg",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_tonsberg_gaards_ysteri_og_bakeri_tonsberg",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/tonsberg-gards-ysteri-og-bakeri/"
+        },
+        {
+          "id": "manual_tonsberg_gaards_ysteri_og_bakeri_tonsberg",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/vestfold/tonsberg-gards-ysteri-og-bakeri"
+        },
+        {
+          "id": "manual_tonsberg_gaards_ysteri_og_bakeri_tonsberg",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/toensberg-gaards-ysteri-og-bakeri"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_bolstad_neverdal_fruktgard_skjolden_sideri_luste",
+      "name": "Bolstad Neverdal Fruktgard",
+      "country": "Norway",
+      "region": "Vestland",
+      "municipality": "Luster",
+      "products": [],
+      "website": "https://siderlandet.no/bolstad-neverdal-fruktgard",
+      "lat": 61.4929343,
+      "lon": 7.6060865,
+      "address": "Høgemovegen 8",
+      "source": "https://www.siderlandet.no/om-oss/",
+      "sources": [
+        {
+          "id": "manual_bolstad_neverdal_fruktgard_skjolden_sideri_luste",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_bolstad_neverdal_fruktgard_skjolden_sideri_luste",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/bolstad-neverdal-fruktgard-skjolden-sideri"
+        },
+        {
+          "id": "manual_bolstad_neverdal_fruktgard_skjolden_sideri_luste",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/vestland/bolstad-neverdal-fruktgard-skjolden-sideri"
+        },
+        {
+          "id": "manual_bolstad_neverdal_fruktgard_skjolden_sideri_luste",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/bolstad-neverdal-fruktgard-skjolden-sideri"
+        },
+        {
+          "id": "manual_bolstad_neverdal_fruktgard_skjolden_sideri_luste",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/bolstad-neverdal/"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_draopar_eidfjord_eidfjord",
+      "name": "Draopar",
+      "country": "Norway",
+      "region": "Vestland",
+      "municipality": "Eidfjord",
+      "products": [],
+      "website": null,
+      "lat": 60.4591606,
+      "lon": 7.0744812,
+      "address": "Tråavegen 11",
+      "source": "https://draopar.no/page-2/",
+      "sources": [
+        {
+          "id": "manual_draopar_eidfjord_eidfjord",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_draopar_eidfjord_eidfjord",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/draopar-eidfjord"
+        },
+        {
+          "id": "manual_draopar_eidfjord_eidfjord",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/draopar/"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_fru_aarviks_vesle_bakeri_bjornafjorden",
+      "name": "Fru Aarviks Vesle Bakeri",
+      "country": "Norway",
+      "region": "Vestland",
+      "municipality": "Bjørnafjorden",
+      "products": [],
+      "website": "https://www.aarvikgard.no/",
+      "lat": 60.137925,
+      "lon": 5.7604249,
+      "address": "Årvikvegen 35",
+      "source": "https://www.aarvikgard.no/",
+      "sources": [
+        {
+          "id": "manual_fru_aarviks_vesle_bakeri_bjornafjorden",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_fru_aarviks_vesle_bakeri_bjornafjorden",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/aarvik-gard/"
+        },
+        {
+          "id": "manual_fru_aarviks_vesle_bakeri_bjornafjorden",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/vestland/aarvik-gard"
+        },
+        {
+          "id": "manual_fru_aarviks_vesle_bakeri_bjornafjorden",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/aarvik-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_kroken_fjordgard_luster",
+      "name": "Kroken Fjordgard",
+      "country": "Norway",
+      "region": "Vestland",
+      "municipality": "Luster",
+      "products": [],
+      "website": "https://www.krokenfjordgard.com/",
+      "lat": 61.338453,
+      "lon": 7.397478,
+      "address": "Sørsidevegen 2286",
+      "source": "https://www.krokenfjordgard.com/",
+      "sources": [
+        {
+          "id": "manual_kroken_fjordgard_luster",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_kroken_fjordgard_luster",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/vestland/kroken-fjordgard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_lundemannsverk_paa_stord_stord",
+      "name": "Lundemannsverk på Stord",
+      "country": "Norway",
+      "region": "Vestland",
+      "municipality": "Stord",
+      "products": [],
+      "website": "https://www.lundemannsverk.no/",
+      "lat": 59.811151,
+      "lon": 5.5110896,
+      "address": "Lundemannsverk 46",
+      "source": "https://www.lundemannsverk.no/om-oss",
+      "sources": [
+        {
+          "id": "manual_lundemannsverk_paa_stord_stord",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_lundemannsverk_paa_stord_stord",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/lundemannsverk/"
+        },
+        {
+          "id": "manual_lundemannsverk_paa_stord_stord",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/lundemannsverk-stord"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_soltun_besoksgard_bergen",
+      "name": "Soltun Besøksgard",
+      "country": "Norway",
+      "region": "Vestland",
+      "municipality": "Bergen",
+      "products": [],
+      "website": "https://soltunbesoksgard.no",
+      "lat": 60.4523795,
+      "lon": 5.4627192,
+      "address": "Garnestangen 60",
+      "source": "https://soltunbesoksgard.no/gardsbutikken/",
+      "sources": [
+        {
+          "id": "manual_soltun_besoksgard_bergen",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_soltun_besoksgard_bergen",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/soltun-besoksgard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_solvang_gardsmat_masfjorden_masfjorden",
+      "name": "Solvang Gardsmat",
+      "country": "Norway",
+      "region": "Vestland",
+      "municipality": "Masfjorden",
+      "products": [],
+      "website": "https://www.solvanggardsmat.no/",
+      "lat": 60.8344611,
+      "lon": 5.261553,
+      "address": "Fensfjordvegen 621",
+      "source": "https://www.solvanggardsmat.no/",
+      "sources": [
+        {
+          "id": "manual_solvang_gardsmat_masfjorden_masfjorden",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_solvang_gardsmat_masfjorden_masfjorden",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/solvang-gardsmat-masfjorden"
+        }
+      ],
+      "sales_channel": [
+        "reko"
+      ],
+      "seasonal": "no"
+    },
+    {
+      "id": "manual_tveitakjerring_tysnes",
+      "name": "Tveitakjerring",
+      "country": "Norway",
+      "region": "Vestland",
+      "municipality": "Tysnes",
+      "products": [],
+      "website": "https://www.tveitakjerring.no/",
+      "lat": 60.006208,
+      "lon": 5.6921751,
+      "address": "Hovlandsstrando 231",
+      "source": "https://www.tveitakjerring.no/g%C3%A5rdsbutikken",
+      "sources": [
+        {
+          "id": "manual_tveitakjerring_tysnes",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_tveitakjerring_tysnes",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/tveitakjerring/"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk",
+        "reko"
+      ],
+      "seasonal": "no"
+    },
+    {
+      "id": "manual_aarvik_gaard_vestland_fredrikstad",
+      "name": "Aarvik Gård",
+      "country": "Norway",
+      "region": "Østfold",
+      "municipality": "Fredrikstad",
+      "products": [],
+      "website": "https://www.aarvikgard.no",
+      "lat": 59.2266072,
+      "lon": 10.9239787,
+      "address": "Th.Thomassens vei 19",
+      "source": "https://www.aarvikgard.no/",
+      "sources": [
+        {
+          "id": "manual_aarvik_gaard_vestland_fredrikstad",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_aarvik_gaard_vestland_fredrikstad",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/aarvik-gard-vestland"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_vegarud_gaardsutsalg_indre_ostfold",
+      "name": "Vegarud Gårdsutsalg",
+      "country": "Norway",
+      "region": "Østfold",
+      "municipality": "Indre Østfold",
+      "products": [],
+      "website": "https://vegarud.no",
+      "lat": 59.5781357,
+      "lon": 11.2567349,
+      "address": "Tenorveien 30",
+      "source": "https://www.vegarud.no/om-oss",
+      "sources": [
+        {
+          "id": "manual_vegarud_gaardsutsalg_indre_ostfold",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_vegarud_gaardsutsalg_indre_ostfold",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/ostfold/vegarud-gardsutsalg"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "no"
+    },
+    {
+      "id": "manual_guse_gaard_kvinesdal",
+      "name": "Guse Gård",
+      "country": "Norway",
+      "region": "Agder",
+      "municipality": "Kvinesdal",
+      "products": [],
+      "website": "https://gusegard.no",
+      "lat": 58.29167,
+      "lon": 6.90833,
+      "address": null,
+      "source": "https://gusegard.no/",
+      "sources": [
+        {
+          "id": "manual_guse_gaard_kvinesdal",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_guse_gaard_kvinesdal",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/guse-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_braanaas_sondre_gaard_lillestrom",
+      "name": "Brånås Søndre gård",
+      "country": "Norway",
+      "region": "Akershus",
+      "municipality": "Lillestrøm",
+      "products": [],
+      "website": "https://www.branasgard.no/",
+      "lat": 59.9893499,
+      "lon": 11.0221517,
+      "address": "Brånåsveien 15",
+      "source": "https://www.branasgard.no/selvplukk",
+      "sources": [
+        {
+          "id": "manual_braanaas_sondre_gaard_lillestrom",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_braanaas_sondre_gaard_lillestrom",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/braanaas-soendre-gaard"
+        },
+        {
+          "id": "manual_braanaas_sondre_gaard_lillestrom",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/branas-sondre-gard"
+        }
+      ],
+      "sales_channel": [
+        "selvplukk",
+        "reko"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_karlsrud_gaard_ski_nordre_follo",
+      "name": "Karlsrud Gård",
+      "country": "Norway",
+      "region": "Akershus",
+      "municipality": "Nordre Follo",
+      "products": [],
+      "website": "https://karlsrudgaard.no/",
+      "lat": 59.757566,
+      "lon": 10.9033759,
+      "address": "Eikjolveien 540 A",
+      "source": "https://karlsrudgaard.no/",
+      "sources": [
+        {
+          "id": "manual_karlsrud_gaard_ski_nordre_follo",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_karlsrud_gaard_ski_nordre_follo",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/karlsrud-gard-ski"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_raanaas_gaard_nes",
+      "name": "Rånås Gård",
+      "country": "Norway",
+      "region": "Akershus",
+      "municipality": "Nes",
+      "products": [],
+      "website": "https://www.gaardsbutikken.net",
+      "lat": 60.0467997,
+      "lon": 11.3337275,
+      "address": "Hvamsvegen 1263",
+      "source": "https://www.gaardsbutikken.net/om-oss/",
+      "sources": [
+        {
+          "id": "manual_raanaas_gaard_nes",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_raanaas_gaard_nes",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/ranas-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_fruktgaarden_svelvik_vestfold_drammen",
+      "name": "Fruktgården",
+      "country": "Norway",
+      "region": "Buskerud",
+      "municipality": "Drammen",
+      "products": [],
+      "website": "https://www.fruktgarden.no/",
+      "lat": 59.617,
+      "lon": 10.398,
+      "address": "Svelvik",
+      "source": "https://www.fruktgarden.no/kontakt-oss",
+      "sources": [
+        {
+          "id": "manual_fruktgaarden_svelvik_vestfold_drammen",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_fruktgaarden_svelvik_vestfold_drammen",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/fruktgarden-svelvik-vestfold"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_helle_kjott_vang",
+      "name": "Helle Kjøtt",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Vang",
+      "products": [],
+      "website": "https://www.hellegard.no/produkter",
+      "lat": 61.09,
+      "lon": 8.72,
+      "address": "Fosheimvegen 83",
+      "source": "https://www.hellegard.no/",
+      "sources": [
+        {
+          "id": "manual_helle_kjott_vang",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_helle_kjott_vang",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/helle-kjott"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_hovdneset_gaard_aamot",
+      "name": "Hovdneset Gård",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Åmot",
+      "products": [],
+      "website": "https://hovdneset.no",
+      "lat": 61.2117652,
+      "lon": 11.3385363,
+      "address": "Hovdneset 58",
+      "source": "https://hovdneset.no/",
+      "sources": [
+        {
+          "id": "manual_hovdneset_gaard_aamot",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_hovdneset_gaard_aamot",
+          "kind": "directory:Odelsarv",
+          "url": "https://odelsarv.no/gard/hovdneset-gard"
+        }
+      ],
+      "sales_channel": [
+        "reko"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_ommang_sondre_gaardsbutikk_loten",
+      "name": "Ommang Søndre Gårdsbutikk",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Løten",
+      "products": [],
+      "website": "https://ommangsondre.wordpress.com/",
+      "lat": 60.802452,
+      "lon": 11.304676,
+      "address": "Løkjavegen 71",
+      "source": "https://ommangsondre.wordpress.com/",
+      "sources": [
+        {
+          "id": "manual_ommang_sondre_gaardsbutikk_loten",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_ommang_sondre_gaardsbutikk_loten",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/innlandet/ommang-sondre-gardsbutikk"
+        },
+        {
+          "id": "manual_ommang_sondre_gaardsbutikk_loten",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/ommang-sondre/"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_piltingsrud_gard_sor_aurdal",
+      "name": "Piltingsrud Gard",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Sør-Aurdal",
+      "products": [],
+      "website": "https://www.piltingsrudgard.no/",
+      "lat": 60.6665,
+      "lon": 9.6886,
+      "address": "Austsidevegen 152",
+      "source": "https://www.piltingsrudgard.no/gardsbutikk",
+      "sources": [
+        {
+          "id": "manual_piltingsrud_gard_sor_aurdal",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_piltingsrud_gard_sor_aurdal",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/piltingsrud-gard/"
+        },
+        {
+          "id": "manual_piltingsrud_gard_begnadalen_sor_aurdal",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/piltingsrud-gard-begnadalen"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk",
+        "reko"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_rondane_mandel_stor_elvdal",
+      "name": "Rondane Mandel",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Stor-Elvdal",
+      "products": [],
+      "website": "https://rondanemandel.no",
+      "lat": 61.528574,
+      "lon": 11.044467,
+      "address": "Storelvdalsveien 4295",
+      "source": "https://www.rondanemandel.no/om-oss/",
+      "sources": [
+        {
+          "id": "manual_rondane_mandel_stor_elvdal",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_rondane_mandel_stor_elvdal",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/innlandet/rondane-mandel"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk",
+        "reko"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_oya_maritim_ringsaker",
+      "name": "Øya Maritim",
+      "country": "Norway",
+      "region": "Innlandet",
+      "municipality": "Ringsaker",
+      "products": [],
+      "website": null,
+      "lat": 60.755002,
+      "lon": 10.948305,
+      "address": "Sund Båthavn",
+      "source": "https://www.midtimjosa.no/hvem-er-vi/hovelsrud-gard",
+      "sources": [
+        {
+          "id": "manual_oya_maritim_ringsaker",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_oya_maritim_ringsaker",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/oya-maritim"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "no"
+    },
+    {
+      "id": "manual_saeterstad_gaard_as_aarborte",
+      "name": "Sæterstad Gård AS",
+      "country": "Norway",
+      "region": "Nordland",
+      "municipality": "Aarborte",
+      "products": [],
+      "website": "https://seterstadgard.no/",
+      "lat": 65.5783,
+      "lon": 14.0433,
+      "address": "Sæterstad Gård",
+      "source": "https://seterstadgard.no/no/velkommen/",
+      "sources": [
+        {
+          "id": "manual_saeterstad_gaard_as_aarborte",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_saeterstad_gaard_as_aarborte",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/saeterstad-gard-as"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_saeterstad_gaard_hattfjelldal_aarborte",
+      "name": "Sæterstad Gård",
+      "country": "Norway",
+      "region": "Nordland",
+      "municipality": "Aarborte",
+      "products": [],
+      "website": "https://seterstadgard.no",
+      "lat": 65.59736,
+      "lon": 13.98791,
+      "address": null,
+      "source": "https://seterstadgard.no/no/velkommen/",
+      "sources": [
+        {
+          "id": "manual_saeterstad_gaard_hattfjelldal_aarborte",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_saeterstad_gaard_hattfjelldal_aarborte",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/saeterstad-gard-hattfjelldal"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_erga_gaardsutsalg_klepp",
+      "name": "Erga Gårdsutsalg",
+      "country": "Norway",
+      "region": "Rogaland",
+      "municipality": "Klepp",
+      "products": [],
+      "website": "https://ergagardsutsalg.no",
+      "lat": 58.77,
+      "lon": 5.6,
+      "address": "Brautveien 520",
+      "source": "https://ergagardsutsalg.no/produkter/",
+      "sources": [
+        {
+          "id": "manual_erga_gaardsutsalg_klepp",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_erga_gaardsutsalg_klepp",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/erga-gardsutsalg"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_fladene_gard_bjerkreim",
+      "name": "Fladene Gard",
+      "country": "Norway",
+      "region": "Rogaland",
+      "municipality": "Bjerkreim",
+      "products": [],
+      "website": "https://www.fladenegard.no",
+      "lat": 58.63333,
+      "lon": 6.08304,
+      "address": null,
+      "source": "https://www.fladenegard.no/om-oss/",
+      "sources": [
+        {
+          "id": "manual_fladene_gard_bjerkreim",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_fladene_gard_bjerkreim",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/fladene-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_loyning_gaard_eigersund",
+      "name": "Løyning Gård",
+      "country": "Norway",
+      "region": "Rogaland",
+      "municipality": "Eigersund",
+      "products": [],
+      "website": "https://loyninggard.no/",
+      "lat": 58.4322,
+      "lon": 5.963069,
+      "address": "103 Løyningsveien",
+      "source": "https://loyninggard.no/gardsutsalg",
+      "sources": [
+        {
+          "id": "manual_loyning_gaard_eigersund",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_loyning_gaard_eigersund",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/rogaland/loyning-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_midtjord_gaard_randaberg_randaberg",
+      "name": "Midtjord Gård",
+      "country": "Norway",
+      "region": "Rogaland",
+      "municipality": "Randaberg",
+      "products": [],
+      "website": "https://hiloge.wixsite.com/midtjord",
+      "lat": 58.99955,
+      "lon": 5.61874,
+      "address": "Grodemveien 106",
+      "source": "https://hiloge.wixsite.com/midtjord",
+      "sources": [
+        {
+          "id": "manual_midtjord_gaard_randaberg_randaberg",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_midtjord_gaard_randaberg_randaberg",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/midtjord-gard-randaberg"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_nyyyt_eigersund",
+      "name": "Nyyyt",
+      "country": "Norway",
+      "region": "Rogaland",
+      "municipality": "Eigersund",
+      "products": [],
+      "website": "https://www.nyyyt.no",
+      "lat": 58.531,
+      "lon": 6.12,
+      "address": "Røysland Gard",
+      "source": "https://www.nyyyt.no/",
+      "sources": [
+        {
+          "id": "manual_nyyyt_eigersund",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_nyyyt_eigersund",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/nyyyt"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_orkladal_ysteri_raabygda_orkland_orkland",
+      "name": "Orkladal Ysteri",
+      "country": "Norway",
+      "region": "Trøndelag",
+      "municipality": "Orkland",
+      "products": [],
+      "website": "https://www.orkladalysteri.no",
+      "lat": 63.275,
+      "lon": 9.86,
+      "address": "Råbygda",
+      "source": "https://www.orkladalysteri.no/oster/d%C3%B8gn%C3%A5pen-g%C3%A5rdsbutikk",
+      "sources": [
+        {
+          "id": "manual_orkladal_ysteri_raabygda_orkland_orkland",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_orkladal_ysteri_raabygda_orkland_orkland",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/orkladal-ysteri-rabygda-orkland"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_rostad_ovre_gaardsbutikk_levanger",
+      "name": "Røstad Øvre",
+      "country": "Norway",
+      "region": "Trøndelag",
+      "municipality": "Levanger",
+      "products": [],
+      "website": "https://rostadovre.no",
+      "lat": 63.748,
+      "lon": 11.298,
+      "address": "Røstad Øvre",
+      "source": "https://rostadovre.no/",
+      "sources": [
+        {
+          "id": "manual_rostad_ovre_gaardsbutikk_levanger",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_rostad_ovre_gaardsbutikk_levanger",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/rostad-ovre-gardsbutikk"
+        },
+        {
+          "id": "manual_rostad_ovre_gaardsbutikk_levanger",
+          "kind": "directory:Bobilavisen",
+          "url": "https://bobilavisen.no/gardsutsalg/rostad-ovre/"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_engoy_gjestegaard_sandefjord_sandefjord",
+      "name": "Engøy Gjestegård",
+      "country": "Norway",
+      "region": "Vestfold",
+      "municipality": "Sandefjord",
+      "products": [],
+      "website": "https://www.engoy-gjestegaard.no",
+      "lat": 59.153,
+      "lon": 10.245,
+      "address": "c/o Johannes Engøy",
+      "source": "https://www.engoy-gjestegaard.no/",
+      "sources": [
+        {
+          "id": "manual_engoy_gjestegaard_sandefjord_sandefjord",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_engoy_gjestegaard_sandefjord_sandefjord",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/engoy-gjestegard-sandefjord"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_kryssgaarden_helgeroa_larvik_larvik",
+      "name": "Kryssgaarden",
+      "country": "Norway",
+      "region": "Vestfold",
+      "municipality": "Larvik",
+      "products": [],
+      "website": "https://www.kryssgaarden.no/",
+      "lat": 59.0068984,
+      "lon": 9.9087271,
+      "address": "Berviveien 39",
+      "source": "https://www.kryssgaarden.no/utsalgssteder",
+      "sources": [
+        {
+          "id": "manual_kryssgaarden_helgeroa_larvik_larvik",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_kryssgaarden_helgeroa_larvik_larvik",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/kryssgaarden-helgeroa-larvik"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_nordre_bergan_gaard_sandefjord_sandefjord",
+      "name": "Nordre Bergan Gård",
+      "country": "Norway",
+      "region": "Vestfold",
+      "municipality": "Sandefjord",
+      "products": [],
+      "website": "https://alund.no",
+      "lat": 59.128438,
+      "lon": 10.2314776,
+      "address": "Sandefjord",
+      "source": "https://alund.no/",
+      "sources": [
+        {
+          "id": "manual_nordre_bergan_gaard_sandefjord_sandefjord",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_nordre_bergan_gaard_sandefjord_sandefjord",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/nordre-bergan-gard-sandefjord"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_epli_sideri_as_ullensvang",
+      "name": "Epli Sideri As",
+      "country": "Norway",
+      "region": "Vestland",
+      "municipality": "Ullensvang",
+      "products": [],
+      "website": "https://eplisideri.no",
+      "lat": 60.277739,
+      "lon": 6.619227,
+      "address": "Ullensvangvegen 1525",
+      "source": "https://eplisideri.no/om-oss/",
+      "sources": [
+        {
+          "id": "manual_epli_sideri_as_ullensvang",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_epli_sideri_as_ullensvang",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/vestland/epli-sideri-as"
+        },
+        {
+          "id": "manual_epli_sideri_as_ullensvang",
+          "kind": "directory:Gårdstur",
+          "url": "https://www.gaardstur.no/gaard/epli-sideri"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_froyseth_gardsmat_masfjorden_masfjorden",
+      "name": "Frøyseth Gardsmat",
+      "country": "Norway",
+      "region": "Vestland",
+      "municipality": "Masfjorden",
+      "products": [],
+      "website": "https://froysethgardsmat.no",
+      "lat": 60.883,
+      "lon": 5.367,
+      "address": "Frøyseth 10",
+      "source": "https://froysethgardsmat.no/nb/velkommen/",
+      "sources": [
+        {
+          "id": "manual_froyseth_gardsmat_masfjorden_masfjorden",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_froyseth_gardsmat_masfjorden_masfjorden",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/froyseth-gardsmat-masfjorden"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_myrdal_gaard_ysteri_tysnes_tysnes",
+      "name": "Myrdal Gård Ysteri",
+      "country": "Norway",
+      "region": "Vestland",
+      "municipality": "Tysnes",
+      "products": [],
+      "website": "https://www.myrdalgard.no",
+      "lat": 59.9964,
+      "lon": 5.5483,
+      "address": "Myrdalsvegen 202",
+      "source": "https://www.myrdalgard.no/",
+      "sources": [
+        {
+          "id": "manual_myrdal_gaard_ysteri_tysnes_tysnes",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_myrdal_gaard_ysteri_tysnes_tysnes",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/myrdal-gard-ysteri-tysnes"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_nittedal_gaardsbutikk_laerdal",
+      "name": "Nittedal Gårdsbutikk",
+      "country": "Norway",
+      "region": "Vestland",
+      "municipality": "Lærdal",
+      "products": [],
+      "website": "https://www.nittedalgardsbutikk.no",
+      "lat": 61.1011664,
+      "lon": 7.5208647,
+      "address": "Ofta vest 5",
+      "source": "https://www.nittedalgardsbutikk.no/vare-produkter",
+      "sources": [
+        {
+          "id": "manual_nittedal_gaardsbutikk_laerdal",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_nittedal_gaardsbutikk_laerdal",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/nittedal-gardsbutikk"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_olsnes_gaard_askoy_askoy",
+      "name": "Olsnes Gård",
+      "country": "Norway",
+      "region": "Vestland",
+      "municipality": "Askøy",
+      "products": [],
+      "website": "https://www.olsnesgard.no",
+      "lat": 60.467,
+      "lon": 5.157,
+      "address": "Askveien 151",
+      "source": "https://www.olsnesgard.no/gardsbutikk/",
+      "sources": [
+        {
+          "id": "manual_olsnes_gaard_askoy_askoy",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_olsnes_gaard_askoy_askoy",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/olsnes-gard-askoy"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_bestefarhuset_blaker_indre_ostfold",
+      "name": "BesteFarHuset",
+      "country": "Norway",
+      "region": "Østfold",
+      "municipality": "Indre Østfold",
+      "products": [],
+      "website": "https://www.bestefarhuset.no",
+      "lat": 59.712,
+      "lon": 11.257,
+      "address": "Fjukvegen 328",
+      "source": "https://www.bestefarhuset.no/",
+      "sources": [
+        {
+          "id": "manual_bestefarhuset_blaker_indre_ostfold",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_bestefarhuset_blaker_indre_ostfold",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/bestefarhuset-blaker"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_delaas_gaard_sarpsborg",
+      "name": "Delås gård",
+      "country": "Norway",
+      "region": "Østfold",
+      "municipality": "Sarpsborg",
+      "products": [],
+      "website": "https://delasgard.no",
+      "lat": 59.240128,
+      "lon": 11.236994,
+      "address": "Delås Gård",
+      "source": "https://delasgard.no/hovedside/",
+      "sources": [
+        {
+          "id": "manual_delaas_gaard_sarpsborg",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_delaas_gaard_sarpsborg",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/ostfold/delas-gard"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_skauen_gaard_fredrikstad",
+      "name": "Skauen Gård",
+      "country": "Norway",
+      "region": "Østfold",
+      "municipality": "Fredrikstad",
+      "products": [],
+      "website": "https://www.skauengard.no",
+      "lat": 59.2657263,
+      "lon": 10.8385788,
+      "address": "Ekveien 12",
+      "source": "https://www.skauengard.no/",
+      "sources": [
+        {
+          "id": "manual_skauen_gaard_fredrikstad",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_skauen_gaard_fredrikstad",
+          "kind": "directory:Rett fra Bonden",
+          "url": "https://rettfrabonden.com/produsent/skauen-gard"
+        },
+        {
+          "id": "manual_skauen_gaard_fredrikstad",
+          "kind": "directory:Tuni",
+          "url": "https://tuni.no/gardsutsalg/ostfold/skauen-gard"
+        }
+      ],
+      "sales_channel": [
+        "selvplukk"
+      ],
+      "seasonal": "yes"
+    },
+    {
+      "id": "manual_larsastova_voss",
+      "name": "Larsastova",
+      "country": "Norway",
+      "region": "Vestland",
+      "municipality": "Voss",
+      "products": [
+        "Storfe",
+        "Økologisk ammekalv",
+        "Hjort",
+        "Innmat",
+        "Honning",
+        "Pølse",
+        "Gris",
+        "Ved",
+        "Grindbygg",
+        "Kledning",
+        "Plank"
+      ],
+      "website": "https://larsastova.no/",
+      "lat": 60.50200428469883,
+      "lon": 6.629110239225611,
+      "address": "Folkedalsvegen 243",
+      "phone": "+47 452 32 535 / +47 926 20 136",
+      "source": "https://larsastova.no/kontakt/",
+      "sources": [
+        {
+          "id": "manual_larsastova_voss",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_larsastova_voss",
+          "kind": "manual:owner-request-2026-12-05",
+          "url": "https://larsastova.no/produkt/"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
+    },
+    {
+      "id": "manual_mosstovo_bakst_voss",
+      "name": "Mosstovo bakst",
+      "country": "Norway",
+      "region": "Vestland",
+      "municipality": "Voss",
+      "products": [
+        "Flatbrød",
+        "Potetkaker",
+        "Krotakaker",
+        "Nordlandslefse",
+        "Grovbrød"
+      ],
+      "website": "http://www.mosstovobakst.no/",
+      "lat": 60.49639491657232,
+      "lon": 6.6415365731769676,
+      "address": "Smidjehaugen 29",
+      "phone": "+47 988 82 187",
+      "source": "http://www.mosstovobakst.no/",
+      "sources": [
+        {
+          "id": "manual_mosstovo_bakst_voss",
+          "kind": "seed"
+        },
+        {
+          "id": "manual_mosstovo_bakst_voss",
+          "kind": "manual:owner-request-2026-12-05",
+          "url": "http://www.mosstovobakst.no/"
+        }
+      ],
+      "sales_channel": [
+        "gardsbutikk"
+      ],
+      "seasonal": "unknown"
     }
   ],
   "SE": [
