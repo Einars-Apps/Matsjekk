@@ -257,3 +257,49 @@ def test_refresh_swallows_unexpected_checker_errors():
     )
     assert returned is cache
     assert cache['results'] == {}
+
+
+def test_facebook_share_link_keeps_403_400_and_bot_block():
+    module = load_module()
+    facebook = 'https://www.facebook.com/share/1QpzCFponn/'
+    cases = [
+        (403, b'forbidden', 'blokkert'),
+        (400, b'bad request', 'HTTP 400'),
+        (403, b'<html><title>Just a moment...</title>cf-browser-verification</html>', 'blokkert'),
+        (200, b'<title>Just a moment...</title>enable javascript and cookies to continue', 'blokkert'),
+    ]
+    for status, body, reason in cases:
+        entry = module.check_website(
+            facebook,
+            fetch=lambda _url, status=status, body=body: Response(status, body, url=facebook),
+            attempts=2,
+            sleep=lambda _seconds: None,
+        )
+        assert entry['verdict'] == 'ok'
+        assert entry['reason'] == reason
+        shop = {
+            'name': 'Kàdn & Alde',
+            'website': facebook,
+            'address': 'Apalvegen 81, 5730 Ulvik',
+            'municipality': 'Ulvik',
+        }
+        cache = {'version': 1, 'results': {module.cache_key(facebook): entry}}
+        kept = module.clear_dead_websites([shop], cache)
+        assert kept[0]['website'] == facebook
+        assert kept[0]['address'] == shop['address']
+        assert kept[0]['name'] == 'Kàdn & Alde'
+
+    cache = {'version': 1, 'results': {}}
+    module.refresh_cache(
+        [facebook],
+        cache=cache,
+        seconds=5,
+        max_age_days=0,
+        fetch=lambda _url: Response(403, b'forbidden', url=facebook),
+        workers=1,
+    )
+    stored = cache['results'][module.cache_key(facebook)]
+    assert stored['verdict'] == 'ok'
+    assert stored['reason'] == 'blokkert'
+    kept = module.clear_dead_websites([{'website': facebook, 'name': 'Kàdn & Alde'}], cache)
+    assert kept[0]['website'] == facebook

@@ -1291,6 +1291,12 @@
       "final_url": "https://www.facebook.com/share/19WcfYnHdy/?mibextid=wwXIfr",
       "checked_at": "2026-12-06T04:31:55Z"
     },
+    "https://www.facebook.com/share/1QpzCFponn": {
+      "verdict": "ok",
+      "reason": "HTTP 400",
+      "final_url": "https://www.facebook.com/share/1QpzCFponn/",
+      "checked_at": "2026-12-06T06:58:06Z"
+    },
     "https://www.facebook.com/sondregrevle": {
       "verdict": "ok",
       "reason": "HTTP 400",

@@ -504,19 +504,6 @@ NORWAY_MANUAL_SEEDS = [
         'source': 'https://www.google.com/maps/place/Grisehuset+g%C3%A5rdsutsalg/',
     },
     {
-        'id': 'manual_asker_sand_gard',
-        'name': 'Sand Gård',
-        'country': 'Norway',
-        'region': 'Akershus',
-        'municipality': 'Asker',
-        'products': [],
-        'website': None,
-        'lat': 59.5636043,
-        'lon': 10.4641891,
-        'address': None,
-        'source': 'https://www.google.com/maps/place/Sand+G%C3%A5rd/',
-    },
-    {
         'id': 'manual_asker_vinnulstad_gard',
         'name': 'Vinnulstad Gård',
         'country': 'Norway',
@@ -1118,6 +1105,18 @@ NORWAY_REMOVED_SHOPS = [
         'lat': 60.466629,
         'lon': 7.068518300000051,
         'ids': ['lokalmat_10764'],
+    },
+    # Bakery and animal park closed 31.03.2026. The OSM node is still shop=farm,
+    # and the old Asker seed is the same yard, so a nightly fetch would restore
+    # the pin unless both ids and the place stay on this list.
+    {
+        'name': 'Sand Gård',
+        'names': ['Sand Gård', 'Sand Gard'],
+        'municipality': 'Asker',
+        'address': 'Storengene 4',
+        'lat': 59.5645078,
+        'lon': 10.4634836,
+        'ids': ['1852898210', 'manual_asker_sand_gard'],
     },
 ]
 # Websites removed even when the host still answers. Draopar is the owner's
