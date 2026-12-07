@@ -76,6 +76,8 @@ NORWAY_EXCLUDED_SOURCE_IDS = {
     'lokalmat_12010',  # Bakeriet AS
     'lokalmat_12494',  # Kaffeakademiet
     'lokalmat_10764',  # Fjåk sjokolade, Kvednavegen 4, Eidfjord, permanently closed
+    '1852898210',  # Sand Gård, Storengene, Holmsbu (Asker). OSM node is still active.
+    'manual_asker_sand_gard',  # same Sand Gård, manual Asker seed about 100 m from the OSM node
 }
 
 # Shops checked against a primary source and, where they have a street

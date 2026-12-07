@@ -373,8 +373,8 @@ def test_norway_directory_seeds_survive_nightly_merge_and_keep_directory_sources
     monkeypatch.setenv('FARMSHOP_SKIP_GEOCODE', '1')
     module = load_module()
     seeds = module.NORWAY_DIRECTORY_SEEDS
-    assert len(seeds) == 110
-    assert len({item['id'] for item in seeds}) == 110
+    assert len(seeds) == 111
+    assert len({item['id'] for item in seeds}) == 111
 
     seed = next(item for item in seeds if item['id'] == 'manual_bondens_kolonial_kristiansand')
     duplicate = _shop(
@@ -600,4 +600,195 @@ def test_eidfjord_closures_and_cached_dead_websites_survive_the_merge(monkeypatc
     assert dead['name'] == 'Død lenke'
     assert dead['address'] == 'Vossvegen 1'
     assert dead['lat'] == 60.63
+
+
+class _BlockedResponse:
+    def __init__(self, status, body, url):
+        self.status_code = status
+        self._body_prefix = body if isinstance(body, bytes) else body.encode()
+        self.url = url
+
+    def close(self):
+        return None
+
+
+def test_sand_gard_stays_closed_and_kadn_alde_survives_nightly_merge(monkeypatch, tmp_path):
+    monkeypatch.setenv('FARMSHOP_SKIP_GEOCODE', '1')
+    monkeypatch.delenv('FARMSHOP_WEBSITE_CHECK_SECONDS', raising=False)
+    module = load_module()
+    facebook = 'https://www.facebook.com/share/1QpzCFponn/'
+    blocked = module._website_checks.check_website(
+        facebook,
+        fetch=lambda _url: _BlockedResponse(403, b'forbidden', facebook),
+        attempts=2,
+        sleep=lambda _seconds: None,
+    )
+    assert blocked['verdict'] == 'ok'
+    assert blocked['reason'] == 'blokkert'
+    challenge = module._website_checks.check_website(
+        facebook,
+        fetch=lambda _url: _BlockedResponse(
+            403,
+            b'<html><title>Just a moment...</title>cf-browser-verification</html>',
+            facebook,
+        ),
+        attempts=1,
+        sleep=lambda _seconds: None,
+    )
+    assert challenge['verdict'] == 'ok'
+    assert challenge['reason'] == 'blokkert'
+
+    cache_path = tmp_path / 'norway_website_checks.json'
+    module._website_checks.CACHE_PATH = cache_path
+    module._website_checks.save_cache({
+        'version': 1,
+        'results': {module._website_checks.cache_key(facebook): blocked},
+    })
+
+    seeds = {item['id']: item for item in module.NORWAY_DIRECTORY_SEEDS}
+    seed = seeds['manual_kadn_alde_ulvik']
+    assert seed['name'] == 'Kàdn & Alde'
+    assert seed['address'] == 'Apalvegen 81, 5730 Ulvik'
+    assert seed['municipality'] == 'Ulvik'
+    assert seed['region'] == 'Vestland'
+    assert seed['products'] == ['Bakverk', 'Brød']
+    assert seed['website'] == facebook
+    assert seed['sales_channel'] == ['gardsbutikk']
+    assert seed['seasonal'] == 'unknown'
+    assert seed['lat'] == 60.574913
+    assert seed['lon'] == 6.940709
+    assert 'openingHours' not in seed
+    assert 'phone' not in seed
+    kinds = {entry.get('kind') for entry in seed.get('sources') or []}
+    assert 'manual:issue-86' in kinds
+    again = module.merge_cross_source([dict(seed), dict(seed)])
+    assert len(again) == 1
+    assert again[0]['website'] == facebook
+    assert 'manual:issue-86' in {entry.get('kind') for entry in again[0].get('sources') or []}
+
+    neighbors = [
+        _shop(id=2412997030, name='Ulvik frukt & cideri', municipality='Ulvik', region='Vestland', lat=60.5757, lon=6.9412),
+        _shop(id='hanen_4317', name='Syse Gard', municipality='Ulvik', region='Vestland', address='Apalvegen 104', lat=60.5768, lon=6.9424),
+        _shop(id='hanen_4074', name='Hardanger saft og siderfabrikk AS', municipality='Ulvik', region='Vestland', address='Øvre Lekve 17', lat=60.5743, lon=6.9564),
+    ]
+    separate = module.merge_cross_source([dict(seed), *neighbors])
+    assert {str(row.get('id')) for row in separate} == {
+        'manual_kadn_alde_ulvik', '2412997030', 'hanen_4317', 'hanen_4074',
+    }
+
+    sand_rule = next(rule for rule in module.NORWAY_REMOVED_SHOPS if rule['name'] == 'Sand Gård')
+    holmsbu = _shop(
+        id=1852898210,
+        name='Sand Gård',
+        municipality='Asker',
+        region='Akershus',
+        lat=59.5645078,
+        lon=10.4634836,
+    )
+    ascii_copy = _shop(
+        id='osm_sand_copy',
+        name='Sand Gard',
+        municipality='Asker',
+        address='Storengene 4',
+        lat=59.5646,
+        lon=10.4635,
+    )
+    hurum_copy = _shop(
+        id='osm_sand_hurum',
+        name='Sand Gard',
+        municipality='Hurum kommune',
+        address='Storengene 4',
+        lat=59.5636043,
+        lon=10.4641891,
+    )
+    manual_copy = _shop(
+        id='manual_asker_sand_gard',
+        name='Sand Gård',
+        municipality='Asker',
+        region='Akershus',
+        lat=59.5636043,
+        lon=10.4641891,
+    )
+    postal_copy = _shop(
+        id='osm_sand_as',
+        name='Sand Gård AS',
+        municipality='Asker',
+        address='Storengene 4, 3483 Holmsbu',
+        lat=59.5644,
+        lon=10.4636,
+    )
+    oslo = _shop(
+        id='osm_sand_oslo',
+        name='Sand Gård',
+        municipality='Oslo',
+        address='Karl Johans gate 1',
+        lat=59.91,
+        lon=10.75,
+    )
+    nordre = _shop(
+        id='hanen_3234',
+        name='Nordre Sand Gard',
+        municipality='Jevnaker',
+        address='Randsfjordvegen 1313',
+        lat=60.59076,
+        lon=10.34469,
+    )
+    sanden = _shop(
+        id='sanden',
+        name='Sanden Gård',
+        municipality=None,
+        address='Annen vei 1',
+        lat=59.5645,
+        lon=10.4635,
+    )
+    assert module._matches_norway_shop_rule(holmsbu, sand_rule)
+    assert module._matches_norway_shop_rule(ascii_copy, sand_rule)
+    assert module._matches_norway_shop_rule(manual_copy, sand_rule)
+    assert module._matches_norway_shop_rule(postal_copy, sand_rule)
+    assert module._matches_norway_shop_rule(
+        _shop(id=1852898210, name='Sand Gård', municipality=None, lat=None, lon=None, address=None),
+        sand_rule,
+    )
+    assert not module._matches_norway_shop_rule(oslo, sand_rule)
+    assert not module._matches_norway_shop_rule(nordre, sand_rule)
+    assert not module._matches_norway_shop_rule(sanden, sand_rule)
+    assert module.is_excluded_source(holmsbu)
+    assert module.is_excluded_source(manual_copy)
+    assert not module.is_excluded_source(ascii_copy)
+    assert not module.is_excluded_source(oslo)
+
+    incoming = [holmsbu, hurum_copy, manual_copy, postal_copy, nordre, sanden, *neighbors]
+    merged = module._apply_norway_municipality_policy(incoming, [], [])
+    removed_ids = {'1852898210', 'osm_sand_hurum', 'manual_asker_sand_gard', 'osm_sand_as'}
+    assert not any(str(row.get('id')) in removed_ids for row in merged)
+    kept_nordre = next(row for row in merged if row.get('id') == 'hanen_3234')
+    assert kept_nordre['name'] == 'Nordre Sand Gard'
+    assert kept_nordre['address'] == 'Randsfjordvegen 1313'
+    kept_sanden = next(row for row in merged if row.get('id') == 'sanden')
+    assert kept_sanden['name'] == 'Sanden Gård'
+    assert kept_sanden['address'] == 'Annen vei 1'
+    vaerby = next(row for row in merged if row.get('id') == 'manual_asker_vaerby_gard')
+    assert vaerby['municipality'] == 'Asker'
+
+    oslo_only = module._apply_norway_municipality_policy([oslo], [], [])
+    kept_oslo = next(row for row in oslo_only if row.get('id') == 'osm_sand_oslo')
+    assert kept_oslo['address'] == 'Karl Johans gate 1'
+    assert kept_oslo['lat'] == 59.91
+    assert kept_oslo['lon'] == 10.75
+
+    kadn = next(row for row in merged if row.get('id') == 'manual_kadn_alde_ulvik')
+    assert kadn['name'] == 'Kàdn & Alde'
+    assert kadn['website'] == facebook
+    assert kadn['address'] == 'Apalvegen 81, 5730 Ulvik'
+    assert kadn['municipality'] == 'Ulvik'
+    assert kadn['region'] == 'Vestland'
+    assert kadn['products'] == ['Bakverk', 'Brød']
+    assert kadn['lat'] == 60.574913
+    assert kadn['lon'] == 6.940709
+    assert kadn['sales_channel'] == ['gardsbutikk']
+    assert kadn['seasonal'] == 'unknown'
+    assert 'openingHours' not in kadn
+    for neighbor in neighbors:
+        kept = next(row for row in merged if str(row.get('id')) == str(neighbor['id']))
+        assert kept['name'] == neighbor['name']
 
