@@ -22,6 +22,8 @@ import requests
 # the hard cap. Two farms a few kilometres apart are left alone.
 MERGE_CLOSE_METRES = 300
 MERGE_MAX_METRES = 2000
+# Same farm spelled differently (Gård / Ysteri / Gardsmat) within a short walk.
+MERGE_NAME_VARIANT_METRES = 150
 
 # æ/ø/å fold to e/o/a so "Kjærland" and the OSM spelling "Kjerland" agree.
 _FOLD = str.maketrans({
@@ -53,9 +55,31 @@ _SOURCE_PRIORITY = {'seed': 0, 'hanen': 1, 'lokalmat': 2, 'osm': 3, 'other': 4}
 _COORD_PRIORITY = {'seed': 0, 'lokalmat': 1, 'osm': 2, 'hanen': 3, 'other': 4}
 _CLOSED_STATUS = {'closed', 'inactive', 'rejected', 'archived', 'deleted', 'permanently_closed'}
 
-# Lokalmat has repeated this Bærum point on producers whose addresses are elsewhere.
+# Lokalmat repeats this exact Bygdøy point (Oslo) on producers that belong elsewhere.
+# It is not a location. Treat it like 0,0: geocode a street address, or drop the pin.
 LOKALMAT_DEFAULT_LAT = 59.8939224
 LOKALMAT_DEFAULT_LON = 10.7149058
+
+# Same farm, but the names or the gap are too loose for the distance rule.
+# The nightly merge keeps one pin. Preferred ids are the record to keep.
+NORWAY_CONFIRMED_SAME_FARM = (
+    {'hanen_4380', 'hanen_2946'},  # Husøy gård / JOHAN ODDEN, Atndalsvegen 88
+    {'lokalmat_11047', 'hanen_3760'},  # Den Sorte Gryte, Vågehamn / Vestbygdvegen 1030
+    {'lokalmat_10907', 'hanen_4457'},  # Vang Gård, nordrevang.no, Totenvegen 1293
+)
+# Locked Asker/Voss seed + allowlist rows. Same yard, but both pins stay.
+NORWAY_DO_NOT_MERGE = (
+    {'manual_asker_eplegarden_as', 'hanen_4125'},
+    {'manual_smalahovetunet_voss', 'hanen_3406'},
+)
+# Wins the published id and coordinates when these records are merged.
+NORWAY_PREFERRED_MEMBER_IDS = {
+    'hanen_4201',  # Kronen Landhandleri, not the retired Kronen Agri listing
+    'hanen_4380',  # Husøy gård, not JOHAN ODDEN
+    'hanen_3760',  # Den Sorte Gryte at Vågehamn, beside Vestbygdvegen 1030
+    '9651279469',  # Lunde Gardsmat AS; the other OSM node is the same phone
+    'lokalmat_11397',  # Jåttå Gårdsbryggeri already pinned in Stavanger
+}
 
 # Gardvegen 30, 6450 Hjelset. Kartverket representasjonspunkt, checked 2026-12-04.
 # https://ws.geonorge.no/adresser/v1/sok?sok=Gardvegen%2030%2C%20Hjelset
@@ -78,6 +102,13 @@ NORWAY_EXCLUDED_SOURCE_IDS = {
     'lokalmat_10764',  # Fjåk sjokolade, Kvednavegen 4, Eidfjord, permanently closed
     '1852898210',  # Sand Gård, Storengene, Holmsbu (Asker). OSM node is still active.
     'manual_asker_sand_gard',  # same Sand Gård, manual Asker seed about 100 m from the OSM node
+    # Ordinary grocery-like OSM nodes, not farm shops. Matched by OSM id only.
+    # Åsvang Gård (hanen_971) is not in this set.
+    '1215970477',  # Nordbygata dagligvare
+    '3650497113',  # All In One
+    '2110528993',  # Sagene Torg
+    '113600276',  # Sagene Frukt & Grønt
+    '111470417',  # Torvet
 }
 
 # Shops checked against a primary source and, where they have a street
@@ -481,17 +512,15 @@ def source_record_closure_reason(record, source_name):
 
 def pick_address_hit(query, hits, place_hint=None):
     """Choose one Kartverket hit when the street and house number agree."""
-    query_tokens = _address_tokens(query)
-    numbers = [token for token in query_tokens if token.isdigit()]
-    streets = [token for token in query_tokens if not token.isdigit()]
+    streets, numbers = _parsed_address(query)
     if not numbers or not streets:
         return None
     matched = []
     for hit in hits or []:
-        tokens = _address_tokens(hit.get('adressetekst') or '')
-        if not all(number in tokens for number in numbers):
+        hit_streets, hit_numbers = _parsed_address(hit.get('adressetekst') or '')
+        if hit_numbers != numbers:
             continue
-        if not all(street in tokens for street in streets):
+        if not all(street in hit_streets for street in streets):
             continue
         matched.append(hit)
     if place_hint:
@@ -509,44 +538,95 @@ def pick_address_hit(query, hits, place_hint=None):
     return None
 
 
+def _address_search_variants(address, place_hint=None):
+    """Street queries Kartverket actually indexes, including a spaced veg/vei form."""
+    raw = (address or '').strip()
+    if not raw:
+        return []
+    spaced = re.sub(
+        r'(?i)(?<=[0-9A-Za-zÅÄÖÆØåäöæø])(veien|vegen|vei|veg)\b',
+        r' \1',
+        raw,
+    )
+    variants = []
+    for text in (raw, spaced):
+        if text and text not in variants:
+            variants.append(text)
+        if place_hint and text:
+            hinted = f'{text}, {place_hint}'
+            if hinted not in variants:
+                variants.append(hinted)
+    return variants
+
+
+def _kartverket_search(query):
+    """One address query, following a few pages so a common street is not truncated."""
+    hits = []
+    for page in range(3):
+        response = requests.get(
+            'https://ws.geonorge.no/adresser/v1/sok',
+            params={'sok': query, 'fuzzy': 'false', 'treffPerSide': 100, 'side': page},
+            timeout=20,
+            headers={'User-Agent': 'matsjekk-farmshops/1.0'},
+        )
+        response.raise_for_status()
+        payload = response.json()
+        rows = payload.get('adresser') or []
+        if not rows:
+            break
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+            point = row.get('representasjonspunkt') or {}
+            lat = _to_float(point.get('lat'))
+            lon = _to_float(point.get('lon'))
+            if lat is None or lon is None:
+                continue
+            hits.append({
+                'adressetekst': row.get('adressetekst') or '',
+                'postnummer': str(row.get('postnummer') or ''),
+                'poststed': row.get('poststed') or '',
+                'kommunenavn': row.get('kommunenavn') or '',
+                'lat': lat,
+                'lon': lon,
+            })
+        total = (payload.get('metadata') or {}).get('totaltAntallTreff') or 0
+        if len(hits) >= total:
+            break
+    return hits
+
+
 def kartverket_geocode(address, place_hint=None):
-    """Return (lat, lon) from the official address search, or None."""
+    """Return (lat, lon) from the official address search, or None.
+
+    The municipality or postal place is a filter on the hits. It is also sent
+    as a query variant, but a hint Kartverket does not spell (for example
+    BODO) must not hide the street.
+    """
     query = (address or '').strip()
     if not query or os.getenv('FARMSHOP_SKIP_GEOCODE') == '1':
         return None
     cache_key = (query.lower(), _fold(place_hint or ''))
     if cache_key in _geocode_cache:
         return _geocode_cache[cache_key]
-    search = query if not place_hint else f'{query}, {place_hint}'
-    try:
-        response = requests.get(
-            'https://ws.geonorge.no/adresser/v1/sok',
-            params={'sok': search, 'fuzzy': 'false', 'treffPerSide': 8},
-            timeout=20,
-            headers={'User-Agent': 'matsjekk-farmshops/1.0'},
-        )
-        response.raise_for_status()
-        payload = response.json()
-    except (requests.RequestException, ValueError):
+    hits = []
+    seen = set()
+    any_success = False
+    for variant in _address_search_variants(query, place_hint):
+        try:
+            found = _kartverket_search(variant)
+        except (requests.RequestException, ValueError):
+            continue
+        any_success = True
+        for hit in found:
+            key = (hit['adressetekst'], hit['postnummer'], hit['lat'], hit['lon'])
+            if key in seen:
+                continue
+            seen.add(key)
+            hits.append(hit)
+    if not any_success:
         _geocode_cache[cache_key] = None
         return None
-    hits = []
-    for row in payload.get('adresser') or []:
-        if not isinstance(row, dict):
-            continue
-        point = row.get('representasjonspunkt') or {}
-        lat = _to_float(point.get('lat'))
-        lon = _to_float(point.get('lon'))
-        if lat is None or lon is None:
-            continue
-        hits.append({
-            'adressetekst': row.get('adressetekst') or '',
-            'postnummer': str(row.get('postnummer') or ''),
-            'poststed': row.get('poststed') or '',
-            'kommunenavn': row.get('kommunenavn') or '',
-            'lat': lat,
-            'lon': lon,
-        })
     chosen = pick_address_hit(query, hits, place_hint)
     result = None if not chosen else (chosen['lat'], chosen['lon'])
     _geocode_cache[cache_key] = result
@@ -583,17 +663,27 @@ def repair_shop_coordinates(item, geocoder=None):
                 'reason': 'placeholder 58,7 without a Kartverket hit',
             })
         return repaired
-    if _is_lokalmat_default(lat, lon) and geocoder is not None:
+    if _is_lokalmat_default(lat, lon) or not _in_norway(lat, lon):
         geocoded = _geocode_shop(repaired, geocoder)
-        if geocoded and not _is_lokalmat_default(geocoded[0], geocoded[1]):
+        if (
+            geocoded
+            and _in_norway(geocoded[0], geocoded[1])
+            and not _is_lokalmat_default(geocoded[0], geocoded[1])
+        ):
             repaired['lat'], repaired['lon'] = geocoded
-        elif not geocoded:
-            _report['unrepaired_coordinates'].append({
-                'id': repaired.get('id'),
-                'name': repaired.get('name'),
-                'address': repaired.get('address'),
-                'reason': 'repeated Lokalmat coordinate without a Kartverket hit',
-            })
+            return repaired
+        reason = (
+            'repeated Lokalmat coordinate without a usable Kartverket hit'
+            if _is_lokalmat_default(lat, lon)
+            else 'coordinates outside Norway'
+        )
+        _report['unrepaired_coordinates'].append({
+            'id': repaired.get('id'),
+            'name': repaired.get('name'),
+            'address': repaired.get('address'),
+            'reason': reason,
+        })
+        return None
     return repaired
 
 
@@ -667,7 +757,10 @@ def prepare_norway_items(items, geocoder=None):
     for item in list(items) + list(VERIFIED_NEW_SHOPS):
         if not isinstance(item, dict) or is_excluded_source(item):
             continue
-        prepared.append(repair_shop_coordinates(clean_shop_record(dict(item)), geocoder=geocoder))
+        repaired = repair_shop_coordinates(clean_shop_record(dict(item)), geocoder=geocoder)
+        if repaired is None:
+            continue
+        prepared.append(repaired)
     return merge_cross_source(prepared)
 
 
@@ -711,6 +804,7 @@ def _combine_members(members):
         members = active
 
     ordered = sorted(enumerate(members), key=lambda pair: (
+        0 if str(pair[1].get('id')) in NORWAY_PREFERRED_MEMBER_IDS else 1,
         _SOURCE_PRIORITY.get(shop_source_kind(pair[1]), 9),
         0 if pair[1].get('address') else 1,
         pair[0],
@@ -774,9 +868,80 @@ def _source_list(members):
     return rows
 
 
+def _record_ids(item):
+    found = set()
+    ident = item.get('id')
+    if ident not in (None, ''):
+        found.add(str(ident))
+    for source in item.get('sources') or []:
+        if isinstance(source, dict) and source.get('id') not in (None, ''):
+            found.add(str(source.get('id')))
+    return found
+
+
+def _matches_id_pair(left, right, pairs):
+    left_ids = _record_ids(left)
+    right_ids = _record_ids(right)
+    for pair in pairs:
+        if not (left_ids & pair and right_ids & pair):
+            continue
+        if pair <= left_ids or pair <= right_ids:
+            continue
+        return True
+    return False
+
+
+def _farm_core_tokens(value):
+    """Farm name with gaard/gård folded and the usual company suffixes removed."""
+    text = clean_text(value or '').lower().translate(_FOLD)
+    text = text.replace('gaard', 'gard')
+    text = text.replace('&', ' og ')
+    text = re.sub(r'[^a-z0-9]+', ' ', text)
+    tokens = [token for token in text.split() if token]
+    while tokens and tokens[-1] in _NAME_SUFFIXES:
+        tokens.pop()
+    return tokens
+
+
+def _cores_compatible(left_name, right_name):
+    left = _farm_core_tokens(left_name)
+    right = _farm_core_tokens(right_name)
+    if not left or not right:
+        return False
+    if left == right:
+        return len(' '.join(left)) >= 5
+    short, long = (left, right) if len(left) <= len(right) else (right, left)
+    if not all(token in long for token in short):
+        return False
+    if len(' '.join(short)) >= 6:
+        return True
+    return len(short) == 1 and len(short[0]) >= 5
+
+
 def _should_merge(left, right, distance):
     if distance is not None and distance > MERGE_MAX_METRES:
         return False
+    if _matches_id_pair(left, right, NORWAY_DO_NOT_MERGE):
+        return False
+    if _matches_id_pair(left, right, NORWAY_CONFIRMED_SAME_FARM):
+        return True
+    close_variant = (
+        distance is not None
+        and distance <= MERGE_NAME_VARIANT_METRES
+        and _places_compatible(left, right)
+        and _cores_compatible(left.get('name'), right.get('name'))
+    )
+    if close_variant:
+        return True
+    if (
+        distance is not None
+        and distance <= MERGE_NAME_VARIANT_METRES
+        and _places_compatible(left, right)
+        and _same_address(left, right)
+        and match_domain(left.get('website'))
+        and match_domain(left.get('website')) == match_domain(right.get('website'))
+    ):
+        return True
     same_id = str(left.get('id')) == str(right.get('id')) and str(left.get('id')) not in {'', 'None'}
     if same_id and distance is not None and distance <= MERGE_MAX_METRES:
         return True
@@ -861,7 +1026,7 @@ def _stored_point(item):
 
 
 def norway_point(lat, lon):
-    if _is_placeholder(lat, lon):
+    if _is_placeholder(lat, lon) or _is_lokalmat_default(lat, lon):
         return None
     if _in_norway(lat, lon):
         return (lat, lon)
@@ -871,7 +1036,9 @@ def norway_point(lat, lon):
 
 
 def _best_coordinates(members):
-    ordered = sorted(members, key=lambda item: _COORD_PRIORITY.get(shop_source_kind(item), 9))
+    preferred = [item for item in members if str(item.get('id')) in NORWAY_PREFERRED_MEMBER_IDS]
+    rest = [item for item in members if str(item.get('id')) not in NORWAY_PREFERRED_MEMBER_IDS]
+    ordered = preferred + sorted(rest, key=lambda item: _COORD_PRIORITY.get(shop_source_kind(item), 9))
     for item in ordered:
         point = _stored_point(item)
         if point and not _is_lokalmat_default(point[0], point[1]):
@@ -904,9 +1071,12 @@ def _geocode_shop(item, geocoder):
     if geocoder is None:
         return None
     address = item.get('address')
-    if not address:
+    if not address or not str(address).strip():
         return None
-    return geocoder(address, item.get('municipality'))
+    place = item.get('municipality') or item.get('region')
+    if isinstance(place, str) and not place.strip():
+        place = None
+    return geocoder(address, place)
 
 
 def _has_bad_encoding(value):
@@ -947,7 +1117,56 @@ def _address_tokens(value):
     text = re.sub(r'veien\b', 'vegen', text)
     text = re.sub(r'vei\b', 'veg', text)
     text = re.sub(r'[^a-z0-9]+', ' ', text)
-    return [token for token in text.split() if token]
+    tokens = [token for token in text.split() if token]
+    return _split_road_suffix(tokens)
+
+
+def _split_road_suffix(tokens):
+    """Split Grenadersvei / Ånstadvei so they match Kartverket's spaced form."""
+    split = []
+    for token in tokens:
+        for suffix in ('vegen', 'veg'):
+            stem_length = len(token) - len(suffix)
+            if token.endswith(suffix) and stem_length >= 3:
+                split.append(token[:stem_length])
+                split.append(suffix)
+                break
+        else:
+            split.append(token)
+    return split
+
+
+def _consume_houses(tokens):
+    """House numbers are digits plus an optional letter, glued or separate."""
+    numbers = []
+    consumed = set()
+    index = 0
+    while index < len(tokens):
+        token = tokens[index]
+        glued = re.fullmatch(r'(\d+)([a-z])', token)
+        if glued:
+            numbers.append((glued.group(1), glued.group(2)))
+            consumed.add(index)
+            index += 1
+            continue
+        if token.isdigit():
+            letter = ''
+            if index + 1 < len(tokens) and re.fullmatch(r'[a-z]', tokens[index + 1]):
+                letter = tokens[index + 1]
+                consumed.add(index + 1)
+            numbers.append((token, letter))
+            consumed.add(index)
+            index += 2 if letter else 1
+            continue
+        index += 1
+    return numbers, consumed
+
+
+def _parsed_address(value):
+    tokens = _address_tokens(value)
+    numbers, consumed = _consume_houses(tokens)
+    streets = [token for index, token in enumerate(tokens) if index not in consumed]
+    return streets, numbers
 
 
 def _blank(value):

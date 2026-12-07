@@ -1094,6 +1094,9 @@ def _cleanup_norway_noise(items):
 # Shops the owner has confirmed should stay out of the published Norway file.
 # Matched after dedupe and the cross-source merge, on the folded name plus
 # municipality, and confirmed with the source id, address or coordinates.
+# Grocery-like OSM nodes are not listed here. They are dropped by OSM id in
+# NORWAY_EXCLUDED_SOURCE_IDS (1215970477, 3650497113, 2110528993, 113600276,
+# 111470417). Åsvang Gård (hanen_971) is not one of them.
 # "aa" is folded like "å" so an ASCII duplicate of the same shop is included.
 NORWAY_PLACE_MATCH_METRES = 2000
 NORWAY_REMOVED_SHOPS = [
@@ -1366,6 +1369,36 @@ def _looks_valid_coordinate(value):
     return parsed != 0.0
 
 
+def _looks_valid_coordinate_pair(lat, lon):
+    """A publishable point: not 0, not the Lokalmat Bygdøy placeholder, and in Norway.
+
+    A swapped lat/lon pair still counts, because repair turns it around. The
+    Bygdøy placeholder is inside the box but is the same kind of empty value as 0,0.
+    """
+    if not (_looks_valid_coordinate(lat) and _looks_valid_coordinate(lon)):
+        return False
+    lat_f = float(lat)
+    lon_f = float(lon)
+    if _quality._is_lokalmat_default(lat_f, lon_f):
+        return False
+    if _quality._in_norway(lat_f, lon_f) or _quality._in_norway(lon_f, lat_f):
+        return True
+    return False
+
+
+def _publish_norway_shop(item):
+    """Geocode or drop a bad Norway pin. Returns None when the row stays off the map."""
+    if not isinstance(item, dict):
+        return None
+    geocoder = None if os.getenv('FARMSHOP_SKIP_GEOCODE') == '1' else kartverket_geocode
+    repaired = repair_shop_coordinates(item, geocoder=geocoder)
+    if repaired is None:
+        return None
+    if not _looks_valid_coordinate_pair(repaired.get('lat'), repaired.get('lon')):
+        return None
+    return repaired
+
+
 def _to_float_or_none(value):
     try:
         return float(value)
@@ -1496,7 +1529,7 @@ def fetch_lokalmat_producers():
 
         latitude = map_record.get('latitude')
         longitude = map_record.get('longitude')
-        if not (_looks_valid_coordinate(latitude) and _looks_valid_coordinate(longitude)):
+        if latitude is None or longitude is None:
             continue
 
         visiting_address = list_record.get('addressVisiting') or {}
@@ -1528,6 +1561,9 @@ def fetch_lokalmat_producers():
         if closure:
             item['permanently_closed'] = True
             item['closure_reason'] = closure
+        item = _publish_norway_shop(item)
+        if item is None:
+            continue
         merged.append(item)
 
     print(f'Fetched {len(merged)} Lokalmat producers with coordinates')
@@ -1565,7 +1601,7 @@ def fetch_hanen_gardsbutikker():
 
         lat = _to_float_or_none(row.get('latitude'))
         lon = _to_float_or_none(row.get('longitude'))
-        if not (_looks_valid_coordinate(lat) and _looks_valid_coordinate(lon)):
+        if lat is None or lon is None:
             continue
 
         post_url = (row.get('post_url') or '').strip().strip('/')
@@ -1591,8 +1627,9 @@ def fetch_hanen_gardsbutikker():
         if closure:
             item['permanently_closed'] = True
             item['closure_reason'] = closure
-        if os.getenv('FARMSHOP_SKIP_GEOCODE') != '1':
-            item = repair_shop_coordinates(item, geocoder=kartverket_geocode)
+        item = _publish_norway_shop(item)
+        if item is None:
+            continue
         items.append(item)
 
     print(f'Fetched {len(items)} Hanen gardsbutikker with coordinates')
