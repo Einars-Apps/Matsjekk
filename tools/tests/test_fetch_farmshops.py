@@ -792,3 +792,332 @@ def test_sand_gard_stays_closed_and_kadn_alde_survives_nightly_merge(monkeypatch
         kept = next(row for row in merged if str(row.get('id')) == str(neighbor['id']))
         assert kept['name'] == neighbor['name']
 
+
+def test_bygdoy_placeholder_is_invalid_and_geocoded_when_addressed():
+    module = load_module()
+    assert module._looks_valid_coordinate(0.0) is False
+    assert module._looks_valid_coordinate_pair(0.0, 10.0) is False
+    assert module._looks_valid_coordinate_pair(59.8939224, 10.7149058) is False
+    assert module._looks_valid_coordinate_pair(88.25212230713713, 48.90540343018182) is False
+    # Swapped Norway pins stay eligible so repair can turn them around.
+    assert module._looks_valid_coordinate_pair(10.125665, 59.042701) is True
+    assert module._looks_valid_coordinate_pair(60.5, 6.9) is True
+
+    calls = []
+
+    def geocoder(address, place):
+        calls.append((address, place))
+        return (67.28114179697747, 14.388233387738616)
+
+    pinned = module.repair_shop_coordinates(_shop(
+        id='lokalmat_11885',
+        name='Arctic Botanics',
+        lat=59.8939224,
+        lon=10.7149058,
+        address='Parkveien 51',
+        municipality='BODO',
+        region='Nordland',
+    ), geocoder=geocoder)
+    assert calls == [('Parkveien 51', 'BODO')]
+    assert pinned['lat'] == 67.28114179697747
+    assert pinned['lon'] == 14.388233387738616
+
+    unplaced = module.repair_shop_coordinates(_shop(
+        id='lokalmat_12093',
+        name='bakd',
+        lat=59.8939224,
+        lon=10.7149058,
+        address='',
+        municipality='Oslo',
+    ), geocoder=geocoder)
+    assert unplaced is None
+    assert calls == [('Parkveien 51', 'BODO')]
+
+    calls.clear()
+
+    def region_geocoder(address, place):
+        calls.append(place)
+        return (58.97, 5.73)
+
+    module.repair_shop_coordinates(_shop(
+        id='lokalmat_x',
+        name='Uten kommune',
+        lat=59.8939224,
+        lon=10.7149058,
+        address='Storgata 1',
+        municipality=None,
+        region='Rogaland',
+    ), geocoder=region_geocoder)
+    assert calls == ['Rogaland']
+
+    missed = module.repair_shop_coordinates(_shop(
+        id='lokalmat_12035',
+        name='Jensen Mat',
+        lat=59.8939224,
+        lon=10.7149058,
+        address='Minnestranda 6',
+        municipality='MINNESUND',
+    ), geocoder=lambda address, place: None)
+    assert missed is None
+
+
+def test_kartverket_letter_and_place_do_not_guess_a_different_address():
+    module = load_module()
+    assert module._quality.pick_address_hit('Tregdeveien 58', [
+        {'adressetekst': 'Tregdeveien 580', 'poststed': 'MANDAL', 'kommunenavn': 'LINDESNES', 'lat': 58.01, 'lon': 7.57},
+        {'adressetekst': 'Tregdeveien 58', 'poststed': 'MANDAL', 'kommunenavn': 'LINDESNES', 'lat': 58.0317, 'lon': 7.5093},
+        {'adressetekst': 'Gamle Tregdevei 58', 'poststed': 'MANDAL', 'kommunenavn': 'LINDESNES', 'lat': 58.0104, 'lon': 7.5482},
+    ], 'Mandal')['adressetekst'] == 'Tregdeveien 58'
+    chosen = module._quality.pick_address_hit('Nedre Ånstadvei 13 B', [
+        {'adressetekst': 'Nedre Ånstad vei 13A', 'poststed': 'SORTLAND', 'kommunenavn': 'SORTLAND', 'lat': 68.721, 'lon': 15.402},
+        {'adressetekst': 'Nedre Ånstad vei 13B', 'poststed': 'SORTLAND', 'kommunenavn': 'SORTLAND', 'lat': 68.72208440491238, 'lon': 15.401892065406834},
+    ], 'Sortland')
+    assert chosen['adressetekst'] == 'Nedre Ånstad vei 13B'
+    assert module._quality.pick_address_hit('Minnestranda 6', [
+        {'adressetekst': 'Minnestranda 6A', 'poststed': 'MINNESUND', 'kommunenavn': 'EIDSVOLL', 'lat': 60.3969, 'lon': 11.2316},
+    ], 'MINNESUND') is None
+    assert module._quality.pick_address_hit('Ringvegen 71 B', [
+        {'adressetekst': 'Ringvegen 71', 'poststed': 'TROMSØ', 'kommunenavn': 'TROMSØ', 'lat': 69.698, 'lon': 19.012},
+    ], 'Tromsø') is None
+    bodo = module._quality.pick_address_hit('Parkveien 51', [
+        {'adressetekst': 'Parkveien 51', 'poststed': 'OSLO', 'kommunenavn': 'OSLO', 'lat': 59.917, 'lon': 10.723},
+        {'adressetekst': 'Parkveien 51', 'poststed': 'BODØ', 'kommunenavn': 'BODØ', 'lat': 67.28114179697747, 'lon': 14.388233387738616},
+    ], 'BODO')
+    assert (bodo['lat'], bodo['lon']) == (67.28114179697747, 14.388233387738616)
+    honefoss = module._quality.pick_address_hit('Hans Grenadersvei 2', [
+        {'adressetekst': 'Hans Grenaders vei 2', 'poststed': 'HØNEFOSS', 'kommunenavn': 'HOLE', 'lat': 60.111274592542806, 'lon': 10.22940192624643},
+    ], 'Hønefoss')
+    assert honefoss['adressetekst'] == 'Hans Grenaders vei 2'
+
+
+def test_kartverket_geocode_is_called_for_an_address(monkeypatch):
+    module = load_module()
+    module._quality._geocode_cache.clear()
+    queries = []
+
+    def fake_get(url, params=None, timeout=None, headers=None):
+        queries.append(params['sok'])
+
+        class Response:
+            def raise_for_status(self):
+                return None
+
+            def json(self):
+                rows = []
+                if params['sok'] in {'Doneheia 74A', 'Doneheia 74A, Mandal'}:
+                    rows = [{
+                        'adressetekst': 'Doneheia 74A',
+                        'postnummer': '4516',
+                        'poststed': 'MANDAL',
+                        'kommunenavn': 'LINDESNES',
+                        'representasjonspunkt': {'lat': 58.024175731354475, 'lon': 7.515790738106211},
+                    }]
+                return {'adresser': rows, 'metadata': {'totaltAntallTreff': len(rows)}}
+
+        return Response()
+
+    monkeypatch.setattr(module._quality.requests, 'get', fake_get)
+    point = module.kartverket_geocode('Doneheia 74A', 'Mandal')
+    assert point == (58.024175731354475, 7.515790738106211)
+    assert 'Doneheia 74A' in queries or 'Doneheia 74A, Mandal' in queries
+
+
+def test_rotenegg_style_point_is_dropped():
+    module = load_module()
+    rotenegg = _shop(
+        id='lokalmat_12196',
+        name='Rotenegg',
+        region='Trøndelag',
+        municipality=None,
+        lat=88.25212230713713,
+        lon=48.90540343018182,
+        address=None,
+        source='https://www.lokalmat.no/produsenter/rotenegg/',
+    )
+    prepared = module.prepare_norway_items([rotenegg], geocoder=None)
+    assert all(str(item.get('id')) != 'lokalmat_12196' for item in prepared)
+    assert module._publish_norway_shop(dict(rotenegg)) is None
+
+
+def test_listed_norway_duplicates_survive_a_nightly_style_run(monkeypatch, tmp_path):
+    monkeypatch.setenv('FARMSHOP_SKIP_GEOCODE', '1')
+    monkeypatch.delenv('FARMSHOP_WEBSITE_CHECK_SECONDS', raising=False)
+    module = load_module()
+    module._website_checks.CACHE_PATH = tmp_path / 'norway_website_checks.json'
+    module._website_checks.save_cache({'version': 1, 'results': {}})
+
+    incoming = [
+        _shop(id='lokalmat_12359', name='Eiane Gard', municipality='skiftun', region='Rogaland', lat=59.294519588329614, lon=6.291300971928896, address='Indre Ryfylkevegen 914', website='https://www.eianegard.no/', source='https://www.lokalmat.no/produsenter/eiane-gard/'),
+        _shop(id='hanen_3944', name='Maison Eiane AS', municipality='SKIFTUN', region='Rogaland', lat=59.294661, lon=6.29134, address='Indre Ryfylkevegen 914', website='https://eianegard.no', source='https://www.hanen.no/bedrift/maison-eiane-as/'),
+        _shop(id='hanen_4201', name='Kronen Landhandleri', municipality='Vikersund', region='Buskerud', lat=59.985857, lon=9.978937, address='Jonsrudveien 17', website='https://www.kronens.no', source='https://www.hanen.no/bedrift/kronen-landhandleri/'),
+        _shop(id='hanen_3031', name='Kronen Agri', municipality='Vikersund', region='Buskerud', lat=59.985857, lon=9.978937, address='Jonsrudveien 17', website='https://www.kronens.no', source='https://www.hanen.no/bedrift/kronen-agri/'),
+        _shop(id='hanen_4380', name='Husøy gård', municipality='Folldal', region='Innlandet', lat=62.125898, lon=10.014824, address='Atndalsvegen 88', website='https://www.facebook.com/profile.php?id=100063679263242', source='https://www.hanen.no/bedrift/husoy-gaard/'),
+        _shop(id='hanen_2946', name='JOHAN ODDEN', municipality='Folldal', region='Innlandet', lat=62.125898, lon=10.014824, address='Atndalsvegen 88', source='https://www.hanen.no/bedrift/johan-odden/'),
+        _shop(id=8911499116, name='Stavsmarken Gård', municipality=None, lat=65.6506757, lon=11.9061363),
+        _shop(id='hanen_3939', name='Stavsmarken Gård og Pølsemakeri', municipality='Vega', lat=65.650645, lon=11.906261, address='Markaveien 34', website='https://stavsmarken.no'),
+        _shop(id=13036312166, name='Slettene Hage Café', municipality=None, lat=58.5113478, lon=8.345826, website='https://slettenehage.no/'),
+        _shop(id='lokalmat_11744', name='Slettene Hage', municipality='Herefoss', lat=58.511375338037, lon=8.3458349455477, address='Herefossveien 2117'),
+        _shop(id='lokalmat_11511', name='Grøndalen gård', municipality=None, region='Akershus', lat=60.045496, lon=11.366533),
+        _shop(id='hanen_3322', name='Grøndalen gårdsmeieri', municipality='Auli', lat=60.045524, lon=11.366591, address='Grøndalsveien 17', website='https://www.nyr.no'),
+        _shop(id=12078727573, name='Tjamsland Gård', municipality=None, lat=58.3612345, lon=8.2832898, website='https://www.tjamsland.no/gardsbutikk/'),
+        _shop(id='hanen_3949', name='Tjamsland gård Martinsen', municipality='Birkeland', lat=58.361479, lon=8.283837, address='Steinsvannsveien 242', website='https://Tjamsland.no'),
+        _shop(id='lokalmat_10801', name='Tjamsland Ysteri', municipality=None, region='Agder', lat=58.36079725402867, lon=8.2849792),
+        _shop(id=12960873483, name='Myrdal Gård', municipality=None, lat=60.034507, lon=5.6175776, website='https://www.myrdalgard.no/gårdsbutikken'),
+        _shop(id='hanen_3916', name='Myrdal Gaard Ysteri AS', municipality='Lundegrend', lat=60.03473, lon=5.61854, address='Myrdalsvegen 202', website='https://Www.myrdalgard.no'),
+        _shop(id=11594169569, name='Haneborg gård (tomter mais)', municipality=None, lat=59.6876191, lon=10.674506),
+        _shop(id='hanen_4255', name='Haneborg gård', municipality='Drøbak', lat=59.687629, lon=10.675517, address='Haneborg gård Osloveien 160', website='https://tomtermais.no'),
+        _shop(id='lokalmat_11566', name='Heier Du Rietz - norsk honning', municipality=None, region='Innlandet', lat=60.31706989999999, lon=10.423153700000057),
+        _shop(id='hanen_4259', name='Heier Du Rietz', municipality='Gran', lat=60.317467, lon=10.421931, address='Heierkleiva 18', website='https://www.heierdurietz.no'),
+        _shop(id=3112457220, name='Lunde Gaard', municipality=None, lat=61.876078, lon=8.296665),
+        _shop(id=9651279469, name='Lunde Gardsmat AS', municipality=None, lat=61.8761229, lon=8.2958688),
+        _shop(id='lokalmat_11047', name='Den Sorte Gryte Ysteri & Gårdsmat', municipality='Vestbygd', lat=68.355296, lon=15.508957, address='Vestbygdvegen, 1030'),
+        _shop(id='hanen_3760', name='Den Sorte Gryte Ysteri & Gårdsmat', municipality='Vestbygd', lat=68.349003, lon=15.509959, address='Vågehamn'),
+        _shop(id='lokalmat_10907', name='Vang Gård', municipality=None, region='Innlandet', lat=60.64148049999999, lon=11.002036599999997),
+        _shop(id='hanen_4457', name='Vang Gård Gårdsutsalg', municipality='Skreia', region='Oppland', lat=60.645889, lon=10.997833, address='Totenvegen 1293', website='https://nordrevang.no', phone='90049069'),
+        _shop(id='hanen_4125', name='Eplegården Storsand', municipality='Sætre', lat=59.649894, lon=10.596606, address='Børsandveien 1', website='https://www.eple.no'),
+        _shop(id='manual_asker_eplegarden_as', name='Eplegården AS', municipality='Asker', region='Akershus', lat=59.6498675, lon=10.5972649, source='https://www.google.com/maps/place/Epleg%C3%A5rden+AS/'),
+        _shop(id='hanen_3406', name='Ivar Løne AS - Smalahovetunet Voss', municipality='Skulestadmo', lat=60.692962, lon=6.472726, address='Strandavegen 785', website='https://www.smalahovetunet.no'),
+        _shop(id='manual_smalahovetunet_voss', name='Smalahovetunet', municipality='Voss', region='Vestland', lat=60.692962, lon=6.472726),
+        _shop(id='lokalmat_12196', name='Rotenegg', region='Trøndelag', lat=88.25212230713713, lon=48.90540343018182),
+        _shop(id='lokalmat_12093', name='bakd', municipality='Oslo', lat=59.8939224, lon=10.7149058, address=''),
+        _shop(id='hanen_971', name='Åsvang Gård', municipality='Inderøy', region='Trøndelag', lat=63.852735, lon=11.106981, address='Utøyvegen 983'),
+        _shop(id=12999340403, name='Kryssgarden', municipality=None, lat=59.0073788, lon=9.9085711),
+        _shop(id='lokalmat_10947', name='Noraker Gård', municipality='AURDAL', lat=60.944783, lon=9.3540674, address='Oslovegen 749'),
+        _shop(id='hanen_4001', name='Noraker Rakfisk AS', municipality='Aurdal', lat=60.945342, lon=9.353926, website='https://www.noraker.no'),
+        _shop(id='lokalmat_10934', name='Bygland Bryggeri', municipality='Bygland', lat=58.0, lon=7.0, address='Austad 84'),
+        _shop(id='lokalmat_11653', name='Ose Water AS', municipality='Bygland', lat=58.0001, lon=7.0002, address='Austad 84'),
+    ]
+    # Real Austad pins are 17 m apart. Keep the fixture inside that neighbourhood
+    # without using the 58,7 placeholder, which repair would drop.
+    incoming[-2]['lat'] = 58.855
+    incoming[-2]['lon'] = 7.755
+    incoming[-1]['lat'] = 58.85512
+    incoming[-1]['lon'] = 7.75515
+
+    blocked = module.merge_cross_source([
+        _shop(id='manual_asker_eplegarden_as', name='Eplegården AS', municipality='Asker', lat=59.6498675, lon=10.5972649),
+        _shop(id='hanen_4125', name='Eplegården Storsand', municipality='Asker', lat=59.649894, lon=10.596606, address='Børsandveien 1'),
+        _shop(id='manual_smalahovetunet_voss', name='Smalahovetunet', municipality='Voss', lat=60.692962, lon=6.472726),
+        _shop(id='hanen_3406', name='Ivar Løne AS - Smalahovetunet Voss', municipality='Voss', lat=60.692962, lon=6.472726, address='Strandavegen 785'),
+    ])
+    assert {str(row['id']) for row in blocked} == {
+        'manual_asker_eplegarden_as', 'hanen_4125', 'manual_smalahovetunet_voss', 'hanen_3406',
+    }
+
+    merged = module._apply_norway_municipality_policy(incoming, [], [])
+    by_id = {str(row.get('id')): row for row in merged}
+
+    def sources_of(ident):
+        return {str(entry.get('id')) for entry in by_id[ident].get('sources') or []}
+
+    assert 'hanen_3944' in by_id and 'lokalmat_12359' not in by_id
+    assert 'lokalmat_12359' in sources_of('hanen_3944')
+    assert by_id['hanen_4201']['name'] == 'Kronen Landhandleri'
+    assert 'hanen_3031' not in by_id and 'hanen_3031' in sources_of('hanen_4201')
+    assert by_id['hanen_4380']['name'] == 'Husøy gård'
+    assert 'hanen_2946' not in by_id and 'hanen_2946' in sources_of('hanen_4380')
+    assert '8911499116' not in by_id and '8911499116' in sources_of('hanen_3939')
+    assert by_id['lokalmat_11744']['name'] == 'Slettene Hage'
+    assert '13036312166' not in by_id and '13036312166' in sources_of('lokalmat_11744')
+    assert 'lokalmat_11511' not in by_id and 'lokalmat_11511' in sources_of('hanen_3322')
+    assert '12078727573' not in by_id and 'lokalmat_10801' not in by_id
+    assert {'12078727573', 'lokalmat_10801'} <= sources_of('hanen_3949')
+    assert '12960873483' not in by_id and '12960873483' in sources_of('hanen_3916')
+    assert '11594169569' not in by_id and '11594169569' in sources_of('hanen_4255')
+    assert 'lokalmat_11566' not in by_id and 'lokalmat_11566' in sources_of('hanen_4259')
+    assert '3112457220' not in by_id and '3112457220' in sources_of('9651279469')
+    assert by_id['9651279469']['name'] == 'Lunde Gardsmat AS'
+    assert 'lokalmat_11047' not in by_id and 'lokalmat_11047' in sources_of('hanen_3760')
+    assert by_id['hanen_3760']['lat'] == 68.349003
+    assert by_id['hanen_3760']['address'] == 'Vågehamn'
+    assert 'lokalmat_10907' not in by_id and 'lokalmat_10907' in sources_of('hanen_4457')
+    assert by_id['hanen_4457']['name'] == 'Vang Gård Gårdsutsalg'
+    assert by_id['hanen_4457']['lat'] == 60.64148049999999
+    assert by_id['hanen_4457']['address'] == 'Totenvegen 1293'
+    assert by_id['hanen_4457']['website'] == 'https://nordrevang.no'
+    assert 'lokalmat_10947' not in by_id and 'lokalmat_10947' in sources_of('hanen_4001')
+
+    assert 'hanen_4125' in by_id and 'manual_asker_eplegarden_as' in by_id
+    assert 'hanen_4125' not in sources_of('manual_asker_eplegarden_as')
+    assert 'manual_asker_eplegarden_as' not in sources_of('hanen_4125')
+    assert 'hanen_3406' in by_id and 'manual_smalahovetunet_voss' in by_id
+    assert 'hanen_3406' not in sources_of('manual_smalahovetunet_voss')
+    assert 'manual_smalahovetunet_voss' not in sources_of('hanen_3406')
+    assert 'lokalmat_12196' not in by_id
+    assert 'lokalmat_12093' not in by_id
+    assert by_id['hanen_971']['name'] == 'Åsvang Gård'
+    assert by_id['hanen_971']['lat'] == 63.852735
+    assert by_id['hanen_971']['address'] == 'Utøyvegen 983'
+    assert 'lokalmat_10934' in by_id and 'lokalmat_11653' in by_id
+
+    # The directory seed and the OSM spelling are the same Helgeroa shop.
+    kryss = [row for row in merged if 'kryss' in (row.get('name') or '').lower()]
+    assert len(kryss) == 1
+    assert kryss[0]['id'] == 'manual_kryssgaarden_helgeroa_larvik_larvik'
+
+
+def test_grocery_osm_ids_are_excluded_and_asvang_stays(monkeypatch):
+    monkeypatch.setenv('FARMSHOP_SKIP_GEOCODE', '1')
+    module = load_module()
+    groceries = [
+        (1215970477, 'Nordbygata dagligvare', 59.9130324, 10.7652544),
+        (3650497113, 'All In One', 59.9132334, 10.7653029),
+        (2110528993, 'Sagene Torg', 59.93781, 10.754304),
+        (113600276, 'Sagene Frukt & Grønt', 59.937955, 10.7544815),
+        (111470417, 'Torvet', 58.8691141, 9.4115849),
+    ]
+    excluded = {str(ident) for ident, *_rest in groceries}
+    assert excluded <= module._quality.NORWAY_EXCLUDED_SOURCE_IDS
+    assert 'hanen_971' not in module._quality.NORWAY_EXCLUDED_SOURCE_IDS
+
+    asvang = _shop(
+        id='hanen_971',
+        name='Åsvang Gård',
+        municipality='Inderøy',
+        region='Trøndelag',
+        lat=63.852735,
+        lon=11.106981,
+        address='Utøyvegen 983',
+        website='https://www.facebook.com/Aasvanggaard',
+        source='https://www.hanen.no/bedrift/aasvang-gaard/',
+    )
+    incoming = [asvang] + [
+        _shop(id=ident, name=name, region='Oslo', lat=lat, lon=lon, source=f'https://www.openstreetmap.org/node/{ident}')
+        for ident, name, lat, lon in groceries
+    ]
+    # A same-name copy with another id must stay. Only the listed OSM ids go.
+    incoming.append(_shop(id='other_torvet', name='Torvet', municipality='Oslo', lat=59.91, lon=10.75))
+    merged = module._apply_norway_municipality_policy(incoming, [], [])
+    ids = {str(row.get('id')) for row in merged}
+    assert excluded.isdisjoint(ids)
+    assert module.is_excluded_source({'id': 1215970477, 'name': 'Nordbygata dagligvare'})
+    assert module.is_excluded_source({'id': 'other', 'sources': [{'id': '113600276'}]})
+    kept = next(row for row in merged if str(row.get('id')) == 'hanen_971')
+    assert kept['name'] == 'Åsvang Gård'
+    assert kept['lat'] == 63.852735
+    assert kept['lon'] == 11.106981
+    assert kept['address'] == 'Utøyvegen 983'
+    assert kept['municipality'] == 'Inderøy'
+    other = next(row for row in merged if row.get('id') == 'other_torvet')
+    assert other['name'] == 'Torvet'
+    assert other['lat'] == 59.91
+
+
+def test_jatta_placeholder_geocode_merges_with_the_stavanger_pin():
+    module = load_module()
+
+    def geocoder(address, place):
+        assert 'Rogstadmyrå 21b' in address
+        assert place == 'Stavanger'
+        return (58.91659866856699, 5.703629448313262)
+
+    rows = module.prepare_norway_items([
+        _shop(id='lokalmat_11397', name='Jåttå gårdsbryggeri AS', municipality='Stavanger', lat=58.9163313, lon=5.703896600000007, address='Rogstadmyrå 21b'),
+        _shop(id='lokalmat_12049', name='Jåttå Gårdsbryggeri AS', municipality='Stavanger', lat=59.8939224, lon=10.7149058, address='Rogstadmyrå 21b'),
+    ], geocoder=geocoder)
+    jatta = [row for row in rows if 'gårdsbryggeri' in (row.get('name') or '').lower()]
+    assert len(jatta) == 1
+    assert jatta[0]['id'] == 'lokalmat_11397'
+    assert {str(entry.get('id')) for entry in jatta[0]['sources']} == {'lokalmat_11397', 'lokalmat_12049'}
+    assert jatta[0]['lat'] == 58.9163313
+
