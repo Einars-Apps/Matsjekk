@@ -1601,14 +1601,7 @@
     "lon": 7.515790738106211,
     "address": "Doneheia 74A",
     "source": "https://www.lokalmat.no/produsenter/corado-coffee-roasters/",
-    "phone": "48250849",
-    "sources": [
-      {
-        "id": "lokalmat_12202",
-        "kind": "lokalmat",
-        "url": "https://www.lokalmat.no/produsenter/corado-coffee-roasters/"
-      }
-    ]
+    "phone": "48250849"
   },
   {
     "id": "lokalmat_10932",
@@ -3287,11 +3280,18 @@
     "municipality": "Rissa",
     "products": [],
     "website": null,
-    "lat": 63.58356005227082,
-    "lon": 9.960358725167278,
+    "lat": 63.5834179196572,
+    "lon": 9.960737228393555,
     "address": "Rådhusveien 11",
     "source": "https://www.lokalmat.no/produsenter/fru-nelik/",
-    "phone": "99445010"
+    "phone": "99445010",
+    "sources": [
+      {
+        "id": "lokalmat_11870",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/fru-nelik/"
+      }
+    ]
   },
   {
     "id": "lokalmat_11756",
@@ -6443,14 +6443,7 @@
     "lon": 10.22940192624643,
     "address": "Hans Grenadersvei 2",
     "source": "https://www.lokalmat.no/produsenter/kraftgutta-as/",
-    "phone": "98081654",
-    "sources": [
-      {
-        "id": "lokalmat_12092",
-        "kind": "lokalmat",
-        "url": "https://www.lokalmat.no/produsenter/kraftgutta-as/"
-      }
-    ]
+    "phone": "98081654"
   },
   {
     "id": "lokalmat_11005",
@@ -6760,14 +6753,7 @@
     "lon": 15.401892065406834,
     "address": "Nedre Ånstadvei 13 B",
     "source": "https://www.lokalmat.no/produsenter/lefsebua-gardsbakeri/",
-    "phone": "48024978",
-    "sources": [
-      {
-        "id": "lokalmat_12176",
-        "kind": "lokalmat",
-        "url": "https://www.lokalmat.no/produsenter/lefsebua-gardsbakeri/"
-      }
-    ]
+    "phone": "48024978"
   },
   {
     "id": "lokalmat_11286",
@@ -7395,18 +7381,7 @@
     "lon": 6.666188699999999,
     "address": "",
     "source": "https://www.lokalmat.no/produsenter/lutro-gard/",
-    "phone": "95237206",
-    "sources": [
-      {
-        "id": "lokalmat_11042",
-        "kind": "lokalmat",
-        "url": "https://www.lokalmat.no/produsenter/lutro-gard/"
-      },
-      {
-        "id": 806946014,
-        "kind": "osm"
-      }
-    ]
+    "phone": "95237206"
   },
   {
     "id": "lokalmat_11452",
@@ -10640,14 +10615,7 @@
     "lon": 5.292205525033526,
     "address": "Husøyvegen 163c",
     "source": "https://www.lokalmat.no/produsenter/sildakongen-produksjon/",
-    "phone": "90661929",
-    "sources": [
-      {
-        "id": "lokalmat_12160",
-        "kind": "lokalmat",
-        "url": "https://www.lokalmat.no/produsenter/sildakongen-produksjon/"
-      }
-    ]
+    "phone": "90661929"
   },
   {
     "id": "lokalmat_11442",
@@ -10988,23 +10956,12 @@
     "products": [
       "Drikkevarer"
     ],
-    "website": "https://slettenehage.no/",
+    "website": null,
     "lat": 58.511375338037,
     "lon": 8.3458349455477,
     "address": "Herefossveien 2117",
     "source": "https://www.lokalmat.no/produsenter/slettene-hage/",
-    "phone": "93052090",
-    "sources": [
-      {
-        "id": "lokalmat_11744",
-        "kind": "lokalmat",
-        "url": "https://www.lokalmat.no/produsenter/slettene-hage/"
-      },
-      {
-        "id": 13036312166,
-        "kind": "osm"
-      }
-    ]
+    "phone": "93052090"
   },
   {
     "id": "lokalmat_12273",
@@ -12188,37 +12145,21 @@
     ]
   },
   {
-    "id": "hanen_3949",
-    "name": "Tjamsland gård Martinsen",
+    "id": "lokalmat_10801",
+    "name": "Tjamsland Ysteri",
     "country": "Norway",
     "region": "Agder",
-    "municipality": "Birkeland",
+    "municipality": null,
     "products": [
       "Meieriprodukter",
       "Oster"
     ],
-    "website": "https://Tjamsland.no",
+    "website": null,
     "lat": 58.36079725402867,
     "lon": 8.2849792,
-    "address": "Steinsvannsveien 242",
-    "source": "https://www.hanen.no/bedrift/tjamsland-gaard-martinsen/",
-    "phone": "47277739",
-    "sources": [
-      {
-        "id": "hanen_3949",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/tjamsland-gaard-martinsen/"
-      },
-      {
-        "id": "lokalmat_10801",
-        "kind": "lokalmat",
-        "url": "https://www.lokalmat.no/produsenter/tjamsland-ysteri/"
-      },
-      {
-        "id": 12078727573,
-        "kind": "osm"
-      }
-    ]
+    "address": "",
+    "source": "https://www.lokalmat.no/produsenter/tjamsland-ysteri/",
+    "phone": "47277739"
   },
   {
     "id": "hanen_4084",
@@ -13734,8 +13675,8 @@
     "municipality": "Lundegrend",
     "products": [],
     "website": "https://Www.myrdalgard.no",
-    "lat": 60.034507,
-    "lon": 5.6175776,
+    "lat": 60.03473,
+    "lon": 5.61854,
     "address": "Myrdalsvegen 202",
     "source": "https://www.hanen.no/bedrift/myrdal-gaard-ysteri-as/",
     "phone": "95528264",
@@ -14055,29 +13996,13 @@
     "country": "Norway",
     "region": "Nordland",
     "municipality": "Vestbygd",
-    "products": [
-      "Annet",
-      "Korn- og Bakevarer",
-      "Oster"
-    ],
+    "products": [],
     "website": null,
     "lat": 68.349003,
     "lon": 15.509959,
     "address": "Vågehamn",
     "source": "https://www.hanen.no/bedrift/den-sorte-gryte-ysteri-and-gaardsmat/",
-    "phone": "99404300/ 97504740",
-    "sources": [
-      {
-        "id": "hanen_3760",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/den-sorte-gryte-ysteri-and-gaardsmat/"
-      },
-      {
-        "id": "lokalmat_11047",
-        "kind": "lokalmat",
-        "url": "https://www.lokalmat.no/produsenter/den-sorte-gryte-ysteri--gaardsmat/"
-      }
-    ]
+    "phone": "99404300/ 97504740"
   },
   {
     "id": "hanen_3929",
@@ -14520,8 +14445,8 @@
     "municipality": "Drøbak",
     "products": [],
     "website": "https://tomtermais.no",
-    "lat": 59.6876191,
-    "lon": 10.674506,
+    "lat": 59.687629,
+    "lon": 10.675517,
     "address": "Haneborg gård Osloveien 160",
     "source": "https://www.hanen.no/bedrift/haneborg-gaard/",
     "phone": "90056525",
@@ -14792,19 +14717,7 @@
     "lon": 10.014824,
     "address": "Atndalsvegen 88",
     "source": "https://www.hanen.no/bedrift/husoy-gaard/",
-    "phone": "41612031",
-    "sources": [
-      {
-        "id": "hanen_4380",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/husoy-gaard/"
-      },
-      {
-        "id": "hanen_2946",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/johan-odden/"
-      }
-    ]
+    "phone": "41612031"
   },
   {
     "id": "hanen_4280",
@@ -14951,19 +14864,7 @@
     "lon": 9.978937,
     "address": "Jonsrudveien 17",
     "source": "https://www.hanen.no/bedrift/kronen-landhandleri/",
-    "phone": "Tone Kronen",
-    "sources": [
-      {
-        "id": "hanen_4201",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/kronen-landhandleri/"
-      },
-      {
-        "id": "hanen_3031",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/kronen-agri/"
-      }
-    ]
+    "phone": "Tone Kronen"
   },
   {
     "id": "hanen_4048",
@@ -15832,8 +15733,8 @@
     "municipality": "Vega",
     "products": [],
     "website": "https://stavsmarken.no",
-    "lat": 65.6506757,
-    "lon": 11.9061363,
+    "lat": 65.650645,
+    "lon": 11.906261,
     "address": "Markaveien 34",
     "source": "https://www.hanen.no/bedrift/stavsmarken-gaard-og-polsemakeri/",
     "phone": "90882005",
@@ -15951,6 +15852,39 @@
     "address": "Vågbøveien 399",
     "source": "https://www.hanen.no/bedrift/tingvoll-ull/",
     "phone": "+4793003808"
+  },
+  {
+    "id": "hanen_3949",
+    "name": "Tjamsland gård Martinsen",
+    "country": "Norway",
+    "region": "Agder",
+    "municipality": "Birkeland",
+    "products": [
+      "Meieriprodukter",
+      "Oster"
+    ],
+    "website": "https://Tjamsland.no",
+    "lat": 58.361479,
+    "lon": 8.283837,
+    "address": "Steinsvannsveien 242",
+    "source": "https://www.hanen.no/bedrift/tjamsland-gaard-martinsen/",
+    "phone": "47277739",
+    "sources": [
+      {
+        "id": "hanen_3949",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/tjamsland-gaard-martinsen/"
+      },
+      {
+        "id": "lokalmat_10801",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/tjamsland-ysteri/"
+      },
+      {
+        "id": 12078727573,
+        "kind": "osm"
+      }
+    ]
   },
   {
     "id": "hanen_4277",

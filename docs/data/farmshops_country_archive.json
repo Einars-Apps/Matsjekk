@@ -5542,7 +5542,15 @@
       "lat": 63.58356005227082,
       "lon": 9.960358725167278,
       "address": "Rådhusveien 11",
-      "source": "https://www.lokalmat.no/produsenter/fru-nelik/"
+      "source": "https://www.lokalmat.no/produsenter/fru-nelik/",
+      "phone": "99445010",
+      "sources": [
+        {
+          "id": "lokalmat_11870",
+          "kind": "lokalmat",
+          "url": "https://www.lokalmat.no/produsenter/fru-nelik/"
+        }
+      ]
     },
     {
       "id": "lokalmat_11756",
@@ -24934,6 +24942,23 @@
       "address": "Vingvågen 41",
       "source": "https://www.lokalmat.no/produsenter/vingvagen-rokeri/",
       "phone": "93849572"
+    },
+    {
+      "id": "lokalmat_10801",
+      "name": "Tjamsland Ysteri",
+      "country": "Norway",
+      "region": "Agder",
+      "municipality": null,
+      "products": [
+        "Meieriprodukter",
+        "Oster"
+      ],
+      "website": null,
+      "lat": 58.36079725402867,
+      "lon": 8.2849792,
+      "address": "",
+      "source": "https://www.lokalmat.no/produsenter/tjamsland-ysteri/",
+      "phone": "47277739"
     }
   ],
   "SE": [
