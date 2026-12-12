@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T05:31:57.638090+00:00",
+  "updated_at": "2026-12-12T05:31:13.903069+00:00",
   "source": "google-news-rss-eu-filter",
   "window_days": 1095,
   "items": [
@@ -24,6 +24,17 @@
       "source": "EUR-Lex",
       "id": "bfc963d89535e524",
       "google_news_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzZwVW83cTBrNkVtZVlCS0FUNkZSVGhhclRtNEJLOENiRWlvRzJoOGhxVm9KMnBhSXZOR1hLUHRGRVl5QWJsMEFSeW5yVW5LODFHMjNURjdvSTBNUk1jQ1hnRURfZlY4NFE5aGJKaTNIZS0yMng3S0Y2aWM4UlVCRWI3czZWa2YyTEZnWGg1dHVUeTlMSFRzUU5oTUlONGhyUlFLdU02YndzWUZX?oc=5"
+    },
+    {
+      "date": "2026-09-21T07:00:00+00:00",
+      "title": "New genomic techniques for plants and their products - EUR-Lex",
+      "type": "Automatisk oppdaget oppdatering",
+      "topic": "GMO/NGT",
+      "summary": " New genomic techniques for plants and their products &nbsp;&nbsp; EUR-Lex ",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=LEGISSUM%3A5649353",
+      "source": "EUR-Lex",
+      "id": "e1169f391f6365a6",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14YTRnWDlsZFpqa3E3UEVKUlViNnEwVjdReHhIVTkzMjdRTEc0RlJWbGVlQUp2eE1VcWZZWXNtd1Y0MUhkWkpDLVRKc0hlRjMxanZCZV9ZWl9TRk5fcFpEcFdCaURWT1p5UUIwb1dZVFI0d2pEbGVTd0Fn?oc=5"
     },
     {
       "date": "2026-09-07T07:00:00+00:00",
@@ -70,15 +81,48 @@
       "google_news_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVV94aktwUW0xUmVGLVpmS1pvNEp3TGF6aEtselgzb09NdUZHTTNmd3BxS1UxdGtmWFc5dy02OHY4VDFXOXpEZi1jNVd2bXB0UXREVXROdzl0cW5LdGxZek9TR2lISjJxQ1dXSnVMYWlqdnI5c1RocEJsN0NvS2t0Wmk3eFE2dXlNMUJ0Y3JlaDdLWFpwNEtETVZQSlhWWllIcnVydEVPbUJpSFU1YnhQVXZ3TlBkdzNTaXBIV1BGcUlsTUU5TGtnOW83OGhEeU1rNW1OZ2lkV0lyOXI2TVo0Q0JuSTBwRTBPRW9PVg?oc=5"
     },
     {
-      "date": "2026-03-11T07:00:00+00:00",
-      "title": "Commission Implementing Regulation (EU) 2026/540 of 11 March 2026 concerning the authorisation of acacia gum as a feed additive - EUR-Lex",
+      "date": "2026-06-17T07:00:00+00:00",
+      "title": "New genomic techniques for plants to boost innovation in sustainable agriculture - European Parliament",
       "type": "Automatisk oppdaget oppdatering",
-      "topic": "Bovaer",
-      "summary": " Commission Implementing Regulation (EU) 2026/540 of 11 March 2026 concerning the authorisation of acacia gum as a feed additive &nbsp;&nbsp; EUR-Lex ",
-      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202600540",
-      "source": "EUR-Lex",
-      "id": "332bdc7244484b01",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aTlc1blllQzZzRXotQnIwUGpzUGxqX3pkQXpIM0R5UnVwLTZmTFRIMDlWdUxCU2dPbjJJTks4Z3ZleEdlTVhoalVOVTNzWVYwa3hIem1xUE1SbVp1dWNnUVA4eGNTdEJBczNpWVhyVTJJOFhZOFVRZW53?oc=5"
+      "topic": "GMO/NGT",
+      "summary": " New genomic techniques for plants to boost innovation in sustainable agriculture &nbsp;&nbsp; European Parliament ",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTmVMbnFURzFuSXpKeVpIaHpNdURuQnR0Y1NwVHFnWmUtdE9RYkdld3JnazEzOC05UWNTeGJoWm8waFc1MlNBTzAzRVhFb3FHbzBUZjNia3NMZzFvSjZUU0tBN0xlWmR2alB6WTdzcGIxQjN4YXM1OEZiWGViOWt1RDM4SGJBMXg0aDM2eHA5V2QyYzVjVVl5U2owc01abGZmcEVjNDJHUGEwN3dYZ09lbzFtRnBoeTR3N1JIaUlVa3pVTXJCNHF2amQ5VzhVZzNBcUppbm5ZUm5XNHNlbE5GLQ?oc=5",
+      "source": "European Parliament",
+      "id": "b4cec33677b25468",
+      "google_news_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTmVMbnFURzFuSXpKeVpIaHpNdURuQnR0Y1NwVHFnWmUtdE9RYkdld3JnazEzOC05UWNTeGJoWm8waFc1MlNBTzAzRVhFb3FHbzBUZjNia3NMZzFvSjZUU0tBN0xlWmR2alB6WTdzcGIxQjN4YXM1OEZiWGViOWt1RDM4SGJBMXg0aDM2eHA5V2QyYzVjVVl5U2owc01abGZmcEVjNDJHUGEwN3dYZ09lbzFtRnBoeTR3N1JIaUlVa3pVTXJCNHF2amQ5VzhVZzNBcUppbm5ZUm5XNHNlbE5GLQ?oc=5"
+    },
+    {
+      "date": "2026-06-11T07:00:00+00:00",
+      "title": "New genomic techniques for plants to boost innovation in sustainable agriculture | 15-06-2026 | News - European Parliament",
+      "type": "Automatisk oppdaget oppdatering",
+      "topic": "GMO/NGT",
+      "summary": " New genomic techniques for plants to boost innovation in sustainable agriculture | 15-06-2026 | News &nbsp;&nbsp; European Parliament ",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUHBWcjhOb2o5cmtxTmVaZS11Q08xZ3o5RTVNTVRvSHhZNVZJY01uQ3Y0NEJObjJYMEpxYWlzdHdiQ0hOeUplM1dJV1JQOVgtcC1VbW0yQUpTTzJVUW00VU5pSWluTGdJRkVkYlVzRlBzeVJnemZBSHdveEFMbXFGcElwSWx2X2RQeFJzRkd3bG1nTW5CdzFLb0d1X05jM29MMWYyNXQ0Vm14OE9idHZ0SHNJR3BzOWZPRTFIUHZNbGE1b0JmRkVOWW5HdnNhUG5ZbGlnMEZfQXNLNXcwbzJnVEVPWmg2NGM?oc=5",
+      "source": "European Parliament",
+      "id": "63e593959e16953d",
+      "google_news_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUHBWcjhOb2o5cmtxTmVaZS11Q08xZ3o5RTVNTVRvSHhZNVZJY01uQ3Y0NEJObjJYMEpxYWlzdHdiQ0hOeUplM1dJV1JQOVgtcC1VbW0yQUpTTzJVUW00VU5pSWluTGdJRkVkYlVzRlBzeVJnemZBSHdveEFMbXFGcElwSWx2X2RQeFJzRkd3bG1nTW5CdzFLb0d1X05jM29MMWYyNXQ0Vm14OE9idHZ0SHNJR3BzOWZPRTFIUHZNbGE1b0JmRkVOWW5HdnNhUG5ZbGlnMEZfQXNLNXcwbzJnVEVPWmg2NGM?oc=5"
+    },
+    {
+      "date": "2026-03-06T01:02:55+00:00",
+      "title": "Plants produced by certain new genomic techniques | Legislative Train Schedule - European Parliament",
+      "type": "Automatisk oppdaget oppdatering",
+      "topic": "GMO/NGT",
+      "summary": " Plants produced by certain new genomic techniques | Legislative Train Schedule &nbsp;&nbsp; European Parliament ",
+      "url": "https://www.europarl.europa.eu/legislative-train/theme-sustaining-our-quality-of-life-food-security-water-and-nature/file-plants-produced-by-certain-new-genomic-techniques?sid=8901",
+      "source": "European Parliament",
+      "id": "6c733989312ea825",
+      "google_news_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUkw3ZWl1R2dGUS1SaF9wMUZ1dWRGMVdoTm9wV3VyZWh0YXl5SWRCSXJrRjZyUlVEOVVRWk9fSjdaTzBxclZQVFVHa3Z0aG9kSFNRbUZFSElUdEtKZzBPRzhSaG9DelRRZWhKMnhsSzIybzJ0OW9IYVBiWFJXUkpaVm1LWXVnTHJWLVhzQkJfWHp3YnFmMDBRZkRtVTdNT3pMU0J1czd3STF4ZTFjOEY2aE5DOEtGMWFkZnZEMnUxMVFyQlZJT0cyZDkzUjl0QjE4Snc0VXpKaDFGTGEzOUI3bmtjTUs3c3NCNTBLREJoS0VJelZnMzFDNVRpNkNSaDBkX2dPbFRETld4T01y?oc=5"
+    },
+    {
+      "date": "2025-12-04T08:00:00+00:00",
+      "title": "New genomic techniques: deal to support the green transition in farming - European Parliament",
+      "type": "Automatisk oppdaget oppdatering",
+      "topic": "GMO/NGT",
+      "summary": " New genomic techniques: deal to support the green transition in farming &nbsp;&nbsp; European Parliament ",
+      "url": "https://www.europarl.europa.eu/news/de/press-room/20251201IPR31710/new-genomic-techniques-deal-to-support-the-green-transition-in-farming",
+      "source": "European Parliament",
+      "id": "30fe070973666d32",
+      "google_news_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLUdNUmJDbndrcUYtMjE3YWFISy1lMG14TTB3d0Jjb3BCcGRRQ0Uyd1IyTnJnSEFVSzJSc2tzNG9LeEZ4Ny02MjZ5b3pZZzF5X0M5Z1FEeklWSmVqVWl2REh0eHVINHFsck5BZjlVb1JBNVBiVHE5aDlNcXNTTmpiQkphVDFxcEY0d0Rwd1BJM1ZxNmxvRDd5aWlLdkE1U3dlYnoxcWEyMVI2SmdtNmg2cW9vUmFaU0dRWi1tZ0N5Z2phTmE4clFnVHdpX01oM3NWRWlB?oc=5"
     },
     {
       "date": "2025-07-09T07:00:00+00:00",
@@ -90,17 +134,6 @@
       "source": "food.ec.europa.eu",
       "id": "58f880ce4b07ed95",
       "google_news_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU2R0eGtrdVBCSHk4Q0hrNS0tdkhiZ3VUSWFDTE1GQmVKZTBER18tNFptM1ZINGxxclBfdDl4NGxJQzlEYkZZbDZicjk2bnVyQmZ0b1VFWDZJR00xUTBockdGSHEyWUdad1R2U3JTbWNIY1lPWjg4VEdFc1pDUDhJZ0xJWjA2Y2FFTU5rOTkwZkNnMEgyRFlsUUFsZzJZYVYzUW1jTmNnSnMzWTdpclYxYXNlYUVFMkQ2d0FMeWhnRzBSMHdUaUpsa1dCUG9KWE5STHB1LTY3bjQ?oc=5"
-    },
-    {
-      "date": "2025-04-16T07:00:00+00:00",
-      "title": "Commission Implementing Regulation (EU) 2025/757 of 16 April 2025 concerning the authorisation of sepiolite as a feed additive - EUR-Lex",
-      "type": "Automatisk oppdaget oppdatering",
-      "topic": "Bovaer",
-      "summary": " Commission Implementing Regulation (EU) 2025/757 of 16 April 2025 concerning the authorisation of sepiolite as a feed additive &nbsp;&nbsp; EUR-Lex ",
-      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32025R0757",
-      "source": "EUR-Lex",
-      "id": "49317d781619a1f2",
-      "google_news_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tWHhlWkt3Y3JNRWh5X0lGOUlLc3FXZHBiVHpLNzlFNVN4LXFOaTFQUVBnMDFpa1Q0WGx1aTUwUE5ZU2dIQlZpY0U0ZTE5RDRSRE0yNW9OWE9QZ2JJRWlGeU1PV01TSVNoZ0FCU25pS0szTHNDOTRxSlR5SVA?oc=5"
     },
     {
       "date": "2024-11-07T08:00:00+00:00",
@@ -145,6 +178,28 @@
       "source": "EUR-Lex",
       "id": "886ebc435756833d",
       "google_news_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZWNmdWhGeW9sbkNzY3hBZFV6SlYzQ2FWTFpKUzVpbDk1NERhRjNMajVCS05oeTFBcVRSdE9sWFR0cHRaSEJKRTZLbkRVSGVJWjlBak9EbE5VTVJsTUwzdmtSNjlUODAzbExsaDVXRmpfbjVqcUhwRWM0NExTdUxIb0dGYUZMMTJSN2pQaVBBcklPVy00bnNOWVo4b294Z1RmWGFnZFFQRklGai1Bd21kSW9R?oc=5"
+    },
+    {
+      "date": "2024-02-07T08:00:00+00:00",
+      "title": "New Genomic Techniques: MEPs back rules to support green transition of farmers - European Parliament",
+      "type": "Automatisk oppdaget oppdatering",
+      "topic": "GMO/NGT",
+      "summary": " New Genomic Techniques: MEPs back rules to support green transition of farmers &nbsp;&nbsp; European Parliament ",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20240202IPR17320/new-genomic-techniques-meps-back-rules-to-support-green-transition-of-farmers",
+      "source": "European Parliament",
+      "id": "493e0c88f1ddf0aa",
+      "google_news_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObVc4b2VYTlc3TlBRd09DcjAxakt3ZVd6ZnFkZTBKbEV6NHNTUy1ULXljWWZwaTNYdkhKV1pCU1dfdXpiSzlhbTJ3TmwtM1JEb2ZLRlh6Vks1ZG5OMFctN0ZSYWFTakMwTllGRTZldHlPVGptYUY0bF9NcEtfdGpxQUcyTWlxQ3I4by1vNUFFUnIxY19SVFZ3dlhlVkhZeHQxRWlvSWpnMGRuQzRIakQ3M0VtTUtMWC1FeHpkSEtyc2ZleXhzZHNEWDVwazl6S0JMU2c0aWlMNWdoOUh6?oc=5"
+    },
+    {
+      "date": "2024-02-02T08:00:00+00:00",
+      "title": "Is the EU authorising new GMOs? Telling fact from fiction - European Parliament",
+      "type": "Automatisk oppdaget oppdatering",
+      "topic": "GMO/NGT",
+      "summary": " Is the EU authorising new GMOs? Telling fact from fiction &nbsp;&nbsp; European Parliament ",
+      "url": "https://www.europarl.europa.eu/topics/en/article/20240125STO17062/is-the-eu-authorising-new-gmos-telling-fact-from-fiction",
+      "source": "European Parliament",
+      "id": "62258df8146f627a",
+      "google_news_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU1pfMkhxcUlMMWtTSGVtUmYydjN1RXktdEVwbExNZl9Xc0Z5WGZOWldGYjlQLU8tdHFhUWdiallMOUdneTlHMWplSVZYb0RJU0NSMS1lSk5Yb19kazlSd1M2bU1xV19CNVAzUkVheFZlZW9fMzFhUXlCMWFMN0tqeUE1SmdPU2dMVW9sU1ByTWd1a19FcVFqTDlYc0pPS2E3NnNMLXBnQzJfbGQ5akR2MWVYM3pDem9TcHFDX0p4TQ?oc=5"
     },
     {
       "date": "2024-01-10T08:00:00+00:00",
