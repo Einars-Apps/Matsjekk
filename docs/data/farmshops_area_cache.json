@@ -130876,24 +130876,6 @@
         "mapsUrl": ""
       },
       {
-        "name": "Røros Bryggeri og Mineralvannfabrikk AS",
-        "countryCode": "NO",
-        "country": "Norway",
-        "region": "Trøndelag",
-        "municipality": "Røros",
-        "address": "Havsjøveien 309",
-        "products": [
-          "Alkoholholdige drikker"
-        ],
-        "website": "",
-        "lat": 62.55791009999999,
-        "lon": 11.3238739,
-        "category": "Gårdsutsalg",
-        "phone": "45477900",
-        "openingHours": "",
-        "mapsUrl": ""
-      },
-      {
         "name": "RørosFisk AS",
         "countryCode": "NO",
         "country": "Norway",
@@ -131660,6 +131642,24 @@
         "lon": 11.296038,
         "category": "Gårdsutsalg",
         "phone": "99489036",
+        "openingHours": "",
+        "mapsUrl": ""
+      },
+      {
+        "name": "Røros Bryggeri og Mineralvannfabrikk AS",
+        "countryCode": "NO",
+        "country": "Norway",
+        "region": "Trøndelag",
+        "municipality": "Røros",
+        "address": "Havsjøveien 309",
+        "products": [
+          "Alkoholholdige drikker"
+        ],
+        "website": "",
+        "lat": 62.55791009999999,
+        "lon": 11.3238739,
+        "category": "Gårdsutsalg",
+        "phone": "45477900",
         "openingHours": "",
         "mapsUrl": ""
       },

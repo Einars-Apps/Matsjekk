@@ -9934,22 +9934,6 @@
     "phone": "93419584"
   },
   {
-    "id": "lokalmat_11784",
-    "name": "Røros Bryggeri og Mineralvannfabrikk AS",
-    "country": "Norway",
-    "region": "Trøndelag",
-    "municipality": "Røros",
-    "products": [
-      "Alkoholholdige drikker"
-    ],
-    "website": null,
-    "lat": 62.55791009999999,
-    "lon": 11.3238739,
-    "address": "Havsjøveien 309",
-    "source": "https://www.lokalmat.no/produsenter/roros-bryggeri-og-mineralvannfabrikk-as/",
-    "phone": "45477900"
-  },
-  {
     "id": "lokalmat_12140",
     "name": "RørosFisk AS",
     "country": "Norway",
@@ -16055,6 +16039,22 @@
     "address": "Gartnerivegen 20",
     "source": "https://www.hanen.no/bedrift/ystgaard-gartneri-og-blomster-as/",
     "phone": "99489036"
+  },
+  {
+    "id": "lokalmat_11784",
+    "name": "Røros Bryggeri og Mineralvannfabrikk AS",
+    "country": "Norway",
+    "region": "Trøndelag",
+    "municipality": "Røros",
+    "products": [
+      "Alkoholholdige drikker"
+    ],
+    "website": null,
+    "lat": 62.55791009999999,
+    "lon": 11.3238739,
+    "address": "Havsjøveien 309",
+    "source": "https://www.lokalmat.no/produsenter/roros-bryggeri-og-mineralvannfabrikk-as/",
+    "phone": "45477900"
   },
   {
     "id": 422215208,
