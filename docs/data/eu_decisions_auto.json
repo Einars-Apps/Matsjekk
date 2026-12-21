@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:26:08.212975+00:00",
+  "updated_at": "2026-12-21T05:29:39.976972+00:00",
   "source": "google-news-rss-eu-filter",
   "window_days": 1095,
   "items": [
@@ -130,6 +130,17 @@
       "type": "Automatisk oppdaget oppdatering",
       "topic": "Bovaer",
       "summary": " Commission Implementing Regulation (EU) 2026/540 of 11 March 2026 concerning the authorisation of acacia gum as a feed additive &nbsp;&nbsp; EUR-Lex ",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32026R0540",
+      "source": "EUR-Lex",
+      "id": "ff0c1e7396c6db9f",
+      "google_news_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwM1dJbk1BbmpvNlRmVFNWS21kdjhZUGFVSlhIMWxWWm9SRFk0ZHdocmFuNFJfRF80SkR5SkFmbVdfSlVHbHZlMEVwWHBYZ3V0ZzFPa3lxc2RqNG5VU2lTSl93ZENBaEdOdF8wVGhxU3oyVU55S1dMTy10S3A?oc=5"
+    },
+    {
+      "date": "2026-03-11T07:00:00+00:00",
+      "title": "Commission Implementing Regulation (EU) 2026/540 of 11 March 2026 concerning the authorisation of acacia gum as a feed additive - EUR-Lex",
+      "type": "Automatisk oppdaget oppdatering",
+      "topic": "Bovaer",
+      "summary": " Commission Implementing Regulation (EU) 2026/540 of 11 March 2026 concerning the authorisation of acacia gum as a feed additive &nbsp;&nbsp; EUR-Lex ",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202600540",
       "source": "EUR-Lex",
       "id": "332bdc7244484b01",
@@ -180,17 +191,6 @@
       "google_news_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tWHhlWkt3Y3JNRWh5X0lGOUlLc3FXZHBiVHpLNzlFNVN4LXFOaTFQUVBnMDFpa1Q0WGx1aTUwUE5ZU2dIQlZpY0U0ZTE5RDRSRE0yNW9OWE9QZ2JJRWlGeU1PV01TSVNoZ0FCU25pS0szTHNDOTRxSlR5SVA?oc=5"
     },
     {
-      "date": "2024-11-07T08:00:00+00:00",
-      "title": "Plants obtained by certain new genomic techniques and their food and feed – Amendments adopted by the Eu - EUR-Lex",
-      "type": "Automatisk oppdaget oppdatering",
-      "topic": "GMO/NGT",
-      "summary": " Plants obtained by certain new genomic techniques and their food and feed – Amendments adopted by the Eu &nbsp;&nbsp; EUR-Lex ",
-      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52024AP0067",
-      "source": "EUR-Lex",
-      "id": "b728d19d56a95238",
-      "google_news_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qeTFiV1E0Z0RjSVUzN0ZKR2ZZOTk4bXU4UEtTdG9kUEdyNV9ucGxTM0kyZzZQaThJODNzTUw1Q3NrNEQyMUxXbmxIek04cjBLYkJnMjJDQVhEREdvWDZWVlBnUy1mcU5hc0swNkM3SlJ6WEFWbGk1QzhlVk5DQQ?oc=5"
-    },
-    {
       "date": "2024-10-02T22:12:39+00:00",
       "title": "Approval of another insect/insect-derived food as a Novel Food - food.ec.europa.eu",
       "type": "Automatisk oppdaget oppdatering",
@@ -222,17 +222,6 @@
       "source": "food.ec.europa.eu",
       "id": "407ad03db6a92783",
       "google_news_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR2pBaEpCekhoVU1SanJYUWpGcjltazlZTmFCSWNsallOX0RzMURKVWdaNTROWGhYYnQxTDZwVG1IUlFWb21DeUJBSGJUYUZKMC12Vjhjc0NqV0V6WkVNcnJKcnZKX3p0cDUzbDR1UFJpa2tPSUlxczM1TF9JWmw4T0ZrSjFxb2RMYkJOaWE0RnhEUE1X?oc=5"
-    },
-    {
-      "date": "2024-06-12T07:00:00+00:00",
-      "title": "EUROPEAN COMMISSION Standing Committee on Plants, Animals, Food and Feed Section Novel Food and Toxicological Safety of the Food - food.ec.europa.eu",
-      "type": "Automatisk oppdaget oppdatering",
-      "topic": "Insektsmel",
-      "summary": " EUROPEAN COMMISSION Standing Committee on Plants, Animals, Food and Feed Section Novel Food and Toxicological Safety of the Food &nbsp;&nbsp; food.ec.europa.eu ",
-      "url": "https://food.ec.europa.eu/document/download/7de813c9-548a-4c08-ae23-8643668b8750_en?filename=reg-com_toxic_20240612_agenda.pdf",
-      "source": "food.ec.europa.eu",
-      "id": "dc598252e4b881d6",
-      "google_news_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcUQ0VUM0RHc4bmx0bDBtX0lMM1lQZTJwSld4ODNGcU1JeFVoMktfOVk2S1JSTEZzelVNb0ZTa05kTF90SE1ndHVKanZJRDd6ZUxRMGpBSHJkTmh3TWV0Q1pUOVgwUHVXNW9lZ3E4Zjlxdm93dDNYVkQ0WFBkaGVCd0dPZUs0MmdqeGU4UGs3UENWOWtwVGtZMzFFZDNJczhLS3JTQk1YaVRsQTdXYXVsazkwZFRtS0QwckVyQk1BOC1sbVNB?oc=5"
     },
     {
       "date": "2024-02-07T08:00:00+00:00",
