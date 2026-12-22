@@ -357,15 +357,15 @@ def test_osm_closure_tags_and_source_flags():
 
 def test_excluded_non_farm_is_not_prepared_into_norway():
     module = load_module()
-    pies = _shop(
-        id=14093764801,
-        name="Johny's Pies",
-        lat=59.6159055,
-        lon=10.4679639,
-        website='https://johnyspies.no/',
+    littbonde = _shop(
+        id=14101855902,
+        name='Littbonde',
+        lat=59.91,
+        lon=10.75,
+        website='https://littbonde.no/',
     )
-    prepared = module.prepare_norway_items([pies], geocoder=None)
-    assert all(str(item['id']) != '14093764801' for item in prepared)
+    prepared = module.prepare_norway_items([littbonde], geocoder=None)
+    assert all(str(item['id']) != '14101855902' for item in prepared)
     assert any(str(item.get('id')) == '14070744101' for item in prepared)
 
 
@@ -373,8 +373,8 @@ def test_norway_directory_seeds_survive_nightly_merge_and_keep_directory_sources
     monkeypatch.setenv('FARMSHOP_SKIP_GEOCODE', '1')
     module = load_module()
     seeds = module.NORWAY_DIRECTORY_SEEDS
-    assert len(seeds) == 111
-    assert len({item['id'] for item in seeds}) == 111
+    assert len(seeds) == 112
+    assert len({item['id'] for item in seeds}) == 112
 
     seed = next(item for item in seeds if item['id'] == 'manual_bondens_kolonial_kristiansand')
     duplicate = _shop(
@@ -416,6 +416,75 @@ def test_norway_directory_seeds_survive_nightly_merge_and_keep_directory_sources
     assert 'directory:Tuni' in again_kinds
     assert again[0]['sales_channel'] == seed['sales_channel']
     assert again[0]['seasonal'] == seed['seasonal']
+
+
+def test_owner_requested_haugerud_fabro_and_johnys_survive_nightly_merge(monkeypatch):
+    monkeypatch.setenv('FARMSHOP_SKIP_GEOCODE', '1')
+    module = load_module()
+    seeds = {item['id']: item for item in module.NORWAY_DIRECTORY_SEEDS}
+    haugerud = seeds['manual_haugerud_gaard_ovre_eiker']
+    assert haugerud['lat'] == 59.734824
+    assert haugerud['lon'] == 9.952204
+    assert haugerud['address'] == 'Haugerudveien 17, 3302 Hokksund'
+    assert haugerud['website'] == 'https://haugerudregenerativ.no/om-haugerud-gard/'
+    fabro = seeds['manual_fabro_hage_oslo']
+    assert fabro['name'] == 'Fåbro Hage'
+    assert fabro['address'] == 'Mustads vei 12, 0283 Oslo'
+    assert fabro['lat'] == 59.919454
+    assert fabro['lon'] == 10.630777
+    assert fabro['website'] == 'https://ccvest.no/event/gardsmarked-i-fabro-hage-7/'
+    assert 'u-reist.no' not in (fabro.get('website') or '')
+    johnys = next(item for item in module.NORWAY_MANUAL_SEEDS if item['id'] == 'manual_asker_johnys_pies')
+    assert johnys['name'] == "Johny's Pies"
+    assert johnys['municipality'] == 'Asker'
+    assert "johny's pies" in module.NORWAY_ASKER_ALLOWED_NAMES
+    assert '14093764801' not in module._quality.NORWAY_EXCLUDED_SOURCE_IDS
+
+    osm_johnys = _shop(
+        id=14093764801,
+        name="Johny's Pies",
+        municipality='Klokkarstua',
+        region='Akershus',
+        lat=59.6159055,
+        lon=10.4679639,
+        website='https://johnyspies.no/',
+        address='Nordjordet 2, 3490 Klokkarstua',
+        source='https://www.openstreetmap.org/node/14093764801',
+    )
+    merged = module._apply_norway_municipality_policy(
+        [osm_johnys, dict(haugerud)],
+        [dict(haugerud)],
+        [dict(haugerud)],
+    )
+    kept_haugerud = [row for row in merged if row.get('id') == 'manual_haugerud_gaard_ovre_eiker' or row.get('name') == 'Haugerud Gård']
+    assert len(kept_haugerud) == 1
+    assert kept_haugerud[0]['lat'] == 59.734824
+    assert kept_haugerud[0]['lon'] == 9.952204
+    assert kept_haugerud[0]['address'] == 'Haugerudveien 17, 3302 Hokksund'
+    kept_fabro = next(row for row in merged if row.get('id') == 'manual_fabro_hage_oslo')
+    assert kept_fabro['name'] == 'Fåbro Hage'
+    kept_johnys = [row for row in merged if "johny" in (row.get('name') or '').lower()]
+    assert len(kept_johnys) == 1
+    assert kept_johnys[0]['municipality'] == 'Asker'
+    assert kept_johnys[0]['lat'] == 59.615906
+    assert kept_johnys[0]['lon'] == 10.467964
+    assert kept_johnys[0]['address'] == 'Nordjordet 2, 3490 Klokkarstua'
+    assert kept_johnys[0]['website'] == 'https://johnyspies.no/'
+    osm_fabro = _shop(
+        id=14172616715,
+        name='Fåbro Hage',
+        municipality='Oslo',
+        region='Oslo',
+        lat=59.9194541,
+        lon=10.6307771,
+        website='https://www.u-reist.no/ureist-i-faabrohage/',
+        source='https://www.openstreetmap.org/node/14172616715',
+    )
+    fabro_merged = module._apply_norway_municipality_policy([osm_fabro], [], [])
+    kept_fabro_merge = [row for row in fabro_merged if row.get('name') == 'Fåbro Hage']
+    assert len(kept_fabro_merge) == 1
+    assert kept_fabro_merge[0]['website'] == 'https://ccvest.no/event/gardsmarked-i-fabro-hage-7/'
+    assert 'u-reist.no' not in (kept_fabro_merge[0].get('website') or '')
 
 
 def test_owner_requested_folkedal_shops_keep_websites_and_source(monkeypatch):

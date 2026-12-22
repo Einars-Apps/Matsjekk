@@ -19621,10 +19621,10 @@
     "region": "Buskerud",
     "municipality": "Øvre Eiker",
     "products": [],
-    "website": "https://www.haugerudregenerativ.no",
-    "lat": 59.224941,
-    "lon": 10.9642443,
-    "address": "Haugerudveien 17",
+    "website": "https://haugerudregenerativ.no/om-haugerud-gard/",
+    "lat": 59.734824,
+    "lon": 9.952204,
+    "address": "Haugerudveien 17, 3302 Hokksund",
     "source": "https://haugerudregenerativ.no/",
     "sources": [
       {
@@ -19635,6 +19635,16 @@
         "id": "manual_haugerud_gaard_ovre_eiker",
         "kind": "directory:Rett fra Bonden",
         "url": "https://rettfrabonden.com/produsent/haugerud-gard"
+      },
+      {
+        "id": "14433977841",
+        "kind": "osm",
+        "url": "https://www.openstreetmap.org/node/14433977841"
+      },
+      {
+        "id": "manual_haugerud_gaard_ovre_eiker",
+        "kind": "manual:owner-request-2026-12-22",
+        "url": "https://haugerudregenerativ.no/om-haugerud-gard/"
       }
     ],
     "sales_channel": [
@@ -22513,5 +22523,78 @@
       "gardsbutikk"
     ],
     "seasonal": "unknown"
+  },
+  {
+    "id": "manual_fabro_hage_oslo",
+    "name": "Fåbro Hage",
+    "country": "Norway",
+    "region": "Oslo",
+    "municipality": "Oslo",
+    "products": [
+      "Grønnsaker",
+      "Urter"
+    ],
+    "website": "https://ccvest.no/event/gardsmarked-i-fabro-hage-7/",
+    "lat": 59.919454,
+    "lon": 10.630777,
+    "address": "Mustads vei 12, 0283 Oslo",
+    "openingHours": "Torsdager i sesongen",
+    "source": "https://www.openstreetmap.org/node/14172616715",
+    "sources": [
+      {
+        "id": "manual_fabro_hage_oslo",
+        "kind": "seed"
+      },
+      {
+        "id": "14172616715",
+        "kind": "osm",
+        "url": "https://www.openstreetmap.org/node/14172616715"
+      },
+      {
+        "id": "manual_fabro_hage_oslo",
+        "kind": "manual:owner-request-2026-12-22",
+        "url": "https://ccvest.no/event/gardsmarked-i-fabro-hage-7/"
+      }
+    ],
+    "sales_channel": [
+      "gardsbutikk"
+    ],
+    "seasonal": "yes"
+  },
+  {
+    "id": "manual_asker_johnys_pies",
+    "name": "Johny's Pies",
+    "country": "Norway",
+    "region": "Akershus",
+    "municipality": "Asker",
+    "products": [
+      "Paier"
+    ],
+    "website": "https://johnyspies.no/",
+    "lat": 59.615906,
+    "lon": 10.467964,
+    "address": "Nordjordet 2, 3490 Klokkarstua",
+    "openingHours": "06–24 hver dag",
+    "source": "https://johnyspies.no/",
+    "sources": [
+      {
+        "id": "manual_asker_johnys_pies",
+        "kind": "seed"
+      },
+      {
+        "id": "14093764801",
+        "kind": "osm",
+        "url": "https://www.openstreetmap.org/node/14093764801"
+      },
+      {
+        "id": "manual_asker_johnys_pies",
+        "kind": "manual:owner-request-2026-12-22",
+        "url": "https://johnyspies.no/"
+      }
+    ],
+    "sales_channel": [
+      "gardsbutikk"
+    ],
+    "seasonal": "no"
   }
 ]
