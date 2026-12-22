@@ -88,12 +88,13 @@ NORWAY_PREFERRED_MEMBER_IDS = {
 # the gårdsutsalg at Hjelset.
 NORWAY_COORDINATE_OVERRIDES = {
     'lokalmat_11863': {'lat': 62.7806277872117, 'lon': 7.489477617897127},
+    '14093764801': {'lat': 59.615906, 'lon': 10.467964},
+    'manual_asker_johnys_pies': {'lat': 59.615906, 'lon': 10.467964},
 }
 
 # Confirmed not farm shops, or not open. The nightly fetch would otherwise
 # import them again. Each id is cited in the pull request.
 NORWAY_EXCLUDED_SOURCE_IDS = {
-    '14093764801',  # Johny's Pies, https://johnyspies.no/
     '14101855902',  # Littbonde nettbutikk, https://littbonde.no/
     '14197280386',  # Matauk, town shop in Voss, https://mataukvoss.no/
     '14188647100',  # Grevskapet mosteri is not built yet, https://grevskapet.no/
@@ -115,6 +116,20 @@ NORWAY_EXCLUDED_SOURCE_IDS = {
 # address, against Kartverket. OSM and Hanen ids are reused so the nightly
 # fetch merges with the live record instead of inserting a second row.
 VERIFIED_NEW_SHOPS = [
+    {
+        'id': 14093764801,
+        'name': "Johny's Pies",
+        'country': 'Norway',
+        'region': 'Akershus',
+        'municipality': 'Asker',
+        'products': ['Paier'],
+        'website': 'https://johnyspies.no/',
+        'lat': 59.615906,
+        'lon': 10.467964,
+        'address': 'Nordjordet 2, 3490 Klokkarstua',
+        'openingHours': '06–24 hver dag',
+        'source': 'https://johnyspies.no/',
+    },
     {
         'id': 14070744101,
         'name': 'Egeland Familiegård',

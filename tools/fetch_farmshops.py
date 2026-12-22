@@ -234,6 +234,7 @@ NORWAY_NAME_OVERRIDES = {
     'wettre bryggeri as': {'municipality': 'Asker', 'region': 'Akershus'},
     'på engen gårdsbutikk': {'municipality': 'Asker', 'region': 'Akershus'},
     'pa engen gardsbutikk': {'municipality': 'Asker', 'region': 'Akershus'},
+    "johny's pies": {'municipality': 'Asker', 'region': 'Akershus'},
 }
 
 NORWAY_ASKER_ALLOWED_NAMES = {
@@ -266,6 +267,7 @@ NORWAY_ASKER_ALLOWED_NAMES = {
     'wettre bryggeri as',
     'på engen gårdsbutikk',
     'pa engen gardsbutikk',
+    "johny's pies",
 }
 
 NORWAY_MANUAL_SEEDS = [
@@ -528,6 +530,38 @@ NORWAY_MANUAL_SEEDS = [
         'lon': 10.4018364,
         'address': 'Liverudveien 4, 3440 Røyken',
         'source': 'https://www.shops1000.com/NO/R%C3%B8yken/100905675485559/P%C3%A5-Engen-g%C3%A5rd',
+    },
+    {
+        'id': 'manual_asker_johnys_pies',
+        'name': "Johny's Pies",
+        'country': 'Norway',
+        'region': 'Akershus',
+        'municipality': 'Asker',
+        'products': ['Paier'],
+        'website': 'https://johnyspies.no/',
+        'lat': 59.615906,
+        'lon': 10.467964,
+        'address': 'Nordjordet 2, 3490 Klokkarstua',
+        'openingHours': '06–24 hver dag',
+        'source': 'https://johnyspies.no/',
+        'sources': [
+            {
+                'id': 'manual_asker_johnys_pies',
+                'kind': 'seed',
+            },
+            {
+                'id': '14093764801',
+                'kind': 'osm',
+                'url': 'https://www.openstreetmap.org/node/14093764801',
+            },
+            {
+                'id': 'manual_asker_johnys_pies',
+                'kind': 'manual:owner-request-2026-12-22',
+                'url': 'https://johnyspies.no/',
+            },
+        ],
+        'sales_channel': ['gardsbutikk'],
+        'seasonal': 'no',
     },
 ]
 
