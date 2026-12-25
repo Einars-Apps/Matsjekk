@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T05:26:21.696289+00:00",
+  "updated_at": "2026-12-25T05:26:57.417962+00:00",
   "source": "google-news-rss-eu-filter",
   "window_days": 1095,
   "items": [
@@ -103,6 +103,17 @@
       "google_news_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUHBWcjhOb2o5cmtxTmVaZS11Q08xZ3o5RTVNTVRvSHhZNVZJY01uQ3Y0NEJObjJYMEpxYWlzdHdiQ0hOeUplM1dJV1JQOVgtcC1VbW0yQUpTTzJVUW00VU5pSWluTGdJRkVkYlVzRlBzeVJnemZBSHdveEFMbXFGcElwSWx2X2RQeFJzRkd3bG1nTW5CdzFLb0d1X05jM29MMWYyNXQ0Vm14OE9idHZ0SHNJR3BzOWZPRTFIUHZNbGE1b0JmRkVOWW5HdnNhUG5ZbGlnMEZfQXNLNXcwbzJnVEVPWmg2NGM?oc=5"
     },
     {
+      "date": "2026-04-03T01:30:56+00:00",
+      "title": "Plants produced by certain new genomic techniques | Legislative Train Schedule - European Parliament",
+      "type": "Automatisk oppdaget oppdatering",
+      "topic": "GMO/NGT",
+      "summary": " Plants produced by certain new genomic techniques | Legislative Train Schedule &nbsp;&nbsp; European Parliament ",
+      "url": "https://www.europarl.europa.eu/legislative-train/theme-environment-climate-and-food-safety-envi/file-plants-produced-by-certain-new-genomic-techniques?sid=9501",
+      "source": "European Parliament",
+      "id": "1e18ebb009a549c3",
+      "google_news_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMTRBbzZqLW55UHRfV0UybjRLSGFzbV94VHJGWFZXaEJ0MjhMX3BMNVpFWHlYSFJqeUk1NjhETThVSVdvSkZSdWh4cENSZF95aG83cXBfS3FCanV4Q2FtLVZqM3duR2RLVjVLSkJpeWFvVGFKWDlYTjJEWENYRk5MNzRPdmEyMEotUmNVSU8wQjFrcWd5eE1mbWNFRXpaZUlOUWl2UWVBRHV6WnhTek5WRUw4eksySWhOX2tqMjRRMFBUcG1kcWRZNWU1REF5enlSQzNDUE5VdGh5UWltX2xBLUEzTFBWNEhIYVZRVy1TSnk?oc=5"
+    },
+    {
       "date": "2026-03-30T07:10:59+00:00",
       "title": "Consultation on the determination of the status of a novel food under Article 4(2) of Regulation (EU) 2015/2283 - food.ec.europa.eu",
       "type": "Automatisk oppdaget oppdatering",
@@ -112,17 +123,6 @@
       "source": "food.ec.europa.eu",
       "id": "decbc7c30b0352f4",
       "google_news_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTHlGV25lRTl4V2pBMFdjc2tidFVuLVQ5UDRHQ1BSWnZ4WFZ4MFNkX1dtalVJUHpOb0dTRTJ5cmxpd3ZnRVY5c2NxZTJkUGF4V0JfR0Q5ZVg5aFpzc3Jxc3I0RDZUUld4WDhDZ21GcXNnVVVaRGw5U0hkY0NMNVdQQjRSM3U1RElZVFV3dnluRGZHTlN5YXQ5MHF2eGx6RXdiNUFBMWdSWEp1aHNQUkc3LXdQQkotaFFEVDNMNzE4ZXgzTi1nMW90eC1INlpHdE5pSUwyZHRR?oc=5"
-    },
-    {
-      "date": "2026-03-19T01:52:32+00:00",
-      "title": "Plants produced by certain new genomic techniques | Legislative Train Schedule - European Parliament",
-      "type": "Automatisk oppdaget oppdatering",
-      "topic": "GMO/NGT",
-      "summary": " Plants produced by certain new genomic techniques | Legislative Train Schedule &nbsp;&nbsp; European Parliament ",
-      "url": "https://www.europarl.europa.eu/legislative-train/theme-sustaining-our-quality-of-life-food-security-water-and-nature/file-plants-produced-by-certain-new-genomic-techniques?sid=9401",
-      "source": "European Parliament",
-      "id": "4a67fb3025e6c8f0",
-      "google_news_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOX1RtTjlMa24yUUdpeEt1OC1ETFJoVzY0dzJWWGo0Vi1sSV9DRlBmSjVoNEdnRUVrZ01CeTZQSWhhVlR0aWRnNVpLcC1wUDl0TVFpTXFVN29jZzEzTERuTzlnd3NpcE9URllUYXpWd0FMbURpNS1EYm01QkFwV2dNSXBIWWVqTVVEU0pHclRXR1BBT04zdUNwOE81NU5ZUk51ZWJ3MXFZdGFyN0d3MTRXdnNySXZGdEdHSEplLXA3NmxOemNsWnd2TS1KS0FYN2tDRXBkRnlJa0ZLRnAySlBLSHUzQzktODVDZUl0Zm04Z2Rlai1PbkVjUWZlX29ORlpfRDhwMk5Td0Y1LXNk?oc=5"
     },
     {
       "date": "2026-03-11T07:00:00+00:00",
@@ -211,17 +211,6 @@
       "source": "food.ec.europa.eu",
       "id": "407ad03db6a92783",
       "google_news_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR2pBaEpCekhoVU1SanJYUWpGcjltazlZTmFCSWNsallOX0RzMURKVWdaNTROWGhYYnQxTDZwVG1IUlFWb21DeUJBSGJUYUZKMC12Vjhjc0NqV0V6WkVNcnJKcnZKX3p0cDUzbDR1UFJpa2tPSUlxczM1TF9JWmw4T0ZrSjFxb2RMYkJOaWE0RnhEUE1X?oc=5"
-    },
-    {
-      "date": "2024-02-07T08:00:00+00:00",
-      "title": "New Genomic Techniques: MEPs back rules to support green transition of farmers - European Parliament",
-      "type": "Automatisk oppdaget oppdatering",
-      "topic": "GMO/NGT",
-      "summary": " New Genomic Techniques: MEPs back rules to support green transition of farmers &nbsp;&nbsp; European Parliament ",
-      "url": "https://www.europarl.europa.eu/news/en/press-room/20240202IPR17320/new-genomic-techniques-meps-back-rules-to-support-green-transition-of-farmers",
-      "source": "European Parliament",
-      "id": "493e0c88f1ddf0aa",
-      "google_news_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObVc4b2VYTlc3TlBRd09DcjAxakt3ZVd6ZnFkZTBKbEV6NHNTUy1ULXljWWZwaTNYdkhKV1pCU1dfdXpiSzlhbTJ3TmwtM1JEb2ZLRlh6Vks1ZG5OMFctN0ZSYWFTakMwTllGRTZldHlPVGptYUY0bF9NcEtfdGpxQUcyTWlxQ3I4by1vNUFFUnIxY19SVFZ3dlhlVkhZeHQxRWlvSWpnMGRuQzRIakQ3M0VtTUtMWC1FeHpkSEtyc2ZleXhzZHNEWDVwazl6S0JMU2c0aWlMNWdoOUh6?oc=5"
     },
     {
       "date": "2024-02-02T08:00:00+00:00",
