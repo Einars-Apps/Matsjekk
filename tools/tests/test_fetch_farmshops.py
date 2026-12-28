@@ -1172,6 +1172,163 @@ def test_grocery_osm_ids_are_excluded_and_asvang_stays(monkeypatch):
     assert other['lat'] == 59.91
 
 
+def test_weekly_owner_merges_exclusions_and_een_gard_survive_nightly_run(monkeypatch):
+    monkeypatch.setenv('FARMSHOP_SKIP_GEOCODE', '1')
+    module = load_module()
+    excluded = {
+        'lokalmat_12514',
+        'lokalmat_12520',
+        'lokalmat_11930',
+        'lokalmat_12281',
+        '14203397831',
+        '14174901821',
+        'lokalmat_11275',
+        'lokalmat_11142',
+    }
+    assert excluded <= module._quality.NORWAY_EXCLUDED_SOURCE_IDS
+
+    een_seed = next(item for item in module.NORWAY_MANUAL_SEEDS if item['id'] == 'manual_een_gard_voss')
+    voss_seed = next(item for item in module.NORWAY_MANUAL_SEEDS if item['id'] == 'manual_voss_gardsmat')
+    assert een_seed['address'] == 'Ænsmoen 64, 5710 Skulestadmo'
+    assert een_seed['lat'] == 60.66840
+    assert een_seed['lon'] == 6.44081
+    assert een_seed['source'] == 'https://eengard.no'
+    assert voss_seed['source'] == 'https://www.visitvoss.no/voss-gardsmat-ullestadteigen'
+    assert voss_seed['lat'] == 60.6000992
+    assert voss_seed['lon'] == 6.3502497
+
+    incoming = [
+        _shop(id=7858461085, name='Egge Gård', municipality=None, lat=59.8152196, lon=10.2207988, website=None, address=None),
+        _shop(
+            id='lokalmat_11027',
+            name='Egge Gård',
+            municipality='LIER',
+            region='Buskerud',
+            lat=59.81,
+            lon=10.22,
+            address='Baneveien 16',
+            phone='94094085',
+            source='https://www.lokalmat.no/produsenter/egge-gard/',
+        ),
+        _shop(id=14175883125, name='Eplet', municipality=None, lat=61.3017945, lon=7.2435933),
+        _shop(
+            id='lokalmat_11795',
+            name='Eplet',
+            municipality='Solvorn',
+            region='Vestland',
+            lat=61.3,
+            lon=7.2,
+            address='Haugen 15a',
+            phone='41649469',
+            source='https://www.lokalmat.no/produsenter/eplet/',
+        ),
+        _shop(
+            id='hanen_4385',
+            name='Eplet Bed & Apple',
+            municipality='Solvorn',
+            region='Vestland',
+            lat=61.302938,
+            lon=7.227077,
+            address='Eplet',
+            website='https://www.eplet.no',
+            phone='416 49 469',
+            source='https://www.hanen.no/bedrift/eplet-bed-and-apple/',
+        ),
+        _shop(id='lokalmat_12514', name='Cookieverket', municipality='Os', lat=60.1418147, lon=5.4335326),
+        _shop(id='lokalmat_12520', name='J2 Kimchi', municipality='OSLO', lat=59.923779866252396, lon=10.731110019029934),
+        _shop(id='lokalmat_11930', name='Kjøkkensjefen AS', municipality=None, lat=69.67718785586099, lon=18.931129006684447),
+        _shop(id='lokalmat_12281', name='Veiholmen Handel', municipality='Smøla', lat=63.51880240000001, lon=7.9539877),
+        _shop(id=14203397831, name='Vingarden på Jølst', municipality=None, lat=61.5421922, lon=6.3407339),
+        _shop(id=14174901821, name='Unas mat av kjærlighet', municipality=None, lat=59.347128, lon=10.685235),
+        _shop(id='lokalmat_11275', name='Tya Bryggeri', municipality='Øvre Årdal', lat=61.31041680000001, lon=7.805371999999999),
+        _shop(id='lokalmat_11142', name='Lillehammer Bryggeri AS', municipality='Lillehammer', lat=61.115271, lon=10.466231),
+        _shop(
+            id='manual_een_gard_voss',
+            name='Een gard',
+            municipality='Voss',
+            region='Vestland',
+            lat=60.6000992,
+            lon=6.3502497,
+            address=None,
+            source='https://www.lokalmat.no/produsenter/voss-gardsmat/',
+        ),
+        _shop(
+            id='manual_voss_gardsmat',
+            name='Voss gardsmat',
+            municipality='Voss',
+            region='Vestland',
+            lat=60.6000992,
+            lon=6.3502497,
+            address=None,
+            source='https://www.lokalmat.no/produsenter/voss-gardsmat/',
+        ),
+        _shop(
+            id='lokalmat_12216',
+            name='Brødrene Freberg DA',
+            municipality='Nøtterøy',
+            region='Vestfold',
+            lat=59.21567467710877,
+            lon=10.397602158275514,
+            address='Tenvikveien 11',
+        ),
+        _shop(
+            id='lokalmat_11274',
+            name='Hvasser asparges fra Frebergs',
+            municipality=None,
+            region='Vestfold',
+            lat=59.21567289999999,
+            lon=10.39760750000005,
+            address='',
+        ),
+        _shop(
+            id='hanen_3949',
+            name='Tjamsland gård Martinsen',
+            municipality='Birkeland',
+            region='Agder',
+            lat=58.36079725402867,
+            lon=8.2849792,
+            address='Steinsvannsveien 242',
+            website='https://Tjamsland.no',
+        ),
+    ]
+    merged = module._apply_norway_municipality_policy(incoming, incoming, incoming)
+    by_id = {str(row.get('id')): row for row in merged}
+
+    def sources_of(ident):
+        return {str(entry.get('id')) for entry in by_id[ident].get('sources') or []}
+
+    assert 'lokalmat_11027' not in by_id
+    assert '7858461085' in by_id
+    assert 'lokalmat_11027' in sources_of('7858461085')
+    assert by_id['7858461085']['address'] == 'Baneveien 16, 3405 Lier'
+    assert by_id['7858461085']['lat'] == 59.815023
+    assert by_id['7858461085']['lon'] == 10.221217
+    assert by_id['7858461085']['website'] == 'https://egge.as/'
+
+    assert 'lokalmat_11795' not in by_id and '14175883125' not in by_id
+    assert 'hanen_4385' in by_id
+    assert {'lokalmat_11795', '14175883125'} <= sources_of('hanen_4385')
+    assert by_id['hanen_4385']['name'] == 'Eplet Bed & Apple'
+    assert by_id['hanen_4385']['address'] == 'Haugen 15A, 6879 Solvorn'
+    assert by_id['hanen_4385']['lat'] == 61.301800
+    assert by_id['hanen_4385']['lon'] == 7.243652
+    assert by_id['hanen_4385']['website'] == 'https://www.eplet.no'
+
+    assert excluded.isdisjoint(by_id)
+    een_rows = [row for row in merged if row.get('id') == 'manual_een_gard_voss']
+    assert len(een_rows) == 1
+    assert een_rows[0]['address'] == 'Ænsmoen 64, 5710 Skulestadmo'
+    assert een_rows[0]['lat'] == 60.66840
+    assert een_rows[0]['lon'] == 6.44081
+    assert een_rows[0]['source'] == 'https://eengard.no'
+    assert by_id['manual_voss_gardsmat']['source'] == 'https://www.visitvoss.no/voss-gardsmat-ullestadteigen'
+    assert by_id['manual_voss_gardsmat']['lat'] == 60.6000992
+    assert by_id['manual_voss_gardsmat']['lon'] == 6.3502497
+    assert 'lokalmat_12216' in by_id and 'lokalmat_11274' in by_id
+    assert by_id['hanen_3949']['name'] == 'Tjamsland gård Martinsen'
+    assert by_id['hanen_3949']['address'] == 'Steinsvannsveien 242'
+
+
 def test_jatta_placeholder_geocode_merges_with_the_stavanger_pin():
     module = load_module()
 
