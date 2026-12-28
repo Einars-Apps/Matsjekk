@@ -1,19 +1,453 @@
 [
   {
-    "id": "lokalmat_11933",
-    "name": "100KÆLL AS",
+    "id": 422215208,
+    "name": "Vårsol gartneri",
     "country": "Norway",
-    "region": "Østfold",
-    "municipality": "Grålum",
-    "products": [
-      "Korn- og Bakevarer"
-    ],
+    "region": null,
+    "municipality": null,
+    "products": [],
     "website": null,
-    "lat": 59.29467344161694,
-    "lon": 11.055910459835822,
-    "address": "Gamle Kongevei 21",
-    "source": "https://www.lokalmat.no/produsenter/100kaell-as/",
-    "phone": "92339302"
+    "lat": 58.9530762,
+    "lon": 5.597826,
+    "address": null
+  },
+  {
+    "id": 596354455,
+    "name": "Den Grøne Butikken",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 60.6518668,
+    "lon": 6.4377488,
+    "address": null,
+    "openingHours": "Th-Fr 13:00-19:00; Sa 11:00-16:00"
+  },
+  {
+    "id": "hanen_3387",
+    "name": "Bakken Øvre Gårdsmat",
+    "country": "Norway",
+    "region": "Innlandet",
+    "municipality": "Løten",
+    "products": [],
+    "website": null,
+    "lat": 60.756888,
+    "lon": 11.5554347,
+    "address": "Østre Skogbygdvei 601",
+    "source": "https://www.hanen.no/bedrift/bakken-ovre-gaardsmat/",
+    "phone": "62 59 48 05 / 90512670",
+    "sources": [
+      {
+        "id": "hanen_3387",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/bakken-ovre-gaardsmat/"
+      },
+      {
+        "id": 1313162937,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 1668803314,
+    "name": "Den Blinde Ku",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.6516471,
+    "lon": 10.6930613,
+    "address": null
+  },
+  {
+    "id": "lokalmat_11682",
+    "name": "Avdem Gardsysteri",
+    "country": "Norway",
+    "region": "Innlandet",
+    "municipality": "Lesja",
+    "products": [
+      "Meieriprodukter",
+      "Oster"
+    ],
+    "website": "https://www.avdem.no/",
+    "lat": 62.1214921,
+    "lon": 8.792812000000026,
+    "address": "Avdemsvegen 40",
+    "source": "https://www.lokalmat.no/produsenter/avdem-gardsysteri-2/",
+    "phone": "(+47) 47757573",
+    "sources": [
+      {
+        "id": "lokalmat_11682",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/avdem-gardsysteri-2/"
+      },
+      {
+        "id": 1834790140,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": "hanen_3984",
+    "name": "Lofoten Gårdsysteri",
+    "country": "Norway",
+    "region": "Nordland",
+    "municipality": "Bøstad",
+    "products": [],
+    "website": null,
+    "lat": 68.254075,
+    "lon": 13.646472,
+    "address": "Saupstadveien 235",
+    "source": "https://www.hanen.no/bedrift/lofoten-gaardsysteri/",
+    "phone": "950 82 958",
+    "openingHours": "10:00-21:00",
+    "sources": [
+      {
+        "id": "hanen_3984",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/lofoten-gaardsysteri/"
+      },
+      {
+        "id": 1877857604,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 1884908429,
+    "name": "Skeime Gårdsutsalg",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 58.0965081,
+    "lon": 6.6802279,
+    "address": null
+  },
+  {
+    "id": 2017935653,
+    "name": "Hasle Gårdsbutikk",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.7757076,
+    "lon": 10.6889203,
+    "address": null
+  },
+  {
+    "id": 2058231608,
+    "name": "Bergvang gårdsbutikk",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.8501963,
+    "lon": 10.4122137,
+    "address": null
+  },
+  {
+    "id": 2412997030,
+    "name": "Ulvik frukt & cideri",
+    "country": "Norway",
+    "region": "Vestland",
+    "municipality": "Ulvik",
+    "products": [],
+    "website": null,
+    "lat": 60.5752497,
+    "lon": 6.9391937,
+    "address": null
+  },
+  {
+    "id": 2627008955,
+    "name": "A-K Hillestad traktorservice",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 61.3047393,
+    "lon": 7.2141666,
+    "address": null
+  },
+  {
+    "id": 9651279469,
+    "name": "Lunde Gardsmat AS",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 61.8761229,
+    "lon": 8.2958688,
+    "address": null,
+    "phone": "+47 95 29 84 13",
+    "sources": [
+      {
+        "id": 3112457220,
+        "kind": "osm"
+      },
+      {
+        "id": 9651279469,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 3125280722,
+    "name": "Skrattåsen Gård",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 64.073826,
+    "lon": 11.6128635,
+    "address": null,
+    "phone": "+47 45 86 28 37",
+    "openingHours": "Mo-Su 09:00-21:00"
+  },
+  {
+    "id": 3813283807,
+    "name": "Vorpa Røkeri",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 63.136395,
+    "lon": 8.435968,
+    "address": null
+  },
+  {
+    "id": "manual_kjaerland_gardsbutikk",
+    "name": "Kjærland gårdsbutikk",
+    "country": "Norway",
+    "region": "Vestland",
+    "municipality": "Voss",
+    "products": [],
+    "website": null,
+    "lat": 60.5307238,
+    "lon": 6.734827,
+    "address": null,
+    "source": null,
+    "sources": [
+      {
+        "id": "manual_kjaerland_gardsbutikk",
+        "kind": "seed"
+      },
+      {
+        "id": 4348427927,
+        "kind": "osm"
+      }
+    ],
+    "openingHours": "10:00-19:00"
+  },
+  {
+    "id": 4449414417,
+    "name": "Fosmo Gard Sømna",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 65.3950247,
+    "lon": 12.2689747,
+    "address": null
+  },
+  {
+    "id": 5008196787,
+    "name": "Skånaliseter gårdsysteri",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 64.942502,
+    "lon": 13.582636,
+    "address": null,
+    "description": "cheese dairy"
+  },
+  {
+    "id": 5046889946,
+    "name": "Grønnsaksbua",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 58.3388096,
+    "lon": 8.5925704,
+    "address": null
+  },
+  {
+    "id": 5307616518,
+    "name": "Kvås Gårdsutsalg",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 58.2445665,
+    "lon": 7.1867139,
+    "address": null,
+    "openingHours": "10:00-20:00"
+  },
+  {
+    "id": 5307617514,
+    "name": "Nabostua gårdsmat | håndverk",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 58.3051237,
+    "lon": 7.8166253,
+    "address": null,
+    "openingHours": "10:00-20:00"
+  },
+  {
+    "id": 6047622839,
+    "name": "Coop landbruk",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 58.7787799,
+    "lon": 5.6286103,
+    "address": null,
+    "openingHours": "Mo-Fr 08:30-16:30; Sa 08:30-13:00"
+  },
+  {
+    "id": 6164379532,
+    "name": "Veierud Gårdsbutikk",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.605906,
+    "lon": 10.200785,
+    "address": null,
+    "phone": "+47 412 22 420",
+    "description": "Glutenfritt Bakeri, mulighet for melkefritt også. Produkter fra Veierud Gård. Eple og Pæremost, syltetøy fra gårdens frukt/bær.",
+    "openingHours": "Mo-Su 09:00-21:00"
+  },
+  {
+    "id": 6341734271,
+    "name": "Ullandhaug gårdsbutikk",
+    "country": "Norway",
+    "region": "Rogaland",
+    "municipality": "Stavanger",
+    "products": [],
+    "website": "https://www.ullandhauggardsbutikk.no/",
+    "lat": 58.9712684,
+    "lon": 5.7391782,
+    "address": "Verksgata 13",
+    "phone": "+47 908 13 588",
+    "openingHours": "Mo-Fr 10:00-18:00, Sa 10:00-17:00",
+    "source": "https://www.openstreetmap.org/node/6341734271",
+    "sources": [
+      {
+        "id": 6341734271,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 6346766473,
+    "name": "Gardsbutikken & gartneriet",
+    "country": "Norway",
+    "region": null,
+    "municipality": "Aurland",
+    "products": [],
+    "website": "https://www.sjh.vgs.no/",
+    "lat": 60.9036411,
+    "lon": 7.2003773,
+    "address": null,
+    "source": "https://www.openstreetmap.org/node/6346766473",
+    "sources": [
+      {
+        "id": 6346766473,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": "lokalmat_11590",
+    "name": "Rørosrein As",
+    "country": "Norway",
+    "region": "Trøndelag",
+    "municipality": "Røros",
+    "products": [
+      "Kjøtt"
+    ],
+    "website": "https://rorosrein.no",
+    "lat": 62.5705,
+    "lon": 11.3945,
+    "address": "Hagaveien 17",
+    "source": "https://www.lokalmat.no/produsenter/rorosrein-as/",
+    "phone": "97974966",
+    "openingHours": "Sa 10:00-14:00",
+    "sources": [
+      {
+        "id": "lokalmat_11590",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/rorosrein-as/"
+      },
+      {
+        "id": 6761720913,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 7109506080,
+    "name": "Spiskammerset Haanshus Søndre",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 62.9453811,
+    "lon": 10.1965811,
+    "address": null,
+    "sources": [
+      {
+        "id": 7109506080,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 7780929057,
+    "name": "Hokholt gård (booth)",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.770832,
+    "lon": 10.6688687,
+    "address": null
+  },
+  {
+    "id": 7858461085,
+    "name": "Egge Gård",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.8152196,
+    "lon": 10.2207988,
+    "address": null
   },
   {
     "id": "hanen_4115",
@@ -31,6 +465,7 @@
     "address": "Lauvdalen",
     "source": "https://www.hanen.no/bedrift/aalan-gaard/",
     "phone": "97711184",
+    "openingHours": "Mo-Su 10:00-18:00",
     "sources": [
       {
         "id": "hanen_4115",
@@ -41,8 +476,1746 @@
         "id": "lokalmat_11430",
         "kind": "lokalmat",
         "url": "https://www.lokalmat.no/produsenter/aalan-gaard-2/"
+      },
+      {
+        "id": 7969679751,
+        "kind": "osm"
       }
     ]
+  },
+  {
+    "id": 8178675396,
+    "name": "Sanden Gård",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "www.sandengard.no",
+    "lat": 63.344747,
+    "lon": 10.002199,
+    "address": null,
+    "phone": "+47 92 21 51 62",
+    "openingHours": "24/7"
+  },
+  {
+    "id": 8394056214,
+    "name": "Fjellstadgården",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.5992702,
+    "lon": 11.1167842,
+    "address": null,
+    "phone": "+47 98 63 16 20"
+  },
+  {
+    "id": 8728542227,
+    "name": "Sørmo gård",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 63.6148994,
+    "lon": 11.2717151,
+    "address": null
+  },
+  {
+    "id": "hanen_3939",
+    "name": "Stavsmarken Gård og Pølsemakeri",
+    "country": "Norway",
+    "region": "Nordland",
+    "municipality": "Vega",
+    "products": [],
+    "website": "https://stavsmarken.no",
+    "lat": 65.6506757,
+    "lon": 11.9061363,
+    "address": "Markaveien 34",
+    "source": "https://www.hanen.no/bedrift/stavsmarken-gaard-og-polsemakeri/",
+    "phone": "90882005",
+    "sources": [
+      {
+        "id": "hanen_3939",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/stavsmarken-gaard-og-polsemakeri/"
+      },
+      {
+        "id": "hanen_1173",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/stavsmarken-gaard-og-polsemakeri/"
+      },
+      {
+        "id": 8911499116,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 8911624197,
+    "name": "Bøndenes innkjøpslag",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 58.8350854,
+    "lon": 5.7321891,
+    "address": null
+  },
+  {
+    "id": 9385768348,
+    "name": "Haugen gård",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.7578568,
+    "lon": 9.5845386,
+    "address": null,
+    "openingHours": "24/7"
+  },
+  {
+    "id": 9913086811,
+    "name": "Litlvea Gård",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 64.84947,
+    "lon": 11.404742,
+    "address": null,
+    "phone": "+47 46 51 73 51",
+    "openingHours": "Mo-Su 10:00-20:00"
+  },
+  {
+    "id": 9965609516,
+    "name": "Folkvord gårdsutsalg",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 58.8412221,
+    "lon": 5.70324,
+    "address": null
+  },
+  {
+    "id": 10651400518,
+    "name": "Ringvold frukthage",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 60.1355247,
+    "lon": 10.2716659,
+    "address": null
+  },
+  {
+    "id": 10676331611,
+    "name": "Bringebærhagen",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 60.8698593,
+    "lon": 11.3018204,
+    "address": null
+  },
+  {
+    "id": 10859104348,
+    "name": "Årsland gardsutsalg",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 58.5827521,
+    "lon": 5.6479637,
+    "address": null
+  },
+  {
+    "id": 10859104349,
+    "name": "Vadland gårdsutsalg",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 58.5759865,
+    "lon": 5.6786817,
+    "address": null
+  },
+  {
+    "id": 10859130289,
+    "name": "Smaken av landet",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 58.6764862,
+    "lon": 5.5903418,
+    "address": null
+  },
+  {
+    "id": 10859170854,
+    "name": "Drivhuset",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 58.7404593,
+    "lon": 5.692251,
+    "address": null
+  },
+  {
+    "id": "hanen_3919",
+    "name": "Siloen Gardsbutikk AS",
+    "country": "Norway",
+    "region": "Telemark",
+    "municipality": "Kviteseid",
+    "products": [],
+    "website": "https://www.siloen.no/",
+    "lat": 59.4587493,
+    "lon": 8.5721863,
+    "address": "Bygdaråvegen 550",
+    "source": "https://www.hanen.no/bedrift/siloen-gardsbutikk-as/",
+    "phone": "92219166",
+    "openingHours": "Mo-We 10:00-16:00; Th,Fr 10:00-16:30; Sa 10:00-15:00",
+    "description": "Siloen er ein koseleg liten gardsbutikk rett ved E 134, like vest for Seljord.",
+    "sources": [
+      {
+        "id": "hanen_3919",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/siloen-gardsbutikk-as/"
+      },
+      {
+        "id": 11033282130,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 11037805577,
+    "name": "Sanne Gård",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 65.3391581,
+    "lon": 12.2082392,
+    "address": null
+  },
+  {
+    "id": 11074684891,
+    "name": "Bringsverd Gård Gårdsbutikk",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://www.instagram.com/bringsverd_gard/",
+    "lat": 58.3759045,
+    "lon": 8.6239285,
+    "address": null
+  },
+  {
+    "id": "hanen_3944",
+    "name": "Maison Eiane AS",
+    "country": "Norway",
+    "region": "Rogaland",
+    "municipality": "SKIFTUN",
+    "products": [],
+    "website": "https://eianegard.no",
+    "lat": 59.294519588329614,
+    "lon": 6.291300971928896,
+    "address": "Indre Ryfylkevegen 914",
+    "source": "https://www.hanen.no/bedrift/maison-eiane-as/",
+    "sources": [
+      {
+        "id": "hanen_3944",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/maison-eiane-as/"
+      },
+      {
+        "id": "lokalmat_12359",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/eiane-gard/"
+      },
+      {
+        "id": 11092271520,
+        "kind": "osm"
+      }
+    ],
+    "phone": "94836866"
+  },
+  {
+    "id": 11161944536,
+    "name": "Nysæter Gård",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://nysaetergard.no/",
+    "lat": 63.4240242,
+    "lon": 8.0520357,
+    "address": null,
+    "sources": [
+      {
+        "id": 11161944536,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 11161975139,
+    "name": "Villsaugården",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://villsaugaarden.no/",
+    "lat": 63.3817965,
+    "lon": 7.7941829,
+    "address": null
+  },
+  {
+    "id": 11443467893,
+    "name": "DalPro",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 63.6079684,
+    "lon": 8.8862872,
+    "address": null
+  },
+  {
+    "id": 11582008325,
+    "name": "Eikelund Gard",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 61.1510197,
+    "lon": 6.5384988,
+    "address": null,
+    "phone": "+4790971016"
+  },
+  {
+    "id": 11589953124,
+    "name": "Ringeliatunet",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 60.6150883,
+    "lon": 10.3325532,
+    "address": null,
+    "phone": "+47 40 67 44 92"
+  },
+  {
+    "id": "hanen_4255",
+    "name": "Haneborg gård",
+    "country": "Norway",
+    "region": "Akershus",
+    "municipality": "Drøbak",
+    "products": [],
+    "website": "https://tomtermais.no",
+    "lat": 59.6876191,
+    "lon": 10.674506,
+    "address": "Haneborg gård Osloveien 160",
+    "source": "https://www.hanen.no/bedrift/haneborg-gaard/",
+    "phone": "90056525",
+    "openingHours": "Mo-Fr 10:00-18:00; Sa-Su 10:00-16:00",
+    "sources": [
+      {
+        "id": "hanen_4255",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/haneborg-gaard/"
+      },
+      {
+        "id": "hanen_822",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/haneborg-gaard-tomtermais/"
+      },
+      {
+        "id": 11594169569,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 11599457845,
+    "name": "Alvavoll Frukt & Sidergard",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 60.3229359,
+    "lon": 6.6597326,
+    "address": null,
+    "phone": "+47 938 34 169"
+  },
+  {
+    "id": 11679014120,
+    "name": "Åmnes Gårdsbutikk",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 66.7836332,
+    "lon": 13.3738576,
+    "address": null,
+    "phone": "+47 47 63 85 61",
+    "openingHours": "Mo-Su 09:00-21:00"
+  },
+  {
+    "id": 11737465834,
+    "name": "MindeBua",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 63.4256825,
+    "lon": 7.8561178,
+    "address": null
+  },
+  {
+    "id": 11773939307,
+    "name": "Frafjord Gardsutsalg",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://www.lokalmat.no/produsenter/per-gunnar-frafjord/",
+    "lat": 58.843352,
+    "lon": 6.3047378,
+    "address": null
+  },
+  {
+    "id": 11800276848,
+    "name": "Høstadsand Gård",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://hostadsand.no/",
+    "lat": 63.4102877,
+    "lon": 10.1366875,
+    "address": null
+  },
+  {
+    "id": "hanen_3949",
+    "name": "Tjamsland gård Martinsen",
+    "country": "Norway",
+    "region": "Agder",
+    "municipality": "Birkeland",
+    "products": [
+      "Meieriprodukter",
+      "Oster"
+    ],
+    "website": "https://Tjamsland.no",
+    "lat": 58.36079725402867,
+    "lon": 8.2849792,
+    "address": "Steinsvannsveien 242",
+    "source": "https://www.hanen.no/bedrift/tjamsland-gaard-martinsen/",
+    "phone": "47277739",
+    "sources": [
+      {
+        "id": "hanen_3949",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/tjamsland-gaard-martinsen/"
+      },
+      {
+        "id": "lokalmat_10801",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/tjamsland-ysteri/"
+      },
+      {
+        "id": 12078727573,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": "hanen_3925",
+    "name": "Røyland Gård AS",
+    "country": "Norway",
+    "region": "Agder",
+    "municipality": "ENGESLAND",
+    "products": [
+      "Saft, syltetøy, geleer"
+    ],
+    "website": "https://roylandgard.no",
+    "lat": 58.529941,
+    "lon": 8.048911,
+    "address": "Vestbygdveien 486",
+    "source": "https://www.hanen.no/bedrift/royland-gaard-as/",
+    "phone": "92068678",
+    "sources": [
+      {
+        "id": "hanen_3925",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/royland-gaard-as/"
+      },
+      {
+        "id": "lokalmat_11551",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/royland-gard-as/"
+      },
+      {
+        "id": 12078735203,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 12078755945,
+    "name": "Skåre Gård",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://skaregard.no",
+    "lat": 58.5930534,
+    "lon": 8.1331851,
+    "address": null
+  },
+  {
+    "id": 12188181501,
+    "name": "Nybo Regenerative Gård",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.4183443,
+    "lon": 11.6452405,
+    "address": null,
+    "phone": "+47 91818986",
+    "openingHours": "Mo-Su 09:00-21:00"
+  },
+  {
+    "id": 12222816579,
+    "name": "Markedshagen i Ringebu",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://www.facebook.com/markedshageniringebu/",
+    "lat": 61.5305741,
+    "lon": 10.1401826,
+    "address": null
+  },
+  {
+    "id": 12443895124,
+    "name": "Nittedal Gårdsbutikk",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://www.nittedalgardsbutikk.no/",
+    "lat": 60.0227859,
+    "lon": 10.9279304,
+    "address": null,
+    "phone": "+47 92 21 62 03"
+  },
+  {
+    "id": 12556527662,
+    "name": "Kallhammarrampen",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://www.torsetbondegard.com/433894030/436926058",
+    "lat": 63.3169786,
+    "lon": 8.5918114,
+    "address": null
+  },
+  {
+    "id": "hanen_4343",
+    "name": "Åmli Gårdsmeieri",
+    "country": "Norway",
+    "region": "Agder",
+    "municipality": "Åmli",
+    "products": [],
+    "website": "https://amligardsmeieri.no",
+    "lat": 58.742075,
+    "lon": 8.4609365,
+    "address": "Gjermundnes 40",
+    "source": "https://www.hanen.no/bedrift/aamli-gaardsmeieri/",
+    "phone": "45125075",
+    "openingHours": "Mo-Su,PH 08:00-20:00",
+    "sources": [
+      {
+        "id": "hanen_4343",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/aamli-gaardsmeieri/"
+      },
+      {
+        "id": 12770835300,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 12878741111,
+    "name": "Tangen gard",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 61.8007354,
+    "lon": 10.2203326,
+    "address": null
+  },
+  {
+    "id": "hanen_3916",
+    "name": "Myrdal Gaard Ysteri AS",
+    "country": "Norway",
+    "region": "Vestland",
+    "municipality": "Lundegrend",
+    "products": [],
+    "website": "https://Www.myrdalgard.no",
+    "lat": 60.034507,
+    "lon": 5.6175776,
+    "address": "Myrdalsvegen 202",
+    "source": "https://www.hanen.no/bedrift/myrdal-gaard-ysteri-as/",
+    "phone": "95528264",
+    "sources": [
+      {
+        "id": "hanen_3916",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/myrdal-gaard-ysteri-as/"
+      },
+      {
+        "id": 12960873483,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 12993308637,
+    "name": "Urkornbua",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.6221174,
+    "lon": 11.2821959,
+    "address": null
+  },
+  {
+    "id": "manual_kryssgaarden_helgeroa_larvik_larvik",
+    "name": "Kryssgaarden",
+    "country": "Norway",
+    "region": "Vestfold",
+    "municipality": "Larvik",
+    "products": [],
+    "website": "https://www.kryssgaarden.no/",
+    "lat": 59.0068984,
+    "lon": 9.9087271,
+    "address": "Berviveien 39",
+    "source": "https://www.kryssgaarden.no/utsalgssteder",
+    "sources": [
+      {
+        "id": "manual_kryssgaarden_helgeroa_larvik_larvik",
+        "kind": "seed"
+      },
+      {
+        "id": "manual_kryssgaarden_helgeroa_larvik_larvik",
+        "kind": "directory:Rett fra Bonden",
+        "url": "https://rettfrabonden.com/produsent/kryssgaarden-helgeroa-larvik"
+      },
+      {
+        "id": 12999340403,
+        "kind": "osm"
+      }
+    ],
+    "sales_channel": [
+      "gardsbutikk"
+    ],
+    "seasonal": "yes",
+    "phone": "+47 958 16 741"
+  },
+  {
+    "id": "lokalmat_11744",
+    "name": "Slettene Hage",
+    "country": "Norway",
+    "region": "Agder",
+    "municipality": "Herefoss",
+    "products": [
+      "Drikkevarer"
+    ],
+    "website": "https://slettenehage.no/",
+    "lat": 58.511375338037,
+    "lon": 8.3458349455477,
+    "address": "Herefossveien 2117",
+    "source": "https://www.lokalmat.no/produsenter/slettene-hage/",
+    "phone": "93052090",
+    "sources": [
+      {
+        "id": "lokalmat_11744",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/slettene-hage/"
+      },
+      {
+        "id": 13036312166,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": "lokalmat_10791",
+    "name": "Berger Gård",
+    "country": "Norway",
+    "region": "Buskerud",
+    "municipality": null,
+    "products": [
+      "Kjøtt"
+    ],
+    "website": "https://wp.grassfora.no/",
+    "lat": 59.54712610895308,
+    "lon": 10.377371488613948,
+    "address": "",
+    "source": "https://www.lokalmat.no/produsenter/berger-gaard/",
+    "phone": "91314197",
+    "openingHours": "Mo-Su 09:00-20:00",
+    "sources": [
+      {
+        "id": "lokalmat_10791",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/berger-gaard/"
+      },
+      {
+        "id": 13074717563,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 13074765415,
+    "name": "Berles Gårdsbutikk AS",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://www.berles.no/",
+    "lat": 59.6022734,
+    "lon": 10.4027931,
+    "address": null,
+    "phone": "+4790972488",
+    "openingHours": "We-Fr 10:00-17:00; Sa 10:00-15:00"
+  },
+  {
+    "id": 13108428816,
+    "name": "Hjørnerød gårdsutsalg",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.231776,
+    "lon": 10.9306409,
+    "address": null,
+    "openingHours": "Mo-Fr 10:00-17:00; Sa 10:00-16:00"
+  },
+  {
+    "id": 13436501247,
+    "name": "Gårdsbua",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://gaardsbua.no/",
+    "lat": 63.4679073,
+    "lon": 10.9549486,
+    "address": null,
+    "phone": "+47 47641592",
+    "openingHours": "07:00-23:00"
+  },
+  {
+    "id": 13589678090,
+    "name": "Lokalmat Telemark Bø",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.4114383,
+    "lon": 9.069686,
+    "address": null,
+    "openingHours": "Mo-Su 08:00-22:00"
+  },
+  {
+    "id": 13660067991,
+    "name": "MÖRT Gårdsbutikk",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.8792419,
+    "lon": 9.920079,
+    "address": null,
+    "phone": "+47 991 16 078"
+  },
+  {
+    "id": "lokalmat_11803",
+    "name": "Nyhuus Gard",
+    "country": "Norway",
+    "region": "Telemark",
+    "municipality": null,
+    "products": [
+      "Drikkevarer"
+    ],
+    "website": null,
+    "lat": 59.382892,
+    "lon": 9.202604,
+    "address": "",
+    "source": "https://www.lokalmat.no/produsenter/nyhuus-gard/",
+    "phone": "47679816",
+    "openingHours": "Mo-Su 08:00-18:00",
+    "description": "Gardsbutikken er åpen hver dag hele året, fra kl. 08 - 18. Her finner du mange typer eplemost, epler og plommer i sesongen, honning, saft, syltetøy, geleer, kakao, olivenolje, gaveartikler mm.",
+    "sources": [
+      {
+        "id": "lokalmat_11803",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/nyhuus-gard/"
+      },
+      {
+        "id": 13704348210,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": "hanen_4146",
+    "name": "Ramberg Su-Neset",
+    "country": "Norway",
+    "region": "Telemark",
+    "municipality": "Notodden",
+    "products": [
+      "Annet",
+      "Kjøtt"
+    ],
+    "website": "https://www.rambergsuneset.no",
+    "lat": 59.53251195307142,
+    "lon": 9.297866821289062,
+    "address": "Tinnegrendvegen 307",
+    "source": "https://www.hanen.no/bedrift/ramberg-su-neset/",
+    "phone": "91571440",
+    "openingHours": "Mar-Oct Mo-Sa 08:00-22:30",
+    "sources": [
+      {
+        "id": "hanen_4146",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/ramberg-su-neset/"
+      },
+      {
+        "id": "lokalmat_12135",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/ramberg-su-neset/"
+      },
+      {
+        "id": 13704412915,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 13706867724,
+    "name": "Nordre Nes Fruktgard",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://nordrenes.no/utslagsstader-2",
+    "lat": 59.3775994,
+    "lon": 9.2200675,
+    "address": null,
+    "phone": "+47 90 91 59 72"
+  },
+  {
+    "id": 13706908520,
+    "name": "Gåra veibod",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://hylleblomstsaft.no/",
+    "lat": 59.4183704,
+    "lon": 9.1149905,
+    "address": null,
+    "phone": "+47 948 23 980",
+    "description": "Vi dyrker og produserer økologisk hylleblomstdrikke fra vår egen mark – med respekt for naturen og dens sirkler. Hos oss handler det om bærekraft, balanse og smaken av noe ekte."
+  },
+  {
+    "id": 13709331803,
+    "name": "Haug Gård",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 60.9045704,
+    "lon": 10.9294777,
+    "address": null,
+    "openingHours": "24/7"
+  },
+  {
+    "id": "hanen_4277",
+    "name": "Tjønnås økogard",
+    "country": "Norway",
+    "region": "Telemark",
+    "municipality": "Sauland",
+    "products": [],
+    "website": "https://Www.tjonnas.no",
+    "lat": 59.6394719,
+    "lon": 8.9706696,
+    "address": "Tjønnåsvegen 284",
+    "source": "https://www.hanen.no/bedrift/tjonnaas-okogard/",
+    "phone": "91197667",
+    "description": "I gårdsbutikken selger vi fenalår, lammelår, brød, garn og skinn fra egne sauer samt egen honning. Alle er hjertelig velkomne på fredager!",
+    "sources": [
+      {
+        "id": "hanen_4277",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/tjonnaas-okogard/"
+      },
+      {
+        "id": 13709717273,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 13742007783,
+    "name": "Røds Frukt",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://www.rodsfrukt.no",
+    "lat": 59.070377,
+    "lon": 10.2653986,
+    "address": null,
+    "description": "Eplemost. Honning",
+    "openingHours": "24/7"
+  },
+  {
+    "id": 13961880858,
+    "name": "Alpakkalia",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://alpakkalia.no/",
+    "lat": 63.2064765,
+    "lon": 11.1235832,
+    "address": null,
+    "description": "Alpaca fibre products. Alpakkaprodukter av fiber (ull)."
+  },
+  {
+    "id": 14019555980,
+    "name": "Grimset Gård",
+    "country": "Norway",
+    "region": null,
+    "municipality": "Løten",
+    "products": [],
+    "website": "https://www.grimset.no/",
+    "lat": 60.7986593,
+    "lon": 11.262329,
+    "address": "Kongsvegen 736",
+    "source": "https://www.openstreetmap.org/node/14019555980",
+    "openingHours": "Se Facebook",
+    "sources": [
+      {
+        "id": 14019555980,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": "manual_kroken_fjordgard_luster",
+    "name": "Kroken Fjordgard",
+    "country": "Norway",
+    "region": "Vestland",
+    "municipality": "Luster",
+    "products": [],
+    "website": "https://www.krokenfjordgard.com/",
+    "lat": 61.338453,
+    "lon": 7.397478,
+    "address": "Sørsidevegen 2286",
+    "source": "https://www.krokenfjordgard.com/",
+    "sources": [
+      {
+        "id": "manual_kroken_fjordgard_luster",
+        "kind": "seed"
+      },
+      {
+        "id": "manual_kroken_fjordgard_luster",
+        "kind": "directory:Tuni",
+        "url": "https://tuni.no/gardsutsalg/vestland/kroken-fjordgard"
+      },
+      {
+        "id": 14049866256,
+        "kind": "osm"
+      }
+    ],
+    "sales_channel": [
+      "gardsbutikk"
+    ],
+    "seasonal": "unknown"
+  },
+  {
+    "id": 14070450577,
+    "name": "Hjelmark Gård - Jordbær og ved",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.5545654,
+    "lon": 11.2460586,
+    "address": null,
+    "source": "https://www.openstreetmap.org/node/14070450577",
+    "sources": [
+      {
+        "id": 14070450577,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 14070744101,
+    "name": "Egeland Familiegård",
+    "country": "Norway",
+    "region": null,
+    "municipality": "Kvinesdal",
+    "products": [],
+    "website": "https://norskegarder.no/egeland-familiegard",
+    "lat": 58.3017381,
+    "lon": 6.9477527,
+    "address": "Egelandsletta 23",
+    "phone": "+47 992 77 923",
+    "source": "https://www.openstreetmap.org/node/14070744101",
+    "sources": [
+      {
+        "id": 14070744101,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 14082016270,
+    "name": "Gårdsbutikk Fokhol",
+    "country": "Norway",
+    "region": null,
+    "municipality": "Stange",
+    "products": [],
+    "website": null,
+    "lat": 60.7230497,
+    "lon": 11.1544065,
+    "address": "Fokholgutua 216",
+    "openingHours": "Mo-Su 09:00-20:00",
+    "source": "https://www.openstreetmap.org/node/14082016270",
+    "sources": [
+      {
+        "id": 14082016270,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 14084416353,
+    "name": "Ilåven",
+    "country": "Norway",
+    "region": null,
+    "municipality": "Kongsberg",
+    "products": [],
+    "website": null,
+    "lat": 59.6067144,
+    "lon": 9.7298449,
+    "address": "Landeveien 6",
+    "phone": "+47 902 24 904",
+    "openingHours": "Th 12:00-17:00; Fr 12:00-18:00; Sa 15:00-18:00",
+    "source": "https://www.openstreetmap.org/node/14084416353",
+    "description": "Interiør, kjøtt og lammeskinn fra egne sauer (Norsk Pelssau), mat, drikke og mye mer. Åpent Torsdag kl. 12 til 17. Fredag kl.12 til 18. Søndag kl. 15 til 18. Utover dette har vi åpent etter avtale og selvbetjent løsning. Velkommen!",
+    "sources": [
+      {
+        "id": 14084416353,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": "hanen_3871",
+    "name": "Mannsverk Gård",
+    "country": "Norway",
+    "region": "Finnmark",
+    "municipality": "Tverrelvdalen",
+    "products": [],
+    "website": "https://Mannsverkgaard.no",
+    "lat": 69.9236112,
+    "lon": 23.4812674,
+    "address": "Romsdalveien 29",
+    "source": "https://www.hanen.no/bedrift/mannsverk-gaard/",
+    "phone": "48305113",
+    "description": "Salg av jordbær på sommeren",
+    "sources": [
+      {
+        "id": "hanen_3871",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/mannsverk-gaard/"
+      },
+      {
+        "id": 14091849480,
+        "kind": "osm"
+      },
+      {
+        "id": 14091849481,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 14093764801,
+    "name": "Johny's Pies",
+    "country": "Norway",
+    "region": "Akershus",
+    "municipality": "Asker",
+    "products": [
+      "Paier"
+    ],
+    "website": "https://johnyspies.no/",
+    "lat": 59.615906,
+    "lon": 10.467964,
+    "address": "Nordjordet 2, 3490 Klokkarstua",
+    "openingHours": "06–24 hver dag",
+    "source": "https://johnyspies.no/",
+    "phone": "+47 47 65 88 56",
+    "sources": [
+      {
+        "id": 14093764801,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": "lokalmat_11863",
+    "name": "Reina Fruktgård",
+    "country": "Norway",
+    "region": "Møre og Romsdal",
+    "municipality": "HJELSET",
+    "products": [
+      "Drikkevarer"
+    ],
+    "website": "https://reinagard.no/",
+    "lat": 62.7806277872117,
+    "lon": 7.489477617897127,
+    "address": "Gardvegen 30",
+    "source": "https://www.lokalmat.no/produsenter/reina-fruktgard/",
+    "phone": "99099660",
+    "openingHours": "Mo-Sa 10:00-18:00",
+    "sources": [
+      {
+        "id": "lokalmat_11863",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/reina-fruktgard/"
+      },
+      {
+        "id": 14111616645,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": "manual_fabro_hage_oslo",
+    "name": "Fåbro Hage",
+    "country": "Norway",
+    "region": "Oslo",
+    "municipality": "Oslo",
+    "products": [
+      "Grønnsaker",
+      "Urter"
+    ],
+    "website": "https://ccvest.no/event/gardsmarked-i-fabro-hage-7/",
+    "lat": 59.919454,
+    "lon": 10.630777,
+    "address": "Mustads vei 12, 0283 Oslo",
+    "openingHours": "Torsdager i sesongen",
+    "source": "https://www.openstreetmap.org/node/14172616715",
+    "sources": [
+      {
+        "id": "manual_fabro_hage_oslo",
+        "kind": "seed"
+      },
+      {
+        "id": "14172616715",
+        "kind": "osm",
+        "url": "https://www.openstreetmap.org/node/14172616715"
+      },
+      {
+        "id": "manual_fabro_hage_oslo",
+        "kind": "manual:owner-request-2026-12-22",
+        "url": "https://ccvest.no/event/gardsmarked-i-fabro-hage-7/"
+      }
+    ],
+    "sales_channel": [
+      "gardsbutikk"
+    ],
+    "seasonal": "yes"
+  },
+  {
+    "id": 14174901821,
+    "name": "Unas mat av kjærlighet",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.347128,
+    "lon": 10.685235,
+    "address": null,
+    "openingHours": "24/7"
+  },
+  {
+    "id": 14175883125,
+    "name": "Eplet",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 61.3017945,
+    "lon": 7.2435933,
+    "address": null
+  },
+  {
+    "id": 14203397831,
+    "name": "Vingarden på Jølst",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 61.5421922,
+    "lon": 6.3407339,
+    "address": null
+  },
+  {
+    "id": "hanen_4303",
+    "name": "Potetrampa",
+    "country": "Norway",
+    "region": "Trøndelag",
+    "municipality": "Stjørdal",
+    "products": [],
+    "website": "https://Potetrampa.no",
+    "lat": 63.462981,
+    "lon": 11.021999,
+    "address": "Mellomriksvegen 581",
+    "source": "https://www.hanen.no/bedrift/potetrampa/",
+    "phone": "98673346",
+    "openingHours": "24/7",
+    "sources": [
+      {
+        "id": "hanen_4303",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/potetrampa/"
+      },
+      {
+        "id": 14266862501,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": "lokalmat_12110",
+    "name": "Eplehagen Havna",
+    "country": "Norway",
+    "region": "Østfold",
+    "municipality": "VESTERØY",
+    "products": [
+      "Drikkevarer"
+    ],
+    "website": "https://www.eplehagenhavna.no",
+    "lat": 59.077908471362846,
+    "lon": 10.901548065736108,
+    "address": "Havna 31",
+    "source": "https://www.lokalmat.no/produsenter/eplehagen-havna/",
+    "phone": "91630506",
+    "openingHours": "Sa-Su 12:00-15:00",
+    "sources": [
+      {
+        "id": "lokalmat_12110",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/eplehagen-havna/"
+      },
+      {
+        "id": 14308813035,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": "manual_haugerud_gaard_ovre_eiker",
+    "name": "Haugerud Gård",
+    "country": "Norway",
+    "region": "Buskerud",
+    "municipality": "Øvre Eiker",
+    "products": [],
+    "website": "https://haugerudregenerativ.no/om-haugerud-gard/",
+    "lat": 59.734824,
+    "lon": 9.952204,
+    "address": "Haugerudveien 17, 3302 Hokksund",
+    "source": "https://haugerudregenerativ.no/",
+    "sources": [
+      {
+        "id": "manual_haugerud_gaard_ovre_eiker",
+        "kind": "seed"
+      },
+      {
+        "id": "manual_haugerud_gaard_ovre_eiker",
+        "kind": "directory:Rett fra Bonden",
+        "url": "https://rettfrabonden.com/produsent/haugerud-gard"
+      },
+      {
+        "id": "14433977841",
+        "kind": "osm",
+        "url": "https://www.openstreetmap.org/node/14433977841"
+      },
+      {
+        "id": "manual_haugerud_gaard_ovre_eiker",
+        "kind": "manual:owner-request-2026-12-22",
+        "url": "https://haugerudregenerativ.no/om-haugerud-gard/"
+      }
+    ],
+    "sales_channel": [
+      "reko"
+    ],
+    "seasonal": "unknown",
+    "phone": "+47 48 100 110",
+    "openingHours": "\"by appointment\""
+  },
+  {
+    "id": 254198418,
+    "name": "Frukthagen",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.7997289,
+    "lon": 10.2584922,
+    "address": null
+  },
+  {
+    "id": 265437750,
+    "name": "Brattlia Økogård",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://brattlia.no",
+    "lat": 64.304211,
+    "lon": 11.235017,
+    "address": null
+  },
+  {
+    "id": 370013373,
+    "name": "Vestre Bjølsund gårdsbutikk",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.3944415,
+    "lon": 10.7303809,
+    "address": null,
+    "openingHours": "Mo-Fr 10:00-17:00; Sa 09:00-15:00"
+  },
+  {
+    "id": 500253261,
+    "name": "Grønnsaksbua",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 58.1554341,
+    "lon": 7.0996365,
+    "address": null
+  },
+  {
+    "id": 555842110,
+    "name": "Stretarneset",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 68.6735599,
+    "lon": 14.9824258,
+    "address": null
+  },
+  {
+    "id": 623799072,
+    "name": "Finnskjeggsletta",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 62.6050596,
+    "lon": 9.4337725,
+    "address": null
+  },
+  {
+    "id": 623799074,
+    "name": "Nylandet",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 62.606274,
+    "lon": 9.4345771,
+    "address": null
+  },
+  {
+    "id": 627095696,
+    "name": "Tøftan",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 62.6050624,
+    "lon": 9.4307974,
+    "address": null
+  },
+  {
+    "id": 627095697,
+    "name": "skinnset",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 62.6061567,
+    "lon": 9.4370859,
+    "address": null,
+    "sources": [
+      {
+        "id": 627095697,
+        "kind": "osm"
+      },
+      {
+        "id": 627095699,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 627097695,
+    "name": "Joåkern",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 62.6012712,
+    "lon": 9.4291434,
+    "address": null
+  },
+  {
+    "id": 627097696,
+    "name": "Vetlekra",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 62.6013078,
+    "lon": 9.4310953,
+    "address": null
+  },
+  {
+    "id": 627097697,
+    "name": "Fallekra",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 62.600143,
+    "lon": 9.4340912,
+    "address": null
+  },
+  {
+    "id": 627097698,
+    "name": "Rypstuggusletta",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 62.6050028,
+    "lon": 9.4363141,
+    "address": null
+  },
+  {
+    "id": 674946055,
+    "name": "Manglerud skoles skolehage",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.8940961,
+    "lon": 10.8259416,
+    "address": null
+  },
+  {
+    "id": 698710857,
+    "name": "Séchoir à morue",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 68.2804252,
+    "lon": 14.2623449,
+    "address": null
+  },
+  {
+    "id": "lokalmat_11042",
+    "name": "Lutro Gard",
+    "country": "Norway",
+    "region": "Vestland",
+    "municipality": null,
+    "products": [
+      "Saft, syltetøy, geleer"
+    ],
+    "website": null,
+    "lat": 60.35488709999999,
+    "lon": 6.666188699999999,
+    "address": "",
+    "source": "https://www.lokalmat.no/produsenter/lutro-gard/",
+    "phone": "95237206",
+    "sources": [
+      {
+        "id": "lokalmat_11042",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/lutro-gard/"
+      },
+      {
+        "id": 806946014,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 888858034,
+    "name": "Myra",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.045233,
+    "lon": 6.0499798,
+    "address": null
+  },
+  {
+    "id": 929239301,
+    "name": "Smågardshonning",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 60.6451512,
+    "lon": 10.682954,
+    "address": null
+  },
+  {
+    "id": 938545055,
+    "name": "Lerøy Midt",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 63.5115855,
+    "lon": 9.081777,
+    "address": null
+  },
+  {
+    "id": 956057666,
+    "name": "Salaks Settefisk",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://www.salaks.no/",
+    "lat": 68.9087846,
+    "lon": 17.7164071,
+    "address": null,
+    "phone": "+47 77504999"
+  },
+  {
+    "id": "hanen_4191",
+    "name": "Gvarv Frukt&Bær",
+    "country": "Norway",
+    "region": "Telemark",
+    "municipality": "Gvarv",
+    "products": [],
+    "website": "https://visitbo.no/gvarv-frukt-baer/",
+    "lat": 59.382007,
+    "lon": 9.168065,
+    "address": "Strannavegen 90",
+    "source": "https://www.hanen.no/bedrift/gvarv-frukt-and-baer/",
+    "phone": "41276170",
+    "openingHours": "09:00-18:00",
+    "description": "Gårdsbutikken Gvarv Frukt & Bær i Gvarv er et paradis for alle som elsker lokalproduserte varer og er åpen fra 11. april - 31. oktober 2025. Bakeriet er stengt mandager utenfor sesong.",
+    "sources": [
+      {
+        "id": "hanen_4191",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/gvarv-frukt-and-baer/"
+      },
+      {
+        "id": 1495929192,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 1495934453,
+    "name": "Poteter og Egg",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.4076026,
+    "lon": 8.9480661,
+    "address": null,
+    "openingHours": "24/7"
+  },
+  {
+    "id": 1496790021,
+    "name": "Honningbua Sauland",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://honningbua.as/",
+    "lat": 59.6197604,
+    "lon": 8.874819,
+    "address": null,
+    "phone": "+47 93 26 96 24",
+    "description": "Vi er stolte birøktere i hjertet av Telemark. Våre bier henter nektar fra ville blomsterenger, skoger og lyngheier — og gir oss en honning med unik smak og karakter. Honningen er ikke varmebehandlet over 35 grader, for å bevare alle de naturlige enzymene",
+    "openingHours": "24/7"
+  },
+  {
+    "id": 1496791467,
+    "name": "Honningbua Notodden",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://honningbua.as/",
+    "lat": 59.5645089,
+    "lon": 9.2235137,
+    "address": null,
+    "phone": "+47 93 26 96 24",
+    "description": "Vi er stolte birøktere i hjertet av Telemark. Våre bier henter nektar fra ville blomsterenger, skoger og lyngheier — og gir oss en honning med unik smak og karakter. Honningen er ikke varmebehandlet over 35 grader, for å bevare alle de naturlige enzymene",
+    "openingHours": "24/7"
+  },
+  {
+    "id": 1496791645,
+    "name": "Honningbua Aarnes",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": "https://honningbua.as/",
+    "lat": 59.3672253,
+    "lon": 9.1793539,
+    "address": null,
+    "phone": "+47 93 26 96 24",
+    "description": "Vi er stolte birøktere i hjertet av Telemark. Våre bier henter nektar fra ville blomsterenger, skoger og lyngheier — og gir oss en honning med unik smak og karakter. Honningen er ikke varmebehandlet over 35 grader, for å bevare alle de naturlige enzymene",
+    "openingHours": "24/7"
+  },
+  {
+    "id": 1546906289,
+    "name": "Kristins Gårdsutsalg",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 58.1675523,
+    "lon": 7.5564809,
+    "address": null,
+    "source": "https://www.openstreetmap.org/way/1546906289",
+    "sources": [
+      {
+        "id": 1546906289,
+        "kind": "osm"
+      },
+      {
+        "id": 1546906296,
+        "kind": "osm"
+      }
+    ]
+  },
+  {
+    "id": 19084966,
+    "name": "Hjorteholen",
+    "country": "Norway",
+    "region": null,
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 59.0457646,
+    "lon": 6.0456547,
+    "address": null
+  },
+  {
+    "id": "lokalmat_11933",
+    "name": "100KÆLL AS",
+    "country": "Norway",
+    "region": "Østfold",
+    "municipality": "Grålum",
+    "products": [
+      "Korn- og Bakevarer"
+    ],
+    "website": null,
+    "lat": 59.29467344161694,
+    "lon": 11.055910459835822,
+    "address": "Gamle Kongevei 21",
+    "source": "https://www.lokalmat.no/produsenter/100kaell-as/",
+    "phone": "92339302"
   },
   {
     "id": "lokalmat_11790",
@@ -514,23 +2687,6 @@
     "phone": "96747156"
   },
   {
-    "id": "lokalmat_11682",
-    "name": "Avdem Gardsysteri",
-    "country": "Norway",
-    "region": "Innlandet",
-    "municipality": "Lesja",
-    "products": [
-      "Meieriprodukter",
-      "Oster"
-    ],
-    "website": null,
-    "lat": 62.1214921,
-    "lon": 8.792812000000026,
-    "address": "Avdemsvegen 40",
-    "source": "https://www.lokalmat.no/produsenter/avdem-gardsysteri-2/",
-    "phone": "(+47) 47757573"
-  },
-  {
     "id": "lokalmat_11778",
     "name": "Bådin",
     "country": "Norway",
@@ -847,22 +3003,6 @@
     "phone": "47911199"
   },
   {
-    "id": "lokalmat_10791",
-    "name": "Berger Gård",
-    "country": "Norway",
-    "region": "Buskerud",
-    "municipality": null,
-    "products": [
-      "Kjøtt"
-    ],
-    "website": null,
-    "lat": 59.54712610895308,
-    "lon": 10.377371488613948,
-    "address": "",
-    "source": "https://www.lokalmat.no/produsenter/berger-gaard/",
-    "phone": "91314197"
-  },
-  {
     "id": "lokalmat_10773",
     "name": "Bergstrøm kjøtt og delikatesse AS",
     "country": "Norway",
@@ -1040,7 +3180,7 @@
     "lat": 62.257988,
     "lon": 8.205827,
     "address": "Vasstårnvegen 1",
-    "source": "https://www.lokalmat.no/produsenter/bjorli-fjellmat-as/",
+    "source": "https://www.lokalmat.no/produsenter/bjorli-fjellmat/",
     "phone": "91696900"
   },
   {
@@ -1588,6 +3728,20 @@
     "address": "Grannessletta 100B",
     "source": "https://www.lokalmat.no/produsenter/como-mexico/",
     "phone": "41442890"
+  },
+  {
+    "id": "lokalmat_12514",
+    "name": "Cookieverket",
+    "country": "Norway",
+    "region": "Vestland",
+    "municipality": "Os",
+    "products": [],
+    "website": null,
+    "lat": 60.1418147,
+    "lon": 5.433532599999999,
+    "address": "Halhjemsmarka 161",
+    "source": "https://www.lokalmat.no/produsenter/cookieverket/",
+    "phone": "95231190"
   },
   {
     "id": "lokalmat_12202",
@@ -2174,36 +4328,6 @@
     "phone": "46646050"
   },
   {
-    "id": "hanen_3944",
-    "name": "Maison Eiane AS",
-    "country": "Norway",
-    "region": "Rogaland",
-    "municipality": "SKIFTUN",
-    "products": [],
-    "website": "https://eianegard.no",
-    "lat": 59.294519588329614,
-    "lon": 6.291300971928896,
-    "address": "Indre Ryfylkevegen 914",
-    "source": "https://www.hanen.no/bedrift/maison-eiane-as/",
-    "sources": [
-      {
-        "id": "hanen_3944",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/maison-eiane-as/"
-      },
-      {
-        "id": "lokalmat_12359",
-        "kind": "lokalmat",
-        "url": "https://www.lokalmat.no/produsenter/eiane-gard/"
-      },
-      {
-        "id": 11092271520,
-        "kind": "osm"
-      }
-    ],
-    "phone": "94836866"
-  },
-  {
     "id": "lokalmat_12047",
     "name": "Eide og Fræna Fiskemat",
     "country": "Norway",
@@ -2530,35 +4654,6 @@
     "address": "",
     "source": "https://www.lokalmat.no/produsenter/epleblomsten-as/",
     "phone": "40222210"
-  },
-  {
-    "id": "lokalmat_12110",
-    "name": "Eplehagen Havna",
-    "country": "Norway",
-    "region": "Østfold",
-    "municipality": "VESTERØY",
-    "products": [
-      "Drikkevarer"
-    ],
-    "website": "https://www.eplehagenhavna.no",
-    "lat": 59.077908471362846,
-    "lon": 10.901548065736108,
-    "address": "Havna 31",
-    "source": "https://www.lokalmat.no/produsenter/eplehagen-havna/",
-    "phone": "91630506",
-    "openingHours": "Sa-Su 12:00-15:00",
-    "sources": [
-      {
-        "id": "lokalmat_12110",
-        "kind": "lokalmat",
-        "url": "https://www.lokalmat.no/produsenter/eplehagen-havna/"
-      },
-      {
-        "id": 14308813035,
-        "kind": "osm",
-        "url": "https://www.openstreetmap.org/node/14308813035"
-      }
-    ]
   },
   {
     "id": "lokalmat_11795",
@@ -5732,6 +7827,20 @@
     "phone": "99260609"
   },
   {
+    "id": "lokalmat_12520",
+    "name": "J2 Kimchi",
+    "country": "Norway",
+    "region": "Oslo",
+    "municipality": "OSLO",
+    "products": [],
+    "website": null,
+    "lat": 59.923779866252396,
+    "lon": 10.731110019029934,
+    "address": "Pilestredet 63A",
+    "source": "https://www.lokalmat.no/produsenter/j2-kimchi/",
+    "phone": "95489311"
+  },
+  {
     "id": "lokalmat_11895",
     "name": "Jåblom Bakst Cupcakehuset",
     "country": "Norway",
@@ -6274,6 +8383,20 @@
     "address": "Sentrumsvegen 65",
     "source": "https://www.lokalmat.no/produsenter/kjersti's-mat-og-vinhus-as/",
     "phone": "41680717"
+  },
+  {
+    "id": "lokalmat_11930",
+    "name": "Kjøkkensjefen AS",
+    "country": "Norway",
+    "region": "Troms",
+    "municipality": null,
+    "products": [],
+    "website": null,
+    "lat": 69.67718785586099,
+    "lon": 18.931129006684447,
+    "address": "Alkevegen 9 D",
+    "source": "https://www.lokalmat.no/produsenter/kjokkensjefen-as/",
+    "phone": "41272244"
   },
   {
     "id": "lokalmat_10969",
@@ -7366,22 +9489,6 @@
     "address": "Fet 8",
     "source": "https://www.lokalmat.no/produsenter/lustrahonning/",
     "phone": "41915843"
-  },
-  {
-    "id": "lokalmat_11042",
-    "name": "Lutro Gard",
-    "country": "Norway",
-    "region": "Vestland",
-    "municipality": null,
-    "products": [
-      "Saft, syltetøy, geleer"
-    ],
-    "website": null,
-    "lat": 60.35488709999999,
-    "lon": 6.666188699999999,
-    "address": "",
-    "source": "https://www.lokalmat.no/produsenter/lutro-gard/",
-    "phone": "95237206"
   },
   {
     "id": "lokalmat_11452",
@@ -8590,22 +10697,6 @@
     "phone": "92013195"
   },
   {
-    "id": "lokalmat_11803",
-    "name": "Nyhuus Gard",
-    "country": "Norway",
-    "region": "Telemark",
-    "municipality": null,
-    "products": [
-      "Drikkevarer"
-    ],
-    "website": null,
-    "lat": 59.382892,
-    "lon": 9.202604,
-    "address": "",
-    "source": "https://www.lokalmat.no/produsenter/nyhuus-gard/",
-    "phone": "47679816"
-  },
-  {
     "id": "lokalmat_10748",
     "name": "Nyyyt AS",
     "country": "Norway",
@@ -9419,39 +11510,6 @@
     "phone": "90601040"
   },
   {
-    "id": "hanen_4146",
-    "name": "Ramberg Su-Neset",
-    "country": "Norway",
-    "region": "Telemark",
-    "municipality": "Notodden",
-    "products": [
-      "Annet",
-      "Kjøtt"
-    ],
-    "website": "https://www.rambergsuneset.no",
-    "lat": 59.53251195307142,
-    "lon": 9.297866821289062,
-    "address": "Tinnegrendvegen 307",
-    "source": "https://www.hanen.no/bedrift/ramberg-su-neset/",
-    "phone": "91571440",
-    "sources": [
-      {
-        "id": "hanen_4146",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/ramberg-su-neset/"
-      },
-      {
-        "id": "lokalmat_12135",
-        "kind": "lokalmat",
-        "url": "https://www.lokalmat.no/produsenter/ramberg-su-neset/"
-      },
-      {
-        "id": 13704412915,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
     "id": "lokalmat_12194",
     "name": "Ramoen AS",
     "country": "Norway",
@@ -9527,35 +11585,6 @@
     "address": "Stoa 7",
     "source": "https://www.lokalmat.no/produsenter/reimes/",
     "phone": "90617913"
-  },
-  {
-    "id": "lokalmat_11863",
-    "name": "Reina Fruktgård",
-    "country": "Norway",
-    "region": "Møre og Romsdal",
-    "municipality": "HJELSET",
-    "products": [
-      "Drikkevarer"
-    ],
-    "website": "https://reinagard.no/",
-    "lat": 62.7806277872117,
-    "lon": 7.489477617897127,
-    "address": "Gardvegen 30",
-    "source": "https://www.lokalmat.no/produsenter/reina-fruktgard/",
-    "phone": "99099660",
-    "openingHours": "Mo-Sa 10:00-18:00",
-    "sources": [
-      {
-        "id": "lokalmat_11863",
-        "kind": "lokalmat",
-        "url": "https://www.lokalmat.no/produsenter/reina-fruktgard/"
-      },
-      {
-        "id": 14111616645,
-        "kind": "osm",
-        "url": "https://www.openstreetmap.org/node/14111616645"
-      }
-    ]
   },
   {
     "id": "lokalmat_11589",
@@ -9980,22 +12009,6 @@
     "phone": "91815069"
   },
   {
-    "id": "lokalmat_11590",
-    "name": "Rørosrein As",
-    "country": "Norway",
-    "region": "Trøndelag",
-    "municipality": "Røros",
-    "products": [
-      "Kjøtt"
-    ],
-    "website": null,
-    "lat": 62.5705,
-    "lon": 11.3945,
-    "address": "Hagaveien 17",
-    "source": "https://www.lokalmat.no/produsenter/rorosrein-as/",
-    "phone": "97974966"
-  },
-  {
     "id": "lokalmat_10966",
     "name": "RØRVIK",
     "country": "Norway",
@@ -10024,35 +12037,6 @@
     "address": "Sørskogvegen 2",
     "source": "https://www.lokalmat.no/produsenter/roxman-bakeri-and-konditori/",
     "phone": "90040036"
-  },
-  {
-    "id": "hanen_3925",
-    "name": "Røyland Gård AS",
-    "country": "Norway",
-    "region": "Agder",
-    "municipality": "ENGESLAND",
-    "products": [
-      "Drikkevarer",
-      "Saft, syltetøy, geleer"
-    ],
-    "website": "https://roylandgard.no",
-    "lat": 58.529941,
-    "lon": 8.048911,
-    "address": "Vestbygdveien 486",
-    "source": "https://www.hanen.no/bedrift/royland-gaard-as/",
-    "phone": "92068678",
-    "sources": [
-      {
-        "id": "hanen_3925",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/royland-gaard-as/"
-      },
-      {
-        "id": "lokalmat_11551",
-        "kind": "lokalmat",
-        "url": "https://www.lokalmat.no/produsenter/royland-gard-as/"
-      }
-    ]
   },
   {
     "id": "lokalmat_11541",
@@ -10932,22 +12916,6 @@
     "phone": "38046456"
   },
   {
-    "id": "lokalmat_11744",
-    "name": "Slettene Hage",
-    "country": "Norway",
-    "region": "Agder",
-    "municipality": "Herefoss",
-    "products": [
-      "Drikkevarer"
-    ],
-    "website": null,
-    "lat": 58.511375338037,
-    "lon": 8.3458349455477,
-    "address": "Herefossveien 2117",
-    "source": "https://www.lokalmat.no/produsenter/slettene-hage/",
-    "phone": "93052090"
-  },
-  {
     "id": "lokalmat_12273",
     "name": "Smak av Nord AS",
     "country": "Norway",
@@ -11430,7 +13398,9 @@
     "country": "Norway",
     "region": "Vestfold",
     "municipality": null,
-    "products": [],
+    "products": [
+      "Fjærkre"
+    ],
     "website": null,
     "lat": 59.2877442,
     "lon": 10.45411809999996,
@@ -12127,23 +14097,6 @@
         "url": "https://www.lokalmat.no/produsenter/tingvoll-sider-as/"
       }
     ]
-  },
-  {
-    "id": "lokalmat_10801",
-    "name": "Tjamsland Ysteri",
-    "country": "Norway",
-    "region": "Agder",
-    "municipality": null,
-    "products": [
-      "Meieriprodukter",
-      "Oster"
-    ],
-    "website": null,
-    "lat": 58.36079725402867,
-    "lon": 8.2849792,
-    "address": "",
-    "source": "https://www.lokalmat.no/produsenter/tjamsland-ysteri/",
-    "phone": "47277739"
   },
   {
     "id": "hanen_4084",
@@ -12990,6 +14943,20 @@
     "phone": "48255007"
   },
   {
+    "id": "lokalmat_12281",
+    "name": "Veiholmen Handel",
+    "country": "Norway",
+    "region": "Møre og Romsdal",
+    "municipality": "Smøla",
+    "products": [],
+    "website": null,
+    "lat": 63.51880240000001,
+    "lon": 7.9539877,
+    "address": "Skjærgårdsveien 1063",
+    "source": "https://www.lokalmat.no/produsenter/veiholmen-handel/",
+    "phone": "93240417"
+  },
+  {
     "id": "lokalmat_11133",
     "name": "Veitastrond Gardsysteri",
     "country": "Norway",
@@ -13652,31 +15619,6 @@
     "phone": "90768151"
   },
   {
-    "id": "hanen_3916",
-    "name": "Myrdal Gaard Ysteri AS",
-    "country": "Norway",
-    "region": "Vestland",
-    "municipality": "Lundegrend",
-    "products": [],
-    "website": "https://Www.myrdalgard.no",
-    "lat": 60.03473,
-    "lon": 5.61854,
-    "address": "Myrdalsvegen 202",
-    "source": "https://www.hanen.no/bedrift/myrdal-gaard-ysteri-as/",
-    "phone": "95528264",
-    "sources": [
-      {
-        "id": "hanen_3916",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/myrdal-gaard-ysteri-as/"
-      },
-      {
-        "id": 12960873483,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
     "id": "hanen_3858",
     "name": "Skott Gård Nordre",
     "country": "Norway",
@@ -13789,36 +15731,6 @@
     "phone": "47613738"
   },
   {
-    "id": "hanen_4343",
-    "name": "Åmli Gårdsmeieri",
-    "country": "Norway",
-    "region": "Agder",
-    "municipality": "Åmli",
-    "products": [],
-    "website": "https://amligardsmeieri.no",
-    "lat": 58.742413,
-    "lon": 8.460487,
-    "address": "Gjermundnes 40",
-    "source": "https://www.hanen.no/bedrift/aamli-gaardsmeieri/",
-    "phone": "45125075",
-    "sources": [
-      {
-        "id": "hanen_4343",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/aamli-gaardsmeieri/"
-      },
-      {
-        "id": "hanen_2998",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/aamli-gaardsmeieri/"
-      },
-      {
-        "id": 12770835300,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
     "id": "hanen_4041",
     "name": "Aukrust gard og urteri",
     "country": "Norway",
@@ -13831,36 +15743,6 @@
     "address": "Solsideveien 449",
     "source": "https://www.hanen.no/bedrift/aukrust-gard-og-urteri/",
     "phone": "61 21 12 15"
-  },
-  {
-    "id": "hanen_3387",
-    "name": "Bakken Øvre Gårdsmat",
-    "country": "Norway",
-    "region": "Innlandet",
-    "municipality": "Løten",
-    "products": [],
-    "website": null,
-    "lat": 60.757012,
-    "lon": 11.555445,
-    "address": "Østre Skogbygdvei 601",
-    "source": "https://www.hanen.no/bedrift/bakken-ovre-gaardsmat/",
-    "phone": "62 59 48 05 / 90512670",
-    "sources": [
-      {
-        "id": "hanen_3387",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/bakken-ovre-gaardsmat/"
-      },
-      {
-        "id": "hanen_83",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/bakken-ovre-gaardsmat/"
-      },
-      {
-        "id": 1313162937,
-        "kind": "osm"
-      }
-    ]
   },
   {
     "id": "hanen_4350",
@@ -14365,36 +16247,6 @@
     "phone": "48134899"
   },
   {
-    "id": "hanen_4191",
-    "name": "Gvarv Frukt&Bær",
-    "country": "Norway",
-    "region": "Telemark",
-    "municipality": "Gvarv",
-    "products": [],
-    "website": "https://visitbo.no/gvarv-frukt-baer/",
-    "lat": 59.382407,
-    "lon": 9.167988,
-    "address": "Strannavegen 90",
-    "source": "https://www.hanen.no/bedrift/gvarv-frukt-and-baer/",
-    "phone": "41276170",
-    "sources": [
-      {
-        "id": "hanen_4191",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/gvarv-frukt-and-baer/"
-      },
-      {
-        "id": "hanen_3047",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/gvarv-frukt-and-baer/"
-      },
-      {
-        "id": 1495929192,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
     "id": "hanen_4207",
     "name": "Hagvoll Gård",
     "country": "Norway",
@@ -14420,36 +16272,6 @@
     "lon": 5.423424,
     "address": "Hakallestranda",
     "source": "https://www.hanen.no/bedrift/hakallegarden-as/"
-  },
-  {
-    "id": "hanen_4255",
-    "name": "Haneborg gård",
-    "country": "Norway",
-    "region": "Akershus",
-    "municipality": "Drøbak",
-    "products": [],
-    "website": "https://tomtermais.no",
-    "lat": 59.687629,
-    "lon": 10.675517,
-    "address": "Haneborg gård Osloveien 160",
-    "source": "https://www.hanen.no/bedrift/haneborg-gaard/",
-    "phone": "90056525",
-    "sources": [
-      {
-        "id": "hanen_4255",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/haneborg-gaard/"
-      },
-      {
-        "id": "hanen_822",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/haneborg-gaard-tomtermais/"
-      },
-      {
-        "id": 11594169569,
-        "kind": "osm"
-      }
-    ]
   },
   {
     "id": "hanen_3893",
@@ -14977,36 +16799,6 @@
     "phone": "38397447"
   },
   {
-    "id": "hanen_3984",
-    "name": "Lofoten Gårdsysteri",
-    "country": "Norway",
-    "region": "Nordland",
-    "municipality": "Bøstad",
-    "products": [],
-    "website": null,
-    "lat": 68.253994,
-    "lon": 13.646748,
-    "address": "Saupstadveien 235",
-    "source": "https://www.hanen.no/bedrift/lofoten-gaardsysteri/",
-    "phone": "950 82 958",
-    "sources": [
-      {
-        "id": "hanen_3984",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/lofoten-gaardsysteri/"
-      },
-      {
-        "id": "hanen_110",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/lofoten-gaardsysteri/"
-      },
-      {
-        "id": 1877857604,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
     "id": "hanen_4172",
     "name": "Lofoten Wool & Art as",
     "country": "Norway",
@@ -15033,20 +16825,6 @@
     "address": "Holsjordet 42",
     "source": "https://www.hanen.no/bedrift/loftet-gardsbutikk-and-kaf/",
     "phone": "40002611"
-  },
-  {
-    "id": "hanen_3871",
-    "name": "Mannsverk Gård",
-    "country": "Norway",
-    "region": "Finnmark",
-    "municipality": "Tverrelvdalen",
-    "products": [],
-    "website": "https://Mannsverkgaard.no",
-    "lat": 69.92373,
-    "lon": 23.481835,
-    "address": "Romsdalveien 29",
-    "source": "https://www.hanen.no/bedrift/mannsverk-gaard/",
-    "phone": "48305113"
   },
   {
     "id": "hanen_4143",
@@ -15315,20 +17093,6 @@
     "phone": "46809798"
   },
   {
-    "id": "hanen_4303",
-    "name": "Potetrampa",
-    "country": "Norway",
-    "region": "Trøndelag",
-    "municipality": "Stjørdal",
-    "products": [],
-    "website": "https://Potetrampa.no",
-    "lat": 63.46317,
-    "lon": 11.02207,
-    "address": "Mellomriksvegen 581",
-    "source": "https://www.hanen.no/bedrift/potetrampa/",
-    "phone": "98673346"
-  },
-  {
     "id": "hanen_4221",
     "name": "Rabben Gård",
     "country": "Norway",
@@ -15524,31 +17288,6 @@
     "phone": "95185573"
   },
   {
-    "id": "hanen_3919",
-    "name": "Siloen Gardsbutikk AS",
-    "country": "Norway",
-    "region": "Telemark",
-    "municipality": "Kviteseid",
-    "products": [],
-    "website": "https://www.siloen.no/",
-    "lat": 59.459048,
-    "lon": 8.572174,
-    "address": "Bygdaråvegen 550",
-    "source": "https://www.hanen.no/bedrift/siloen-gardsbutikk-as/",
-    "phone": "92219166",
-    "sources": [
-      {
-        "id": "hanen_3919",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/siloen-gardsbutikk-as/"
-      },
-      {
-        "id": 11033282130,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
     "id": "hanen_4352",
     "name": "Sjøvold gårdsmeieri",
     "country": "Norway",
@@ -15710,36 +17449,6 @@
     ]
   },
   {
-    "id": "hanen_3939",
-    "name": "Stavsmarken Gård og Pølsemakeri",
-    "country": "Norway",
-    "region": "Nordland",
-    "municipality": "Vega",
-    "products": [],
-    "website": "https://stavsmarken.no",
-    "lat": 65.650645,
-    "lon": 11.906261,
-    "address": "Markaveien 34",
-    "source": "https://www.hanen.no/bedrift/stavsmarken-gaard-og-polsemakeri/",
-    "phone": "90882005",
-    "sources": [
-      {
-        "id": "hanen_3939",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/stavsmarken-gaard-og-polsemakeri/"
-      },
-      {
-        "id": "hanen_1173",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/stavsmarken-gaard-og-polsemakeri/"
-      },
-      {
-        "id": 8911499116,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
     "id": "hanen_3840",
     "name": "Steinvik Gårdsutsalg",
     "country": "Norway",
@@ -15836,69 +17545,6 @@
     "address": "Vågbøveien 399",
     "source": "https://www.hanen.no/bedrift/tingvoll-ull/",
     "phone": "+4793003808"
-  },
-  {
-    "id": "hanen_3949",
-    "name": "Tjamsland gård Martinsen",
-    "country": "Norway",
-    "region": "Agder",
-    "municipality": "Birkeland",
-    "products": [
-      "Meieriprodukter",
-      "Oster"
-    ],
-    "website": "https://Tjamsland.no",
-    "lat": 58.361479,
-    "lon": 8.283837,
-    "address": "Steinsvannsveien 242",
-    "source": "https://www.hanen.no/bedrift/tjamsland-gaard-martinsen/",
-    "phone": "47277739",
-    "sources": [
-      {
-        "id": "hanen_3949",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/tjamsland-gaard-martinsen/"
-      },
-      {
-        "id": "lokalmat_10801",
-        "kind": "lokalmat",
-        "url": "https://www.lokalmat.no/produsenter/tjamsland-ysteri/"
-      },
-      {
-        "id": 12078727573,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": "hanen_4277",
-    "name": "Tjønnås økogard",
-    "country": "Norway",
-    "region": "Telemark",
-    "municipality": "Sauland",
-    "products": [],
-    "website": "https://Www.tjonnas.no",
-    "lat": 59.639778,
-    "lon": 8.970832,
-    "address": "Tjønnåsvegen 284",
-    "source": "https://www.hanen.no/bedrift/tjonnaas-okogard/",
-    "phone": "91197667",
-    "sources": [
-      {
-        "id": "hanen_4277",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/tjonnaas-okogard/"
-      },
-      {
-        "id": "hanen_921",
-        "kind": "hanen",
-        "url": "https://www.hanen.no/bedrift/tjonnaas-okogard/"
-      },
-      {
-        "id": 13709717273,
-        "kind": "osm"
-      }
-    ]
   },
   {
     "id": "hanen_4105",
@@ -16057,329 +17703,6 @@
     "phone": "45477900"
   },
   {
-    "id": 422215208,
-    "name": "Vårsol gartneri",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 58.9530762,
-    "lon": 5.597826,
-    "address": null,
-    "sources": [
-      {
-        "id": 422215208,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 596354455,
-    "name": "Den Grøne Butikken",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 60.6518668,
-    "lon": 6.4377488,
-    "address": null,
-    "sources": [
-      {
-        "id": 596354455,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 1668803314,
-    "name": "Den Blinde Ku",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.6516471,
-    "lon": 10.6930613,
-    "address": null
-  },
-  {
-    "id": 1884908429,
-    "name": "Skeime Gårdsutsalg",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 58.0965081,
-    "lon": 6.6802279,
-    "address": null,
-    "sources": [
-      {
-        "id": 1884908429,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 2017935653,
-    "name": "Hasle Gårdsbutikk",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.7757076,
-    "lon": 10.6889203,
-    "address": null,
-    "sources": [
-      {
-        "id": 2017935653,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 2058231608,
-    "name": "Bergvang gårdsbutikk",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.8501963,
-    "lon": 10.4122137,
-    "address": null,
-    "sources": [
-      {
-        "id": 2058231608,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 2412997030,
-    "name": "Ulvik frukt & cideri",
-    "country": "Norway",
-    "region": "Vestland",
-    "municipality": "Ulvik",
-    "products": [],
-    "website": null,
-    "lat": 60.5752497,
-    "lon": 6.9391937,
-    "address": null
-  },
-  {
-    "id": 2627008955,
-    "name": "A-K Hillestad traktorservice",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 61.3047393,
-    "lon": 7.2141666,
-    "address": null
-  },
-  {
-    "id": 3125280722,
-    "name": "Skrattåsen Gård",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 64.073826,
-    "lon": 11.6128635,
-    "address": null,
-    "sources": [
-      {
-        "id": 3125280722,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 3813283807,
-    "name": "Vorpa Røkeri",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 63.136395,
-    "lon": 8.435968,
-    "address": null,
-    "sources": [
-      {
-        "id": 3813283807,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": "manual_kjaerland_gardsbutikk",
-    "name": "Kjærland gårdsbutikk",
-    "country": "Norway",
-    "region": "Vestland",
-    "municipality": "Voss",
-    "products": [],
-    "website": null,
-    "lat": 60.5307238,
-    "lon": 6.734827,
-    "address": null,
-    "source": null,
-    "sources": [
-      {
-        "id": "manual_kjaerland_gardsbutikk",
-        "kind": "seed"
-      },
-      {
-        "id": 4348427927,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 4449414417,
-    "name": "Fosmo Gard Sømna",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 65.3950247,
-    "lon": 12.2689747,
-    "address": null,
-    "sources": [
-      {
-        "id": 4449414417,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 5008196787,
-    "name": "Skånaliseter gårdsysteri",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 64.942502,
-    "lon": 13.582636,
-    "address": null,
-    "sources": [
-      {
-        "id": 5008196787,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 5046889946,
-    "name": "Grønnsaksbua",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 58.3388096,
-    "lon": 8.5925704,
-    "address": null,
-    "sources": [
-      {
-        "id": 5046889946,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 5307616518,
-    "name": "Kvås Gårdsutsalg",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 58.2445665,
-    "lon": 7.1867139,
-    "address": null,
-    "sources": [
-      {
-        "id": 5307616518,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 5307617514,
-    "name": "Nabostua gårdsmat | håndverk",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 58.3051237,
-    "lon": 7.8166253,
-    "address": null,
-    "sources": [
-      {
-        "id": 5307617514,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 6047622839,
-    "name": "Coop landbruk",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 58.7787799,
-    "lon": 5.6286103,
-    "address": null
-  },
-  {
-    "id": 6164379532,
-    "name": "Veierud Gårdsbutikk",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.605906,
-    "lon": 10.200785,
-    "address": null,
-    "sources": [
-      {
-        "id": 6164379532,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 7109506080,
-    "name": "Spiskammerset Haanshus Søndre",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 62.945325,
-    "lon": 10.196618,
-    "address": null,
-    "sources": [
-      {
-        "id": 7109506080,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
     "id": 7464178511,
     "name": "Jordbær fra Mysen",
     "country": "Norway",
@@ -16396,1022 +17719,6 @@
         "kind": "osm"
       }
     ]
-  },
-  {
-    "id": 7780929057,
-    "name": "Hokholt gård (booth)",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.770832,
-    "lon": 10.6688687,
-    "address": null,
-    "sources": [
-      {
-        "id": 7780929057,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 8178675396,
-    "name": "Sanden Gård",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "www.sandengard.no",
-    "lat": 63.344747,
-    "lon": 10.002199,
-    "address": null,
-    "sources": [
-      {
-        "id": 8178675396,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 8394056214,
-    "name": "Fjellstadgården",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.5992702,
-    "lon": 11.1167842,
-    "address": null,
-    "sources": [
-      {
-        "id": 8394056214,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 8728542227,
-    "name": "Sørmo gård",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 63.6148994,
-    "lon": 11.2717151,
-    "address": null,
-    "sources": [
-      {
-        "id": 8728542227,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 8911624197,
-    "name": "Bøndenes innkjøpslag",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 58.8350854,
-    "lon": 5.7321891,
-    "address": null,
-    "sources": [
-      {
-        "id": 8911624197,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 9385768348,
-    "name": "Haugen gård",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.7578568,
-    "lon": 9.5845386,
-    "address": null,
-    "sources": [
-      {
-        "id": 9385768348,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 9651279469,
-    "name": "Lunde Gardsmat AS",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 61.8761229,
-    "lon": 8.2958688,
-    "address": null,
-    "sources": [
-      {
-        "id": 3112457220,
-        "kind": "osm"
-      },
-      {
-        "id": 9651279469,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 9913086811,
-    "name": "Litlvea Gård",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 64.84947,
-    "lon": 11.404742,
-    "address": null,
-    "sources": [
-      {
-        "id": 9913086811,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 9965609516,
-    "name": "Folkvord gårdsutsalg",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 58.8412221,
-    "lon": 5.70324,
-    "address": null,
-    "sources": [
-      {
-        "id": 9965609516,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 10651400518,
-    "name": "Ringvold frukthage",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 60.1355247,
-    "lon": 10.2716659,
-    "address": null
-  },
-  {
-    "id": 10676331611,
-    "name": "Bringebærhagen",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 60.8698593,
-    "lon": 11.3018204,
-    "address": null,
-    "sources": [
-      {
-        "id": 10676331611,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 10859104348,
-    "name": "Årsland gardsutsalg",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 58.5827521,
-    "lon": 5.6479637,
-    "address": null,
-    "sources": [
-      {
-        "id": 10859104348,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 10859104349,
-    "name": "Vadland gårdsutsalg",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 58.5759865,
-    "lon": 5.6786817,
-    "address": null,
-    "sources": [
-      {
-        "id": 10859104349,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 10859130289,
-    "name": "Smaken av landet",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 58.6764862,
-    "lon": 5.5903418,
-    "address": null
-  },
-  {
-    "id": 10859170854,
-    "name": "Drivhuset",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 58.7404593,
-    "lon": 5.692251,
-    "address": null
-  },
-  {
-    "id": 11037805577,
-    "name": "Sanne Gård",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 65.3391581,
-    "lon": 12.2082392,
-    "address": null,
-    "sources": [
-      {
-        "id": 11037805577,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 11074684891,
-    "name": "Bringsverd Gård Gårdsbutikk",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://www.instagram.com/bringsverd_gard/",
-    "lat": 58.3759045,
-    "lon": 8.6239285,
-    "address": null,
-    "sources": [
-      {
-        "id": 11074684891,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 11161944536,
-    "name": "Nysæter Gård",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://nysaetergard.no/",
-    "lat": 63.424038,
-    "lon": 8.0520773,
-    "address": null,
-    "sources": [
-      {
-        "id": 11161944536,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 11161975139,
-    "name": "Villsaugården",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://villsaugaarden.no/",
-    "lat": 63.3817965,
-    "lon": 7.7941829,
-    "address": null,
-    "sources": [
-      {
-        "id": 11161975139,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 11443467893,
-    "name": "DalPro",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 63.6079684,
-    "lon": 8.8862872,
-    "address": null
-  },
-  {
-    "id": 11582008325,
-    "name": "Eikelund Gard",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 61.1510197,
-    "lon": 6.5384988,
-    "address": null
-  },
-  {
-    "id": 11589953124,
-    "name": "Ringeliatunet",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 60.6150883,
-    "lon": 10.3325532,
-    "address": null
-  },
-  {
-    "id": 11599457845,
-    "name": "Alvavoll Frukt & Sidergard",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 60.3229359,
-    "lon": 6.6597326,
-    "address": null
-  },
-  {
-    "id": 11679014120,
-    "name": "Åmnes Gårdsbutikk",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 66.7836332,
-    "lon": 13.3738576,
-    "address": null,
-    "sources": [
-      {
-        "id": 11679014120,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 11737465834,
-    "name": "MindeBua",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 63.4256825,
-    "lon": 7.8561178,
-    "address": null
-  },
-  {
-    "id": 11773939307,
-    "name": "Frafjord Gardsutsalg",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://www.lokalmat.no/produsenter/per-gunnar-frafjord/",
-    "lat": 58.843352,
-    "lon": 6.3047378,
-    "address": null
-  },
-  {
-    "id": 11800276848,
-    "name": "Høstadsand Gård",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://hostadsand.no/",
-    "lat": 63.4102877,
-    "lon": 10.1366875,
-    "address": null,
-    "sources": [
-      {
-        "id": 11800276848,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 12078755945,
-    "name": "Skåre Gård",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://skaregard.no",
-    "lat": 58.5930534,
-    "lon": 8.1331851,
-    "address": null,
-    "sources": [
-      {
-        "id": 12078755945,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 12188181501,
-    "name": "Nybo Regenerative Gård",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.4183443,
-    "lon": 11.6452405,
-    "address": null,
-    "sources": [
-      {
-        "id": 12188181501,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 12222816579,
-    "name": "Markedshagen i Ringebu",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://www.facebook.com/markedshageniringebu/",
-    "lat": 61.5305741,
-    "lon": 10.1401826,
-    "address": null
-  },
-  {
-    "id": 12443895124,
-    "name": "Nittedal Gårdsbutikk",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://www.nittedalgardsbutikk.no/",
-    "lat": 60.0227859,
-    "lon": 10.9279304,
-    "address": null,
-    "sources": [
-      {
-        "id": 12443895124,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 12556527662,
-    "name": "Kallhammarrampen",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://www.torsetbondegard.com/433894030/436926058",
-    "lat": 63.3169786,
-    "lon": 8.5918114,
-    "address": null
-  },
-  {
-    "id": 12878741111,
-    "name": "Tangen gard",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 61.8007354,
-    "lon": 10.2203326,
-    "address": null
-  },
-  {
-    "id": 12993308637,
-    "name": "Urkornbua",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.6221174,
-    "lon": 11.2821959,
-    "address": null
-  },
-  {
-    "id": 13074765415,
-    "name": "Berles Gårdsbutikk AS",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://www.berles.no/",
-    "lat": 59.6022734,
-    "lon": 10.4027931,
-    "address": null,
-    "sources": [
-      {
-        "id": 13074765415,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 13108428816,
-    "name": "Hjørnerød gårdsutsalg",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.231776,
-    "lon": 10.9306409,
-    "address": null,
-    "sources": [
-      {
-        "id": 13108428816,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 13436501247,
-    "name": "Gårdsbua",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://gaardsbua.no/",
-    "lat": 63.4679073,
-    "lon": 10.9549486,
-    "address": null,
-    "sources": [
-      {
-        "id": 13436501247,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 13589678090,
-    "name": "Lokalmat Telemark Bø",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.4114383,
-    "lon": 9.069686,
-    "address": null,
-    "sources": [
-      {
-        "id": 13589678090,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 13660067991,
-    "name": "MÖRT Gårdsbutikk",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.8792419,
-    "lon": 9.920079,
-    "address": null
-  },
-  {
-    "id": 13706867724,
-    "name": "Nordre Nes Fruktgard",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://nordrenes.no/utslagsstader-2",
-    "lat": 59.3775994,
-    "lon": 9.2200675,
-    "address": null
-  },
-  {
-    "id": 13706908520,
-    "name": "Gåra veibod",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://hylleblomstsaft.no/",
-    "lat": 59.4183704,
-    "lon": 9.1149905,
-    "address": null
-  },
-  {
-    "id": 13709331803,
-    "name": "Haug Gård",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 60.9045704,
-    "lon": 10.9294777,
-    "address": null
-  },
-  {
-    "id": 13742007783,
-    "name": "Røds Frukt",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://www.rodsfrukt.no",
-    "lat": 59.070377,
-    "lon": 10.2653986,
-    "address": null
-  },
-  {
-    "id": 254198418,
-    "name": "Frukthagen",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.7997289,
-    "lon": 10.2584922,
-    "address": null
-  },
-  {
-    "id": 265437750,
-    "name": "Brattlia Økogård",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://brattlia.no",
-    "lat": 64.304211,
-    "lon": 11.235017,
-    "address": null,
-    "sources": [
-      {
-        "id": 265437750,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 370013373,
-    "name": "Vestre Bjølsund gårdsbutikk",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.3944415,
-    "lon": 10.7303809,
-    "address": null,
-    "sources": [
-      {
-        "id": 370013373,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 500253261,
-    "name": "Grønnsaksbua",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 58.1554341,
-    "lon": 7.0996365,
-    "address": null,
-    "sources": [
-      {
-        "id": 500253261,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 555842110,
-    "name": "Stretarneset",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 68.6735599,
-    "lon": 14.9824258,
-    "address": null
-  },
-  {
-    "id": 623799072,
-    "name": "Finnskjeggsletta",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 62.6050596,
-    "lon": 9.4337725,
-    "address": null
-  },
-  {
-    "id": 623799074,
-    "name": "Nylandet",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 62.606274,
-    "lon": 9.4345771,
-    "address": null
-  },
-  {
-    "id": 627095696,
-    "name": "Tøftan",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 62.6050624,
-    "lon": 9.4307974,
-    "address": null,
-    "sources": [
-      {
-        "id": 627095696,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 627095697,
-    "name": "skinnset",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 62.6061567,
-    "lon": 9.4370859,
-    "address": null,
-    "sources": [
-      {
-        "id": 627095697,
-        "kind": "osm"
-      },
-      {
-        "id": 627095699,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 627097695,
-    "name": "Joåkern",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 62.6012712,
-    "lon": 9.4291434,
-    "address": null,
-    "sources": [
-      {
-        "id": 627097695,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 627097696,
-    "name": "Vetlekra",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 62.6013078,
-    "lon": 9.4310953,
-    "address": null
-  },
-  {
-    "id": 627097697,
-    "name": "Fallekra",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 62.600143,
-    "lon": 9.4340912,
-    "address": null
-  },
-  {
-    "id": 627097698,
-    "name": "Rypstuggusletta",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 62.6050028,
-    "lon": 9.4363141,
-    "address": null
-  },
-  {
-    "id": 674946055,
-    "name": "Manglerud skoles skolehage",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.8940961,
-    "lon": 10.8259416,
-    "address": null
-  },
-  {
-    "id": 698710857,
-    "name": "Séchoir à morue",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 68.2804252,
-    "lon": 14.2623449,
-    "address": null,
-    "sources": [
-      {
-        "id": 698710857,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 888858034,
-    "name": "Myra",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.045233,
-    "lon": 6.0499798,
-    "address": null
-  },
-  {
-    "id": 929239301,
-    "name": "Smågardshonning",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 60.6451512,
-    "lon": 10.682954,
-    "address": null,
-    "sources": [
-      {
-        "id": 929239301,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 938545055,
-    "name": "Lerøy Midt",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 63.5115855,
-    "lon": 9.081777,
-    "address": null,
-    "sources": [
-      {
-        "id": 938545055,
-        "kind": "osm"
-      }
-    ]
-  },
-  {
-    "id": 956057666,
-    "name": "Salaks Settefisk",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://www.salaks.no/",
-    "lat": 68.9087846,
-    "lon": 17.7164071,
-    "address": null
-  },
-  {
-    "id": 1495934453,
-    "name": "Poteter og Egg",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.4076026,
-    "lon": 8.9480661,
-    "address": null
-  },
-  {
-    "id": 1496790021,
-    "name": "Honningbua Sauland",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://honningbua.as/",
-    "lat": 59.6197604,
-    "lon": 8.874819,
-    "address": null
-  },
-  {
-    "id": 1496791467,
-    "name": "Honningbua Notodden",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://honningbua.as/",
-    "lat": 59.5645089,
-    "lon": 9.2235137,
-    "address": null
-  },
-  {
-    "id": 1496791645,
-    "name": "Honningbua Aarnes",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": "https://honningbua.as/",
-    "lat": 59.3672253,
-    "lon": 9.1793539,
-    "address": null
-  },
-  {
-    "id": 19084966,
-    "name": "Hjorteholen",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.0457646,
-    "lon": 6.0456547,
-    "address": null
   },
   {
     "id": "lokalmat_12187",
@@ -17545,18 +17852,6 @@
         "url": "https://www.lokalmat.no/produsenter/vik-gard/"
       }
     ]
-  },
-  {
-    "id": 13961880858,
-    "name": "Alpakkalia",
-    "country": "Norway",
-    "region": null,
-    "municipality": "Selbu",
-    "products": [],
-    "website": "https://alpakkalia.no/",
-    "lat": 63.2064765,
-    "lon": 11.1235832,
-    "address": "Liavegen"
   },
   {
     "id": "lokalmat_11082",
@@ -18879,137 +19174,6 @@
     "source": "https://www.shops1000.com/NO/R%C3%B8yken/100905675485559/P%C3%A5-Engen-g%C3%A5rd"
   },
   {
-    "id": 14070744101,
-    "name": "Egeland Familiegård",
-    "country": "Norway",
-    "region": null,
-    "municipality": "Kvinesdal",
-    "products": [],
-    "website": "https://norskegarder.no/egeland-familiegard",
-    "lat": 58.3017381,
-    "lon": 6.9477527,
-    "address": "Egelandsletta 23",
-    "phone": "+47 992 77 923",
-    "source": "https://www.openstreetmap.org/node/14070744101",
-    "sources": [
-      {
-        "id": 14070744101,
-        "kind": "osm",
-        "url": "https://www.openstreetmap.org/node/14070744101"
-      }
-    ]
-  },
-  {
-    "id": 14019555980,
-    "name": "Grimset Gård",
-    "country": "Norway",
-    "region": null,
-    "municipality": "Løten",
-    "products": [],
-    "website": "https://www.grimset.no/",
-    "lat": 60.7986593,
-    "lon": 11.262329,
-    "address": "Kongsvegen 736",
-    "source": "https://www.openstreetmap.org/node/14019555980",
-    "sources": [
-      {
-        "id": 14019555980,
-        "kind": "osm",
-        "url": "https://www.openstreetmap.org/node/14019555980"
-      }
-    ]
-  },
-  {
-    "id": 14082016270,
-    "name": "Gårdsbutikk Fokhol",
-    "country": "Norway",
-    "region": null,
-    "municipality": "Stange",
-    "products": [],
-    "website": null,
-    "lat": 60.7230497,
-    "lon": 11.1544065,
-    "address": "Fokholgutua 216",
-    "openingHours": "Mo-Su 09:00-20:00",
-    "source": "https://www.openstreetmap.org/node/14082016270",
-    "sources": [
-      {
-        "id": 14082016270,
-        "kind": "osm",
-        "url": "https://www.openstreetmap.org/node/14082016270"
-      }
-    ]
-  },
-  {
-    "id": 14084416353,
-    "name": "Ilåven",
-    "country": "Norway",
-    "region": null,
-    "municipality": "Kongsberg",
-    "products": [],
-    "website": null,
-    "lat": 59.6067144,
-    "lon": 9.7298449,
-    "address": "Landeveien 6",
-    "phone": "+47 902 24 904",
-    "openingHours": "Th 12:00-17:00; Fr 12:00-18:00; Sa 15:00-18:00",
-    "source": "https://www.openstreetmap.org/node/14084416353",
-    "sources": [
-      {
-        "id": 14084416353,
-        "kind": "osm",
-        "url": "https://www.openstreetmap.org/node/14084416353"
-      }
-    ]
-  },
-  {
-    "id": 1546906289,
-    "name": "Kristins Gårdsutsalg",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 58.1675523,
-    "lon": 7.5564809,
-    "address": null,
-    "source": "https://www.openstreetmap.org/way/1546906289",
-    "sources": [
-      {
-        "id": 1546906289,
-        "kind": "osm",
-        "url": "https://www.openstreetmap.org/way/1546906289"
-      },
-      {
-        "id": 1546906296,
-        "kind": "osm",
-        "url": "https://www.openstreetmap.org/way/1546906296"
-      }
-    ]
-  },
-  {
-    "id": 6341734271,
-    "name": "Ullandhaug gårdsbutikk",
-    "country": "Norway",
-    "region": "Rogaland",
-    "municipality": "Stavanger",
-    "products": [],
-    "website": "https://www.ullandhauggardsbutikk.no/",
-    "lat": 58.9712684,
-    "lon": 5.7391782,
-    "address": "Verksgata 13",
-    "phone": "+47 908 13 588",
-    "openingHours": "Mo-Fr 10:00-18:00, Sa 10:00-17:00",
-    "source": "https://www.openstreetmap.org/node/6341734271",
-    "sources": [
-      {
-        "id": 6341734271,
-        "kind": "osm",
-        "url": "https://www.openstreetmap.org/node/6341734271"
-      }
-    ]
-  },
-  {
     "id": "manual_ullandhaug_gardsbutikk_ullandhaugveien",
     "name": "Ullandhaug gårdsbutikk",
     "country": "Norway",
@@ -19028,46 +19192,6 @@
         "id": "manual_ullandhaug_gardsbutikk_ullandhaugveien",
         "kind": "seed",
         "url": "https://www.ullandhauggardsbutikk.no/"
-      }
-    ]
-  },
-  {
-    "id": 6346766473,
-    "name": "Gardsbutikken & gartneriet",
-    "country": "Norway",
-    "region": null,
-    "municipality": "Aurland",
-    "products": [],
-    "website": "https://www.sjh.vgs.no/",
-    "lat": 60.9036411,
-    "lon": 7.2003773,
-    "address": null,
-    "source": "https://www.openstreetmap.org/node/6346766473",
-    "sources": [
-      {
-        "id": 6346766473,
-        "kind": "osm",
-        "url": "https://www.openstreetmap.org/node/6346766473"
-      }
-    ]
-  },
-  {
-    "id": 14070450577,
-    "name": "Hjelmark Gård - Jordbær og ved",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.5545654,
-    "lon": 11.2460586,
-    "address": null,
-    "source": "https://www.openstreetmap.org/node/14070450577",
-    "sources": [
-      {
-        "id": 14070450577,
-        "kind": "osm",
-        "url": "https://www.openstreetmap.org/node/14070450577"
       }
     ]
   },
@@ -19615,51 +19739,13 @@
     "seasonal": "yes"
   },
   {
-    "id": "manual_haugerud_gaard_ovre_eiker",
-    "name": "Haugerud Gård",
-    "country": "Norway",
-    "region": "Buskerud",
-    "municipality": "Øvre Eiker",
-    "products": [],
-    "website": "https://haugerudregenerativ.no/om-haugerud-gard/",
-    "lat": 59.734824,
-    "lon": 9.952204,
-    "address": "Haugerudveien 17, 3302 Hokksund",
-    "source": "https://haugerudregenerativ.no/",
-    "sources": [
-      {
-        "id": "manual_haugerud_gaard_ovre_eiker",
-        "kind": "seed"
-      },
-      {
-        "id": "manual_haugerud_gaard_ovre_eiker",
-        "kind": "directory:Rett fra Bonden",
-        "url": "https://rettfrabonden.com/produsent/haugerud-gard"
-      },
-      {
-        "id": "14433977841",
-        "kind": "osm",
-        "url": "https://www.openstreetmap.org/node/14433977841"
-      },
-      {
-        "id": "manual_haugerud_gaard_ovre_eiker",
-        "kind": "manual:owner-request-2026-12-22",
-        "url": "https://haugerudregenerativ.no/om-haugerud-gard/"
-      }
-    ],
-    "sales_channel": [
-      "reko"
-    ],
-    "seasonal": "unknown"
-  },
-  {
     "id": "manual_sondre_roine_gaard_lier",
     "name": "Søndre Røine Gård",
     "country": "Norway",
     "region": "Buskerud",
     "municipality": "Lier",
     "products": [],
-    "website": "https://sondreroine.no/",
+    "website": null,
     "lat": 59.9347795,
     "lon": 10.26853,
     "address": "Røineveien 20",
@@ -19941,7 +20027,7 @@
     "region": "Innlandet",
     "municipality": "Gausdal",
     "products": [],
-    "website": "https://jotunheimfisk.no/",
+    "website": null,
     "lat": 61.410218,
     "lon": 9.562296,
     "address": "Espedalsvegen 1460",
@@ -21311,34 +21397,6 @@
     "seasonal": "yes"
   },
   {
-    "id": "manual_kroken_fjordgard_luster",
-    "name": "Kroken Fjordgard",
-    "country": "Norway",
-    "region": "Vestland",
-    "municipality": "Luster",
-    "products": [],
-    "website": "https://www.krokenfjordgard.com/",
-    "lat": 61.338453,
-    "lon": 7.397478,
-    "address": "Sørsidevegen 2286",
-    "source": "https://www.krokenfjordgard.com/",
-    "sources": [
-      {
-        "id": "manual_kroken_fjordgard_luster",
-        "kind": "seed"
-      },
-      {
-        "id": "manual_kroken_fjordgard_luster",
-        "kind": "directory:Tuni",
-        "url": "https://tuni.no/gardsutsalg/vestland/kroken-fjordgard"
-      }
-    ],
-    "sales_channel": [
-      "gardsbutikk"
-    ],
-    "seasonal": "unknown"
-  },
-  {
     "id": "manual_lundemannsverk_paa_stord_stord",
     "name": "Lundemannsverk på Stord",
     "country": "Norway",
@@ -22124,38 +22182,6 @@
     "seasonal": "yes"
   },
   {
-    "id": "manual_kryssgaarden_helgeroa_larvik_larvik",
-    "name": "Kryssgaarden",
-    "country": "Norway",
-    "region": "Vestfold",
-    "municipality": "Larvik",
-    "products": [],
-    "website": "https://www.kryssgaarden.no/",
-    "lat": 59.0068984,
-    "lon": 9.9087271,
-    "address": "Berviveien 39",
-    "source": "https://www.kryssgaarden.no/utsalgssteder",
-    "sources": [
-      {
-        "id": "manual_kryssgaarden_helgeroa_larvik_larvik",
-        "kind": "seed"
-      },
-      {
-        "id": "manual_kryssgaarden_helgeroa_larvik_larvik",
-        "kind": "directory:Rett fra Bonden",
-        "url": "https://rettfrabonden.com/produsent/kryssgaarden-helgeroa-larvik"
-      },
-      {
-        "id": 12999340403,
-        "kind": "osm"
-      }
-    ],
-    "sales_channel": [
-      "gardsbutikk"
-    ],
-    "seasonal": "yes"
-  },
-  {
     "id": "manual_nordre_bergan_gaard_sandefjord_sandefjord",
     "name": "Nordre Bergan Gård",
     "country": "Norway",
@@ -22523,78 +22549,5 @@
       "gardsbutikk"
     ],
     "seasonal": "unknown"
-  },
-  {
-    "id": "manual_fabro_hage_oslo",
-    "name": "Fåbro Hage",
-    "country": "Norway",
-    "region": "Oslo",
-    "municipality": "Oslo",
-    "products": [
-      "Grønnsaker",
-      "Urter"
-    ],
-    "website": "https://ccvest.no/event/gardsmarked-i-fabro-hage-7/",
-    "lat": 59.919454,
-    "lon": 10.630777,
-    "address": "Mustads vei 12, 0283 Oslo",
-    "openingHours": "Torsdager i sesongen",
-    "source": "https://www.openstreetmap.org/node/14172616715",
-    "sources": [
-      {
-        "id": "manual_fabro_hage_oslo",
-        "kind": "seed"
-      },
-      {
-        "id": "14172616715",
-        "kind": "osm",
-        "url": "https://www.openstreetmap.org/node/14172616715"
-      },
-      {
-        "id": "manual_fabro_hage_oslo",
-        "kind": "manual:owner-request-2026-12-22",
-        "url": "https://ccvest.no/event/gardsmarked-i-fabro-hage-7/"
-      }
-    ],
-    "sales_channel": [
-      "gardsbutikk"
-    ],
-    "seasonal": "yes"
-  },
-  {
-    "id": "manual_asker_johnys_pies",
-    "name": "Johny's Pies",
-    "country": "Norway",
-    "region": "Akershus",
-    "municipality": "Asker",
-    "products": [
-      "Paier"
-    ],
-    "website": "https://johnyspies.no/",
-    "lat": 59.615906,
-    "lon": 10.467964,
-    "address": "Nordjordet 2, 3490 Klokkarstua",
-    "openingHours": "06–24 hver dag",
-    "source": "https://johnyspies.no/",
-    "sources": [
-      {
-        "id": "manual_asker_johnys_pies",
-        "kind": "seed"
-      },
-      {
-        "id": "14093764801",
-        "kind": "osm",
-        "url": "https://www.openstreetmap.org/node/14093764801"
-      },
-      {
-        "id": "manual_asker_johnys_pies",
-        "kind": "manual:owner-request-2026-12-22",
-        "url": "https://johnyspies.no/"
-      }
-    ],
-    "sales_channel": [
-      "gardsbutikk"
-    ],
-    "seasonal": "no"
   }
 ]
