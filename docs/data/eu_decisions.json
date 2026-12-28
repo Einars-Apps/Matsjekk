@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-28",
   "window_years": 3,
   "items": [
+    {
+      "date": "2026-12-18",
+      "title": "EFSA opprettholder sikkerhetskonklusjonen for 3-NOP (Bovaer) for melkekyr",
+      "type": "Publisert vitenskapelig uttalelse",
+      "topic": "Bovaer",
+      "summary": "EFSA Journal 2026;24(12):e11374, «Safety of 3-nitrooxypropanol for dairy cows and cows for reproduction (4c1)», ble publisert 18. desember 2026 (EFSA-Q-2026-00024). Bakgrunnen er en ny vurdering av sikkerheten for 3-NOP hos melkekyr og kyr til reproduksjon. FEEDAP-panelet konkluderer at det ikke finnes vesentlige bevis for skadevirkninger hos melkekyr som får 3-NOP som begrunner å revurdere konklusjonene i den tidligere uttalelsen om sikkerhet for målartene. Litteraturen viste at 3-NOP under noen forhold kan redusere tørrstoffopptaket, i noen tilfeller med redusert tilvekst eller melkeytelse, men effektene var ikke konsistente og ikke knyttet til konsistente skadevirkninger på helse, reproduksjon eller velferd. Panelet anbefaler overvåking etter markedsføring, særlig av langtidseffekter på ytelse, reproduksjon, helse, atferd og velferd. Godkjenningen (EU) 2022/565 gjelder fortsatt. Uttalelsen endrer ingen merkefarge i appen.",
+      "url": "https://doi.org/10.2903/j.efsa.2026.11374",
+      "source": "EFSA"
+    },
     {
       "date": "2026-11-25",
       "title": "Kommisjonen fornyer godkjenningen av GM-soya MON 87769 (mat og fôr)",
@@ -46,15 +55,6 @@
       "summary": "Konsolidert versjon av regelverket for 3-NOP i fôr ble oppdatert i EUR-Lex. Dette er referansegrunnlag for status i appen.",
       "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02022R0565-20260205",
       "source": "EUR-Lex"
-    },
-    {
-      "date": "2026-02-03",
-      "title": "EFSA revurderer sikkerheten ved 3-NOP (Bovaer) for melkekyr",
-      "type": "Pågående publisering (uttalelse ikke publisert)",
-      "topic": "Bovaer",
-      "summary": "Etter danske rapporter om fordøyelses- og stoffskifteproblemer hos melkekyr fikk EFSA mandat fra Kommisjonen til å vurdere om godkjenningen av 3-NOP fortsatt oppfyller kravene til sikkerhet for målartene (EFSA-Q-2026-00024). EFSA samlet inn data 3.2.–10.4.2026. Uttalelsen var planlagt 30.6.2026, men fristen ble utsatt til 30.11.2026. Lest 30.11.2026: Open EFSA viser status «Publishing» fra 25.11.2026, frist 30.11.2026, og «No Output has been formed yet». Ingen uttalelse er publisert. Godkjenningen gjelder fortsatt i mellomtiden, og ingen farge er endret.",
-      "url": "https://open.efsa.europa.eu/questions/EFSA-Q-2026-00024",
-      "source": "EFSA"
     },
     {
       "date": "2024-02-07",

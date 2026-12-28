@@ -251,7 +251,7 @@ const List<BovaerProcessorStatus> bovaerProcessorStatuses = [
     sources: [
       BovaerSource(url: 'https://mgtp.dk/nyheder/2026/sep/udvidede-muligheder-for-at-undtage-koeer-fra-fodring-med-metanreduce-rende-foder-fra-oktober-2026', date: '2026-09-30', note: 'Krav i 2026: Bovaer 80 dager/år for konvensjonelle besetninger >50 årskyr; utvidet unntak fra okt. 2026.'),
       BovaerSource(url: 'https://www.sgav.dk/alle-nyheder/nyheder/2026/okt/ny-tilskudsordning-til-at-bruge-metanreducerende-foder-i-2027', date: '2026-10-08', note: '80-dagerskravet med 3-NOP fortsetter i 2027 for konvensjonelle besetninger med over 50 kyr. Tilskuddet gjelder bare frivillig bruk utover de 80 dagene, ikke selve kravet.'),
-      BovaerSource(url: 'https://foedevarestyrelsen.dk/foder/markedsfoering-af-foder/fodertilsaetningsstoffer/bovaer', date: 'udatert (lest 2026-10-25)', note: 'Danske studier 2026-2028; første undersøkelse kunne verken påvise eller avvise sammenheng; neste delresultater 2027; EFSA ventes slutten av 2026.'),
+      BovaerSource(url: 'https://foedevarestyrelsen.dk/foder/markedsfoering-af-foder/fodertilsaetningsstoffer/bovaer', date: 'udatert (lest 2026-12-28)', note: 'Danske studier 2026-2028; første undersøkelse kunne verken påvise eller avvise sammenheng; neste delresultater 2027; EFSA ventes slutten av 2026. Siden sier fortsatt per 28.12.2026 at EFSA ventes slutten av 2026, men EFSA publiserte uttalelsen 18.12.2026.'),
       BovaerSource(url: 'https://dca.au.dk/aktuelt/nyheder/vis/artikel/ny-rapport-om-bovaer-ingen-samlet-stigning-i-doedelighed-eller-fald-i-maelkeydelse', date: '2026-05-01', note: 'AU-rapport (73 besetninger): ingen samlet økning i dødelighet/fall i ytelse, men alvorlige enkeltbesetninger og åpne spørsmål.'),
     ],
     noteNb: 'Lovkrav i 2026: Bovaer 80 dager/år (eller fettalternativ) for konvensjonelle besetninger >50 årskyr; unntak for syke dyr. Økologisk unntatt. SGAV 08.10.2026: 80-dagerskravet med 3-NOP fortsetter i 2027 uten kompensasjon for selve kravet. Tilskuddet gjelder bare frivillig bruk utover de 80 dagene.',
@@ -321,7 +321,7 @@ const List<BovaerProcessorStatus> bovaerProcessorStatuses = [
     statusDate: '2022-04-20',
     sources: [
       BovaerSource(url: 'https://our-company.dsm-firmenich.com/en/our-company/news/press-releases/legacy-archive/2022/arla-foods-and-dsm-start-large-scale-on-farm-pilot-to-reduce-greenhouse-gas-emissions.html', date: '2022-04-20', note: 'Arla/DSM-pilot: 10 000 kyr, 50+ gårder i Danmark, Sverige og Tyskland.'),
-      BovaerSource(url: 'https://www.arla.se/produkter/yoggi/', date: 'udatert (lest 2026-11-02)', note: 'Yoggi er et Arla-merke. Produktsidene oppgir svensk melk (Sverigekannan).'),
+      BovaerSource(url: 'https://www.arla.se/produkter/yoggi/', date: 'udatert (lest 2026-11-02)', note: 'Siden presenterer Yoggi som et Arla-merke, men oppgir ikke melkens opprinnelsesland og nevner ikke Sverigekannan.'),
     ],
     noteNb: 'Inngikk i 2022-piloten; nåværende bruk i Sverige ukjent / ikke dokumentert. Yoggi, Bregott, Keso, Finello og Arla Ko følger samme vurdering.',
   ),
@@ -431,12 +431,14 @@ const List<BovaerProcessorStatus> bovaerProcessorStatuses = [
     status: 'stoppet',
     appColor: 'yellow',
     producedBefore: '2026-02-09',
-    statusDate: '2026-02-09',
+    statusDate: '2026-12-21',
     sources: [
-      BovaerSource(url: 'https://www.valio.fi/artikkelit/tietoa-bovaer-rehunlisasta/', date: '2026-02-09', note: 'Valio stanser Bovaer-piloten (noen titalls gårder siden 2022) i påvente av EFSA.'),
+      BovaerSource(url: 'https://www.valio.fi/artikkelit/tietoa-bovaer-rehunlisasta/', date: '2026-12-21', note: 'Siden er datert 21.12.2026 med tittelen «EFSA:n uudelleen arvioinnin tulokset 3-NOPin käytöstä». Valio skriver at EFSA publiserte uttalelsen 18.12.2026, at Valio går gjennom rapporten før de kommenterer nærmere, at 3-NOP ikke er i bruk på Valios melkegårder, og at Valio foreløpig ikke har noe nytt å fortelle. Siden sier fortsatt at piloten på noen titalls gårder ble avbrutt på grunn av EFSAs revurdering, men nevner ikke lenger 9.2.2026 eller 2022.'),
+      BovaerSource(url: 'https://www.maaseuduntulevaisuus.fi/maatalous/9c807679-074a-40b9-89f7-3153875a9e85', date: '2026-02-09', note: 'Publisert 09.02.2026: Valio har besluttet å avbryte piloten.'),
+      BovaerSource(url: 'https://yle.fi/a/74-20209307', date: '2026-02-10', note: 'Pilot på noen titalls gårder siden 2022, avbrytes inntil videre i påvente av EFSA. Maaseudun Tulevaisuus meldte det først.'),
       BovaerSource(url: 'https://www.atria.fi/vastuullista-ruokaa/boaver/', date: 'udatert (lest 2026-10-31)', note: 'Atria: Valio stanset Bovaer i februar 2026.'),
     ],
-    noteNb: 'Pilot på noen titalls gårder siden 2022, stanset 9.2.2026 i påvente av EFSA.',
+    noteNb: 'Pilot på noen titalls gårder siden 2022, stanset 9.2.2026 i påvente av EFSA. Valio 21.12.2026: 3-NOP er ikke i bruk på Valios melkegårder, og Valio går gjennom EFSA-rapporten.',
   ),
   BovaerProcessorStatus(
     id: 'it_parmalat',
@@ -499,6 +501,21 @@ const List<BovaerProcessorStatus> bovaerProcessorStatuses = [
       BovaerSource(url: 'https://www.soilassociation.org/news-events-and-resources/latest-news-and-insight/soil-association-response-to-questions-about-bovaer-and-organic/', date: '2024-12-02', note: 'Bovaer er ikke tillatt i økologisk produksjon; Arlas økologiske melk holdes adskilt og revideres.'),
     ],
     noteNb: 'Bovaer er ikke tillatt i økologisk drift, og økologiske danske besetninger er unntatt fra kravet.',
+  ),
+  BovaerProcessorStatus(
+    id: 'dk_thise',
+    company: 'Thise Mejeri',
+    country: 'DK',
+    aliases: ['thise'],
+    role: 'processor',
+    status: 'ikke_tillatt',
+    appColor: 'green',
+    producedBefore: null,
+    statusDate: 'udatert',
+    sources: [
+      BovaerSource(url: 'https://thise.dk/', date: 'udatert (lest 2026-12-28)', note: 'Avsnitt «Får Thises køer Bovaer?»: økologiske kyr får ikke Bovaer i fôret; Thise-produkter lages fortsatt av økologisk melk fra kyr som ikke fôres med Bovaer; Bovaer er ikke tillatt i økologisk drift. Forsiden sier også at alle melkeleverandører til Thise er økologiske.'),
+    ],
+    noteNb: 'Økologiske kyr får ikke Bovaer i fôret. Thise-produkter lages fortsatt av økologisk melk fra kyr som ikke fôres med Bovaer. Bovaer er ikke tillatt i økologisk drift. Alle melkeleverandører til Thise er økologiske.',
   ),
   BovaerProcessorStatus(
     id: 'gb_muller',

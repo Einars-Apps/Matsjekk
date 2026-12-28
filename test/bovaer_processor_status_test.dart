@@ -40,6 +40,19 @@ void main() {
     expect(bovaerProducedBeforeTextNb(tine), contains('22.01.2026'));
   });
 
+  test('Thise is green and Valio stays yellow with 2026-02-09', () {
+    final thise = bovaerProcessorStatuses.firstWhere((e) => e.id == 'dk_thise');
+    expect(thise.appColor, 'green');
+    expect(thise.status, 'ikke_tillatt');
+    expect(thise.producedBefore, isNull);
+
+    final valio = bovaerProcessorStatuses.firstWhere((e) => e.id == 'fi_valio');
+    expect(valio.appColor, 'yellow');
+    expect(valio.status, 'stoppet');
+    expect(valio.producedBefore, '2026-02-09');
+    expect(bovaerProducedBeforeTextNb(valio), contains('09.02.2026'));
+  });
+
   test('whole-word matching avoids false hits', () {
     expect(findBovaerProcessorStatuses('Valentine sjokolade', country: 'NO'), isEmpty);
     expect(findBovaerProcessorStatuses('TINE Lettmelk', country: 'NO').map((e) => e.id),
