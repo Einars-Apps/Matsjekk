@@ -441,13 +441,29 @@
     "id": 7858461085,
     "name": "Egge Gård",
     "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 59.8152196,
-    "lon": 10.2207988,
-    "address": null
+    "region": "Buskerud",
+    "municipality": "LIER",
+    "products": [
+      "Alkoholholdige drikker",
+      "Drikkevarer"
+    ],
+    "website": "https://egge.as/",
+    "lat": 59.815023,
+    "lon": 10.221217,
+    "address": "Baneveien 16, 3405 Lier",
+    "source": "https://www.openstreetmap.org/node/7858461085",
+    "phone": "94094085",
+    "sources": [
+      {
+        "id": "lokalmat_11027",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/egge-gard/"
+      },
+      {
+        "id": 7858461085,
+        "kind": "osm"
+      }
+    ]
   },
   {
     "id": "hanen_4115",
@@ -1684,41 +1700,34 @@
     "seasonal": "yes"
   },
   {
-    "id": 14174901821,
-    "name": "Unas mat av kjærlighet",
+    "id": "hanen_4385",
+    "name": "Eplet Bed & Apple",
     "country": "Norway",
-    "region": null,
-    "municipality": null,
+    "region": "Vestland",
+    "municipality": "Solvorn",
     "products": [],
-    "website": null,
-    "lat": 59.347128,
-    "lon": 10.685235,
-    "address": null,
-    "openingHours": "24/7"
-  },
-  {
-    "id": 14175883125,
-    "name": "Eplet",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 61.3017945,
-    "lon": 7.2435933,
-    "address": null
-  },
-  {
-    "id": 14203397831,
-    "name": "Vingarden på Jølst",
-    "country": "Norway",
-    "region": null,
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 61.5421922,
-    "lon": 6.3407339,
-    "address": null
+    "website": "https://www.eplet.no",
+    "lat": 61.3018,
+    "lon": 7.243652,
+    "address": "Haugen 15A, 6879 Solvorn",
+    "source": "https://www.hanen.no/bedrift/eplet-bed-and-apple/",
+    "phone": "416 49 469",
+    "sources": [
+      {
+        "id": "hanen_4385",
+        "kind": "hanen",
+        "url": "https://www.hanen.no/bedrift/eplet-bed-and-apple/"
+      },
+      {
+        "id": "lokalmat_11795",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/eplet/"
+      },
+      {
+        "id": 14175883125,
+        "kind": "osm"
+      }
+    ]
   },
   {
     "id": "hanen_4303",
@@ -3441,7 +3450,19 @@
     "lon": 10.397602158275514,
     "address": "Tenvikveien 11",
     "source": "https://www.lokalmat.no/produsenter/brodrene-freberg-da/",
-    "phone": "90090726"
+    "phone": "90090726",
+    "sources": [
+      {
+        "id": "lokalmat_12216",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/brodrene-freberg-da/"
+      },
+      {
+        "id": "lokalmat_11274",
+        "kind": "lokalmat",
+        "url": "https://www.lokalmat.no/produsenter/hvasser-asparges-fra-frebergs/"
+      }
+    ]
   },
   {
     "id": "lokalmat_11181",
@@ -3728,20 +3749,6 @@
     "address": "Grannessletta 100B",
     "source": "https://www.lokalmat.no/produsenter/como-mexico/",
     "phone": "41442890"
-  },
-  {
-    "id": "lokalmat_12514",
-    "name": "Cookieverket",
-    "country": "Norway",
-    "region": "Vestland",
-    "municipality": "Os",
-    "products": [],
-    "website": null,
-    "lat": 60.1418147,
-    "lon": 5.433532599999999,
-    "address": "Halhjemsmarka 161",
-    "source": "https://www.lokalmat.no/produsenter/cookieverket/",
-    "phone": "95231190"
   },
   {
     "id": "lokalmat_12202",
@@ -4257,23 +4264,6 @@
     "phone": "90738833"
   },
   {
-    "id": "lokalmat_11027",
-    "name": "Egge Gård",
-    "country": "Norway",
-    "region": "Buskerud",
-    "municipality": "LIER",
-    "products": [
-      "Alkoholholdige drikker",
-      "Drikkevarer"
-    ],
-    "website": null,
-    "lat": 59.81,
-    "lon": 10.22,
-    "address": "Baneveien 16",
-    "source": "https://www.lokalmat.no/produsenter/egge-gard/",
-    "phone": "94094085"
-  },
-  {
     "id": "lokalmat_11107",
     "name": "Eggen Gardsysteri",
     "country": "Norway",
@@ -4654,20 +4644,6 @@
     "address": "",
     "source": "https://www.lokalmat.no/produsenter/epleblomsten-as/",
     "phone": "40222210"
-  },
-  {
-    "id": "lokalmat_11795",
-    "name": "Eplet",
-    "country": "Norway",
-    "region": "Vestland",
-    "municipality": "Solvorn",
-    "products": [],
-    "website": null,
-    "lat": 61.3,
-    "lon": 7.2,
-    "address": "Haugen 15a",
-    "source": "https://www.lokalmat.no/produsenter/eplet/",
-    "phone": "41649469"
   },
   {
     "id": "lokalmat_11251",
@@ -7531,22 +7507,6 @@
     "phone": "41478948"
   },
   {
-    "id": "lokalmat_11274",
-    "name": "Hvasser asparges fra Frebergs",
-    "country": "Norway",
-    "region": "Vestfold",
-    "municipality": null,
-    "products": [
-      "Frukt og grønt"
-    ],
-    "website": null,
-    "lat": 59.21567289999999,
-    "lon": 10.39760750000005,
-    "address": "",
-    "source": "https://www.lokalmat.no/produsenter/hvasser-asparges-fra-frebergs/",
-    "phone": "97639223"
-  },
-  {
     "id": "lokalmat_10929",
     "name": "Hyggen eplemost",
     "country": "Norway",
@@ -7825,20 +7785,6 @@
     "address": "Myrold 51",
     "source": "https://www.lokalmat.no/produsenter/ivar-myrold/",
     "phone": "99260609"
-  },
-  {
-    "id": "lokalmat_12520",
-    "name": "J2 Kimchi",
-    "country": "Norway",
-    "region": "Oslo",
-    "municipality": "OSLO",
-    "products": [],
-    "website": null,
-    "lat": 59.923779866252396,
-    "lon": 10.731110019029934,
-    "address": "Pilestredet 63A",
-    "source": "https://www.lokalmat.no/produsenter/j2-kimchi/",
-    "phone": "95489311"
   },
   {
     "id": "lokalmat_11895",
@@ -8383,20 +8329,6 @@
     "address": "Sentrumsvegen 65",
     "source": "https://www.lokalmat.no/produsenter/kjersti's-mat-og-vinhus-as/",
     "phone": "41680717"
-  },
-  {
-    "id": "lokalmat_11930",
-    "name": "Kjøkkensjefen AS",
-    "country": "Norway",
-    "region": "Troms",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 69.67718785586099,
-    "lon": 18.931129006684447,
-    "address": "Alkevegen 9 D",
-    "source": "https://www.lokalmat.no/produsenter/kjokkensjefen-as/",
-    "phone": "41272244"
   },
   {
     "id": "lokalmat_10969",
@@ -14943,20 +14875,6 @@
     "phone": "48255007"
   },
   {
-    "id": "lokalmat_12281",
-    "name": "Veiholmen Handel",
-    "country": "Norway",
-    "region": "Møre og Romsdal",
-    "municipality": "Smøla",
-    "products": [],
-    "website": null,
-    "lat": 63.51880240000001,
-    "lon": 7.9539877,
-    "address": "Skjærgårdsveien 1063",
-    "source": "https://www.lokalmat.no/produsenter/veiholmen-handel/",
-    "phone": "93240417"
-  },
-  {
     "id": "lokalmat_11133",
     "name": "Veitastrond Gardsysteri",
     "country": "Norway",
@@ -15953,20 +15871,6 @@
     "address": "Børsandveien 1",
     "source": "https://www.hanen.no/bedrift/eplegaarden-storsand/",
     "phone": "91801577"
-  },
-  {
-    "id": "hanen_4385",
-    "name": "Eplet Bed & Apple",
-    "country": "Norway",
-    "region": "Vestland",
-    "municipality": "Solvorn",
-    "products": [],
-    "website": "https://www.eplet.no",
-    "lat": 61.302938,
-    "lon": 7.227077,
-    "address": "Eplet",
-    "source": "https://www.hanen.no/bedrift/eplet-bed-and-apple/",
-    "phone": "416 49 469"
   },
   {
     "id": "hanen_3857",
@@ -17767,21 +17671,6 @@
     ]
   },
   {
-    "id": "lokalmat_11142",
-    "name": "Lillehammer Bryggeri AS",
-    "country": "Norway",
-    "region": "Innlandet",
-    "municipality": "Lillehammer",
-    "products": [
-      "Alkoholholdige drikker"
-    ],
-    "website": null,
-    "lat": 61.115271,
-    "lon": 10.466231,
-    "address": "Storgata 131A",
-    "source": "https://www.lokalmat.no/produsenter/lillehammer-bryggeri-as/"
-  },
-  {
     "id": "lokalmat_11042",
     "name": "Lutro Gard",
     "country": "Norway",
@@ -17867,21 +17756,6 @@
     "lon": 6.946752,
     "address": "Hubroveien",
     "source": "https://www.lokalmat.no/produsenter/grilstad-as-avd.-stranda/"
-  },
-  {
-    "id": "lokalmat_11275",
-    "name": "Tya Bryggeri",
-    "country": "Norway",
-    "region": "Vestland",
-    "municipality": "Øvre Årdal",
-    "products": [
-      "Alkoholholdige drikker"
-    ],
-    "website": null,
-    "lat": 61.31041680000001,
-    "lon": 7.805371999999999,
-    "address": "Storevegen 18",
-    "source": "https://www.lokalmat.no/produsenter/tya-bryggeri/"
   },
   {
     "id": "lokalmat_11843",
@@ -18616,10 +18490,17 @@
     "municipality": "Voss",
     "products": [],
     "website": null,
-    "lat": 60.6000992,
-    "lon": 6.3502497,
-    "address": null,
-    "source": "https://www.lokalmat.no/produsenter/voss-gardsmat/"
+    "lat": 60.6684,
+    "lon": 6.44081,
+    "address": "Ænsmoen 64, 5710 Skulestadmo",
+    "source": "https://eengard.no",
+    "sources": [
+      {
+        "id": "manual_een_gard_voss",
+        "kind": "seed",
+        "url": "https://eengard.no"
+      }
+    ]
   },
   {
     "id": "manual_voss_gardsmat",
@@ -18632,7 +18513,7 @@
     "lat": 60.6000992,
     "lon": 6.3502497,
     "address": null,
-    "source": "https://www.lokalmat.no/produsenter/voss-gardsmat/"
+    "source": "https://www.visitvoss.no/voss-gardsmat-ullestadteigen"
   },
   {
     "id": "manual_asker_bergsmyrene",

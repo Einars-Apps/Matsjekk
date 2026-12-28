@@ -308,7 +308,7 @@ NORWAY_MANUAL_SEEDS = [
         'lat': 60.6000992,
         'lon': 6.3502497,
         'address': None,
-        'source': 'https://www.lokalmat.no/produsenter/voss-gardsmat/',
+        'source': 'https://www.visitvoss.no/voss-gardsmat-ullestadteigen',
     },
     {
         'id': 'manual_kjaerland_gardsbutikk',
@@ -331,10 +331,10 @@ NORWAY_MANUAL_SEEDS = [
         'municipality': 'Voss',
         'products': [],
         'website': None,
-        'lat': 60.6000992,
-        'lon': 6.3502497,
-        'address': None,
-        'source': 'https://www.lokalmat.no/produsenter/voss-gardsmat/',
+        'lat': 60.66840,
+        'lon': 6.44081,
+        'address': 'Ænsmoen 64, 5710 Skulestadmo',
+        'source': 'https://eengard.no',
     },
     {
         'id': 'manual_asker_gronnsletta_gard',

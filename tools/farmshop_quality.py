@@ -66,6 +66,11 @@ NORWAY_CONFIRMED_SAME_FARM = (
     {'hanen_4380', 'hanen_2946'},  # Husøy gård / JOHAN ODDEN, Atndalsvegen 88
     {'lokalmat_11047', 'hanen_3760'},  # Den Sorte Gryte, Vågehamn / Vestbygdvegen 1030
     {'lokalmat_10907', 'hanen_4457'},  # Vang Gård, nordrevang.no, Totenvegen 1293
+    {'7858461085', 'lokalmat_11027'},  # Egge Gård, Baneveien 16, Lier
+    {'hanen_4385', 'lokalmat_11795'},  # Eplet Bed & Apple / Eplet, Solvorn
+    {'hanen_4385', '14175883125'},  # Eplet Bed & Apple / OSM operator=Eplet
+    {'lokalmat_11795', '14175883125'},  # Eplet Lokalmat / OSM, Haugen 15A
+    {'lokalmat_12216', 'lokalmat_11274'},  # Brødrene Freberg DA / Hvasser asparges, Tenvikveien 11
 )
 # Locked Asker/Voss seed + allowlist rows. Same yard, but both pins stay.
 NORWAY_DO_NOT_MERGE = (
@@ -79,6 +84,9 @@ NORWAY_PREFERRED_MEMBER_IDS = {
     'hanen_3760',  # Den Sorte Gryte at Vågehamn, beside Vestbygdvegen 1030
     '9651279469',  # Lunde Gardsmat AS; the other OSM node is the same phone
     'lokalmat_11397',  # Jåttå Gårdsbryggeri already pinned in Stavanger
+    '7858461085',  # Egge Gård OSM shop=farm; lokalmat_11027 stays as a source
+    'hanen_4385',  # Eplet Bed & Apple, not the OSM or Lokalmat spelling
+    'lokalmat_12216',  # Brødrene Freberg DA, not the Hvasser asparges listing
 }
 
 # Gardvegen 30, 6450 Hjelset. Kartverket representasjonspunkt, checked 2026-12-04.
@@ -86,10 +94,56 @@ NORWAY_PREFERRED_MEMBER_IDS = {
 # The Lokalmat API coordinate (61.121, 10.453) is not this address. OSM node
 # 14111616645 sits on the Kartverket point, and https://reinagard.no/ describes
 # the gårdsutsalg at Hjelset.
+# Baneveien 16, 3405 Lier. Kartverket representasjonspunkt, checked 2026-12-28.
+# https://ws.geonorge.no/adresser/v1/sok?sok=Baneveien%2016%2C%20Lier
+# Haugen 15A, 6879 Solvorn. Kartverket representasjonspunkt, checked 2026-12-28.
+# https://ws.geonorge.no/adresser/v1/sok?sok=Haugen%2015A%2C%20Solvorn
+# Lokalmat pins for both shops are rounded, and the Eplet Lokalmat pin is more
+# than 2 km from the OSM node, so the nightly merge needs the Kartverket point
+# before the confirmed-same-farm rule can join them.
+_EGGE_LIER_POINT = {'lat': 59.815023, 'lon': 10.221217}
+_EPLET_SOLVORN_POINT = {'lat': 61.301800, 'lon': 7.243652}
+# Ænsmoen 64, 5710 Skulestadmo. Kartverket representasjonspunkt, checked 2026-12-28.
+# https://ws.geonorge.no/adresser/v1/sok?sok=%C3%86nsmoen%2064%2C%20Skulestadmo
+# The previous pin was Vikjavegen 356, about 9 km away, so the nightly same-id
+# merge would otherwise keep both the old and the new Een gard rows.
+_EEN_GARD_POINT = {'lat': 60.66840, 'lon': 6.44081}
 NORWAY_COORDINATE_OVERRIDES = {
     'lokalmat_11863': {'lat': 62.7806277872117, 'lon': 7.489477617897127},
     '14093764801': {'lat': 59.615906, 'lon': 10.467964},
     'manual_asker_johnys_pies': {'lat': 59.615906, 'lon': 10.467964},
+    '7858461085': _EGGE_LIER_POINT,
+    'lokalmat_11027': _EGGE_LIER_POINT,
+    'hanen_4385': _EPLET_SOLVORN_POINT,
+    'lokalmat_11795': _EPLET_SOLVORN_POINT,
+    '14175883125': _EPLET_SOLVORN_POINT,
+    'manual_een_gard_voss': _EEN_GARD_POINT,
+}
+
+# Owner-approved address and website. Applied by source id before the merge
+# and again on the published pin, so Hanen's "Eplet" address and a blank OSM
+# website cannot win on the next nightly run.
+NORWAY_RECORD_OVERRIDES = {
+    '7858461085': {
+        'address': 'Baneveien 16, 3405 Lier',
+        'website': 'https://egge.as/',
+        'lat': 59.815023,
+        'lon': 10.221217,
+    },
+    'hanen_4385': {
+        'address': 'Haugen 15A, 6879 Solvorn',
+        'lat': 61.301800,
+        'lon': 7.243652,
+    },
+    'manual_een_gard_voss': {
+        'address': 'Ænsmoen 64, 5710 Skulestadmo',
+        'lat': 60.66840,
+        'lon': 6.44081,
+        'source': 'https://eengard.no',
+    },
+    'manual_voss_gardsmat': {
+        'source': 'https://www.visitvoss.no/voss-gardsmat-ullestadteigen',
+    },
 }
 
 # Confirmed not farm shops, or not open. The nightly fetch would otherwise
@@ -110,6 +164,14 @@ NORWAY_EXCLUDED_SOURCE_IDS = {
     '2110528993',  # Sagene Torg
     '113600276',  # Sagene Frukt & Grønt
     '111470417',  # Torvet
+    'lokalmat_12514',  # Cookieverket, home bakery in Os
+    'lokalmat_12520',  # J2 Kimchi, urban producer in Oslo
+    'lokalmat_11930',  # Kjøkkensjefen AS, catering in Tromsø
+    'lokalmat_12281',  # Veiholmen Handel, Smøla, not a farm shop
+    '14203397831',  # Vingarden på Jølst, no gårdsutsalg
+    '14174901821',  # Unas mat av kjærlighet, Moss/Rygge, not a farm shop
+    'lokalmat_11275',  # Tya Bryggeri, deleted from Brønnøysund 2026-06-03
+    'lokalmat_11142',  # Lillehammer Bryggeri AS, winding-up from 2026-10-31
 }
 
 # Shops checked against a primary source and, where they have a street
@@ -338,6 +400,33 @@ VERIFIED_NEW_SHOPS = [
         'phone': '+47 971 80 405',
         'openingHours': 'Mo-Sa 10:00-18:00',
         'source': 'https://www.openstreetmap.org/node/14111616645',
+    },
+    {
+        'id': 7858461085,
+        'name': 'Egge Gård',
+        'country': 'Norway',
+        'region': None,
+        'municipality': None,
+        'products': [],
+        'website': 'https://egge.as/',
+        'lat': 59.815023,
+        'lon': 10.221217,
+        'address': 'Baneveien 16, 3405 Lier',
+        'source': 'https://www.openstreetmap.org/node/7858461085',
+    },
+    {
+        'id': 'hanen_4385',
+        'name': 'Eplet Bed & Apple',
+        'country': 'Norway',
+        'region': 'Vestland',
+        'municipality': 'Solvorn',
+        'products': [],
+        'website': 'https://www.eplet.no',
+        'lat': 61.301800,
+        'lon': 7.243652,
+        'address': 'Haugen 15A, 6879 Solvorn',
+        'phone': '416 49 469',
+        'source': 'https://www.hanen.no/bedrift/eplet-bed-and-apple/',
     },
 ]
 
@@ -653,7 +742,11 @@ def repair_shop_coordinates(item, geocoder=None):
     if not isinstance(item, dict):
         return item
     repaired = dict(item)
-    override = NORWAY_COORDINATE_OVERRIDES.get(str(repaired.get('id') or ''))
+    ident = str(repaired.get('id') or '')
+    record = NORWAY_RECORD_OVERRIDES.get(ident)
+    if record:
+        repaired.update(record)
+    override = NORWAY_COORDINATE_OVERRIDES.get(ident)
     if override:
         repaired['lat'] = override['lat']
         repaired['lon'] = override['lon']
@@ -776,7 +869,30 @@ def prepare_norway_items(items, geocoder=None):
         if repaired is None:
             continue
         prepared.append(repaired)
-    return merge_cross_source(prepared)
+    return apply_norway_record_overrides(merge_cross_source(prepared))
+
+
+def apply_norway_record_overrides(items):
+    """Keep owner-approved address, website and Kartverket point on the published pin."""
+    adjusted = []
+    for item in items:
+        if not isinstance(item, dict):
+            adjusted.append(item)
+            continue
+        override = NORWAY_RECORD_OVERRIDES.get(str(item.get('id') or ''))
+        if override is None:
+            for source in item.get('sources') or []:
+                if isinstance(source, dict):
+                    override = NORWAY_RECORD_OVERRIDES.get(str(source.get('id') or ''))
+                    if override:
+                        break
+        if not override:
+            adjusted.append(item)
+            continue
+        updated = dict(item)
+        updated.update(override)
+        adjusted.append(updated)
+    return adjusted
 
 
 def is_excluded_source(item):
