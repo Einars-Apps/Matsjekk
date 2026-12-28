@@ -1270,6 +1270,9 @@ def test_weekly_owner_merges_exclusions_and_een_gard_survive_nightly_run(monkeyp
             lat=59.21567467710877,
             lon=10.397602158275514,
             address='Tenvikveien 11',
+            phone='90090726',
+            website=None,
+            source='https://www.lokalmat.no/produsenter/brodrene-freberg-da/',
         ),
         _shop(
             id='lokalmat_11274',
@@ -1279,6 +1282,9 @@ def test_weekly_owner_merges_exclusions_and_een_gard_survive_nightly_run(monkeyp
             lat=59.21567289999999,
             lon=10.39760750000005,
             address='',
+            phone='97639223',
+            website=None,
+            source='https://www.lokalmat.no/produsenter/hvasser-asparges-fra-frebergs/',
         ),
         _shop(
             id='hanen_3949',
@@ -1324,7 +1330,15 @@ def test_weekly_owner_merges_exclusions_and_een_gard_survive_nightly_run(monkeyp
     assert by_id['manual_voss_gardsmat']['source'] == 'https://www.visitvoss.no/voss-gardsmat-ullestadteigen'
     assert by_id['manual_voss_gardsmat']['lat'] == 60.6000992
     assert by_id['manual_voss_gardsmat']['lon'] == 6.3502497
-    assert 'lokalmat_12216' in by_id and 'lokalmat_11274' in by_id
+    assert 'lokalmat_11274' not in by_id
+    assert 'lokalmat_12216' in by_id
+    assert 'lokalmat_11274' in sources_of('lokalmat_12216')
+    assert by_id['lokalmat_12216']['name'] == 'Brødrene Freberg DA'
+    assert by_id['lokalmat_12216']['address'] == 'Tenvikveien 11'
+    assert by_id['lokalmat_12216']['lat'] == 59.21567467710877
+    assert by_id['lokalmat_12216']['lon'] == 10.397602158275514
+    assert by_id['lokalmat_12216']['phone'] == '90090726'
+    assert by_id['lokalmat_12216']['website'] is None
     assert by_id['hanen_3949']['name'] == 'Tjamsland gård Martinsen'
     assert by_id['hanen_3949']['address'] == 'Steinsvannsveien 242'
 

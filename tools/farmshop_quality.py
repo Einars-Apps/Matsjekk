@@ -70,6 +70,7 @@ NORWAY_CONFIRMED_SAME_FARM = (
     {'hanen_4385', 'lokalmat_11795'},  # Eplet Bed & Apple / Eplet, Solvorn
     {'hanen_4385', '14175883125'},  # Eplet Bed & Apple / OSM operator=Eplet
     {'lokalmat_11795', '14175883125'},  # Eplet Lokalmat / OSM, Haugen 15A
+    {'lokalmat_12216', 'lokalmat_11274'},  # Brødrene Freberg DA / Hvasser asparges, Tenvikveien 11
 )
 # Locked Asker/Voss seed + allowlist rows. Same yard, but both pins stay.
 NORWAY_DO_NOT_MERGE = (
@@ -85,6 +86,7 @@ NORWAY_PREFERRED_MEMBER_IDS = {
     'lokalmat_11397',  # Jåttå Gårdsbryggeri already pinned in Stavanger
     '7858461085',  # Egge Gård OSM shop=farm; lokalmat_11027 stays as a source
     'hanen_4385',  # Eplet Bed & Apple, not the OSM or Lokalmat spelling
+    'lokalmat_12216',  # Brødrene Freberg DA, not the Hvasser asparges listing
 }
 
 # Gardvegen 30, 6450 Hjelset. Kartverket representasjonspunkt, checked 2026-12-04.

@@ -3392,11 +3392,17 @@
       "lon": 10.397602158275514,
       "address": "Tenvikveien 11",
       "source": "https://www.lokalmat.no/produsenter/brodrene-freberg-da/",
+      "phone": "90090726",
       "sources": [
         {
           "id": "lokalmat_12216",
           "kind": "lokalmat",
           "url": "https://www.lokalmat.no/produsenter/brodrene-freberg-da/"
+        },
+        {
+          "id": "lokalmat_11274",
+          "kind": "lokalmat",
+          "url": "https://www.lokalmat.no/produsenter/hvasser-asparges-fra-frebergs/"
         }
       ]
     },
@@ -7901,21 +7907,6 @@
       "lon": 10.885249584752312,
       "address": "",
       "source": "https://www.lokalmat.no/produsenter/hvaler-krabbe/"
-    },
-    {
-      "id": "lokalmat_11274",
-      "name": "Hvasser asparges fra Frebergs",
-      "country": "Norway",
-      "region": "Vestfold",
-      "municipality": null,
-      "products": [
-        "Frukt og grønt"
-      ],
-      "website": null,
-      "lat": 59.21567289999999,
-      "lon": 10.39760750000005,
-      "address": "",
-      "source": "https://www.lokalmat.no/produsenter/hvasser-asparges-fra-frebergs/"
     },
     {
       "id": "lokalmat_10929",
