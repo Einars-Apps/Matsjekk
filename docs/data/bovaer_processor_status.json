@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-02",
+  "updated_at": "2026-12-28",
   "_rule": "Hver oppføring må ha minst én kilde-URL som faktisk er lest, med dato. Ukjent skal merkes 'ukjent' og gis ikke rød farge. Gul med produced_before betyr: mulig risiko for produkter produsert før datoen.",
   "status_values": [
     "bruker",
@@ -19,6 +19,16 @@
   "context": {
     "efsa": [
       {
+        "url": "https://doi.org/10.2903/j.efsa.2026.11374",
+        "date": "2026-12-18",
+        "note": "EFSA Journal 2026;24(12):e11374, «Safety of 3-nitrooxypropanol for dairy cows and cows for reproduction (4c1)», EFSA-Q-2026-00024. FEEDAP-panelet konkluderer at det ikke finnes vesentlige bevis for skadevirkninger hos melkekyr som får 3-NOP som begrunner å revurdere konklusjonene i den tidligere uttalelsen om sikkerhet for målartene. Litteraturen viste at 3-NOP under noen forhold kan redusere tørrstoffopptaket, i noen tilfeller med redusert tilvekst eller melkeytelse, men effektene var ikke konsistente og ikke knyttet til konsistente skadevirkninger på helse, reproduksjon eller velferd. Panelet anbefaler overvåking etter markedsføring, særlig av langtidseffekter på ytelse, reproduksjon, helse, atferd og velferd. Godkjenningen (EU) 2022/565 gjelder fortsatt. Uttalelsen endrer ingen merkefarge."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43214439/",
+        "date": "2026-12-18",
+        "note": "PubMed-speil av den publiserte EFSA-uttalelsen om 3-NOP for melkekyr og kyr til reproduksjon (4c1)."
+      },
+      {
         "url": "https://www.efsa.europa.eu/en/call/call-data-use-3-nitrooxypropanol-ruminants",
         "date": "2026-02-03",
         "note": "EFSA-mandat: ny vurdering av sikkerhet for melkekyr."
@@ -26,14 +36,14 @@
       {
         "url": "https://www.agriland.ie/farming-news/efsa-seeks-extra-time-for-scientific-opinion-on-bovaer/",
         "date": "2026-06-30",
-        "note": "EFSA-uttalelse utsatt; ventes innen utgangen av 2026."
+        "note": "Historisk: EFSA-uttalelse utsatt; ventes innen utgangen av 2026. Uttalelsen ble senere publisert 18.12.2026."
       }
     ],
     "denmark": [
       {
         "url": "https://foedevarestyrelsen.dk/foder/markedsfoering-af-foder/fodertilsaetningsstoffer/bovaer",
-        "date": "udatert (lest 2026-10-25)",
-        "note": "Danske studier 2026-2028; første undersøkelse kunne verken påvise eller avvise sammenheng; neste delresultater 2027; EFSA ventes slutten av 2026."
+        "date": "udatert (lest 2026-12-28)",
+        "note": "Danske studier 2026-2028; første undersøkelse kunne verken påvise eller avvise sammenheng; neste delresultater 2027; EFSA ventes slutten av 2026. Siden sier fortsatt per 28.12.2026 at EFSA ventes slutten av 2026, men EFSA publiserte uttalelsen 18.12.2026."
       },
       {
         "url": "https://dca.au.dk/aktuelt/nyheder/vis/artikel/ny-rapport-om-bovaer-ingen-samlet-stigning-i-doedelighed-eller-fald-i-maelkeydelse",
@@ -449,8 +459,8 @@
         },
         {
           "url": "https://foedevarestyrelsen.dk/foder/markedsfoering-af-foder/fodertilsaetningsstoffer/bovaer",
-          "date": "udatert (lest 2026-10-25)",
-          "note": "Danske studier 2026-2028; første undersøkelse kunne verken påvise eller avvise sammenheng; neste delresultater 2027; EFSA ventes slutten av 2026."
+          "date": "udatert (lest 2026-12-28)",
+          "note": "Danske studier 2026-2028; første undersøkelse kunne verken påvise eller avvise sammenheng; neste delresultater 2027; EFSA ventes slutten av 2026. Siden sier fortsatt per 28.12.2026 at EFSA ventes slutten av 2026, men EFSA publiserte uttalelsen 18.12.2026."
         },
         {
           "url": "https://dca.au.dk/aktuelt/nyheder/vis/artikel/ny-rapport-om-bovaer-ingen-samlet-stigning-i-doedelighed-eller-fald-i-maelkeydelse",
@@ -590,7 +600,7 @@
         {
           "url": "https://www.arla.se/produkter/yoggi/",
           "date": "udatert (lest 2026-11-02)",
-          "note": "Yoggi er et Arla-merke. Produktsidene oppgir svensk melk (Sverigekannan)."
+          "note": "Siden presenterer Yoggi som et Arla-merke, men oppgir ikke melkens opprinnelsesland og nevner ikke Sverigekannan."
         }
       ],
       "note_nb": "Inngikk i 2022-piloten; nåværende bruk i Sverige ukjent / ikke dokumentert. Yoggi, Bregott, Keso, Finello og Arla Ko følger samme vurdering."
@@ -782,12 +792,22 @@
       "status": "stoppet",
       "app_color": "yellow",
       "produced_before": "2026-02-09",
-      "status_date": "2026-02-09",
+      "status_date": "2026-12-21",
       "sources": [
         {
           "url": "https://www.valio.fi/artikkelit/tietoa-bovaer-rehunlisasta/",
+          "date": "2026-12-21",
+          "note": "Siden er datert 21.12.2026 med tittelen «EFSA:n uudelleen arvioinnin tulokset 3-NOPin käytöstä». Valio skriver at EFSA publiserte uttalelsen 18.12.2026, at Valio går gjennom rapporten før de kommenterer nærmere, at 3-NOP ikke er i bruk på Valios melkegårder, og at Valio foreløpig ikke har noe nytt å fortelle. Siden sier fortsatt at piloten på noen titalls gårder ble avbrutt på grunn av EFSAs revurdering, men nevner ikke lenger 9.2.2026 eller 2022."
+        },
+        {
+          "url": "https://www.maaseuduntulevaisuus.fi/maatalous/9c807679-074a-40b9-89f7-3153875a9e85",
           "date": "2026-02-09",
-          "note": "Valio stanser Bovaer-piloten (noen titalls gårder siden 2022) i påvente av EFSA."
+          "note": "Publisert 09.02.2026: Valio har besluttet å avbryte piloten."
+        },
+        {
+          "url": "https://yle.fi/a/74-20209307",
+          "date": "2026-02-10",
+          "note": "Pilot på noen titalls gårder siden 2022, avbrytes inntil videre i påvente av EFSA. Maaseudun Tulevaisuus meldte det først."
         },
         {
           "url": "https://www.atria.fi/vastuullista-ruokaa/boaver/",
@@ -795,7 +815,7 @@
           "note": "Atria: Valio stanset Bovaer i februar 2026."
         }
       ],
-      "note_nb": "Pilot på noen titalls gårder siden 2022, stanset 9.2.2026 i påvente av EFSA."
+      "note_nb": "Pilot på noen titalls gårder siden 2022, stanset 9.2.2026 i påvente av EFSA. Valio 21.12.2026: 3-NOP er ikke i bruk på Valios melkegårder, og Valio går gjennom EFSA-rapporten."
     },
     {
       "id": "it_parmalat",
@@ -897,6 +917,27 @@
         }
       ],
       "note_nb": "Bovaer er ikke tillatt i økologisk drift, og økologiske danske besetninger er unntatt fra kravet."
+    },
+    {
+      "id": "dk_thise",
+      "company": "Thise Mejeri",
+      "country": "DK",
+      "aliases": [
+        "thise"
+      ],
+      "role": "processor",
+      "status": "ikke_tillatt",
+      "app_color": "green",
+      "produced_before": null,
+      "status_date": "udatert",
+      "sources": [
+        {
+          "url": "https://thise.dk/",
+          "date": "udatert (lest 2026-12-28)",
+          "note": "Avsnitt «Får Thises køer Bovaer?»: økologiske kyr får ikke Bovaer i fôret; Thise-produkter lages fortsatt av økologisk melk fra kyr som ikke fôres med Bovaer; Bovaer er ikke tillatt i økologisk drift. Forsiden sier også at alle melkeleverandører til Thise er økologiske."
+        }
+      ],
+      "note_nb": "Økologiske kyr får ikke Bovaer i fôret. Thise-produkter lages fortsatt av økologisk melk fra kyr som ikke fôres med Bovaer. Bovaer er ikke tillatt i økologisk drift. Alle melkeleverandører til Thise er økologiske."
     },
     {
       "id": "gb_muller",
@@ -1024,5 +1065,6 @@
   "web_check_2026_10_31": "Sjekket Arla, FrieslandCampina, DMK, Danone, Lactalis, Müller, Valio, Ornua/Kerrygold, Fonterra/Anchor, Emmi, Savencia. Ingen pålitelig kilde funnet for nåværende Bovaer-bruk hos Lactalis (utover Parmalat-forsøk 2023), Savencia, Emmi eller Fonterra/Anchor – de er derfor ikke merket (ukjent).",
   "web_check_2026_11_02": "Ukesgjennomgang 26.10–02.11.2026. EFSA-Q-2026-00024 er fortsatt pågående, frist 30.11.2026, ingen uttalelse publisert. Ingen nye EU-vedtak om GM-import, NGT eller insektsmel i vinduet. Skånemejerier/Lindahls tatt ut av rød (ukjent). Yoggi er Arla og gul. Savencia lagt til som gul for avsluttet feltprogram 2023–2024, ikke nåværende full bruk. Lactalis (utover Parmalat), Emmi og Fonterra/Anchor fortsatt ukjent.",
   "web_check_2026_11_16": "Ukesgjennomgang 9.–16.11.2026, lest 16.11.2026. EFSA-Q-2026-00024 er fortsatt Ongoing Risk Assessment, frist 30.11.2026, ingen uttalelse publisert (https://open.efsa.europa.eu/questions/EFSA-Q-2026-00024). Prosjektets EU-feed (eu_decisions_auto.json, oppdatert 16.11.2026, ikke endret her) har ingen treff datert 9.–16.11; nyeste er 22.09.2026. Ingen nye GM-/NGT-vedtak funnet i vinduet. Offentlige RASFF-oppsummeringer i vinduet navngir ikke merker i appen, så ingen fargeendring derfra. dsm-firmenich 06.11.2026 meldte at Bovaer er godkjent til melkekyr i Kina; det ligger før vinduet og endrer ingen farge i appen. SGAV 08.10.2026: dansk 80-dagerskrav fortsetter i 2027 uten kompensasjon for selve kravet.",
-  "web_check_2026_11_30": "Ukesgjennomgang 23.–30.11.2026, lest 30.11.2026. Ingen farge endret på de 32 oppføringene. EFSA-Q-2026-00024: Open EFSA viser status Publishing fra 25.11.2026, frist 30.11.2026, og «No Output has been formed yet» (https://open.efsa.europa.eu/questions/EFSA-Q-2026-00024). Gjennomføringsbeslutning (EU) 2026/2602 av 25.11.2026 fornyer GM-soya MON 87769 for mat og fôr, ikke dyrking; ingen merker (https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2602). Høring for soya MON 94313 × MON 89788 stengt 26.11.2026 uten vedtak (https://food.ec.europa.eu/food-safety/genetically-modified-organisms/public-consultations_en). Ingen NGT-gjennomføringsrettsakt; ngt_suppliers.json er tom. Ingen ny insektgodkjenning i unionlista for 2026 etter juli. RASFF uke 48 (23.–29.11) navngir ikke merker i appen. SGAV 20.11.2026, omtalt av Landbrug & Fødevarer 23.11.2026: 594 søknader om frivillig helårsbruk av 3-NOP i 2027, 231 417 kyr, 56,6 %. Det obligatoriske 80-dagerskravet for konvensjonelle danske besetninger består, så dansk Arla og Lurpak forblir røde. TINE-siden sier fortsatt stans 22.01.2026. Folketingsforslag B 24 er fortsatt bare fremsatt; første behandling 01.12.2026."
+  "web_check_2026_11_30": "Ukesgjennomgang 23.–30.11.2026, lest 30.11.2026. Ingen farge endret på de 32 oppføringene. EFSA-Q-2026-00024: Open EFSA viser status Publishing fra 25.11.2026, frist 30.11.2026, og «No Output has been formed yet» (https://open.efsa.europa.eu/questions/EFSA-Q-2026-00024). Gjennomføringsbeslutning (EU) 2026/2602 av 25.11.2026 fornyer GM-soya MON 87769 for mat og fôr, ikke dyrking; ingen merker (https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2602). Høring for soya MON 94313 × MON 89788 stengt 26.11.2026 uten vedtak (https://food.ec.europa.eu/food-safety/genetically-modified-organisms/public-consultations_en). Ingen NGT-gjennomføringsrettsakt; ngt_suppliers.json er tom. Ingen ny insektgodkjenning i unionlista for 2026 etter juli. RASFF uke 48 (23.–29.11) navngir ikke merker i appen. SGAV 20.11.2026, omtalt av Landbrug & Fødevarer 23.11.2026: 594 søknader om frivillig helårsbruk av 3-NOP i 2027, 231 417 kyr, 56,6 %. Det obligatoriske 80-dagerskravet for konvensjonelle danske besetninger består, så dansk Arla og Lurpak forblir røde. TINE-siden sier fortsatt stans 22.01.2026. Folketingsforslag B 24 er fortsatt bare fremsatt; første behandling 01.12.2026.",
+  "web_check_2026_12_28": "EFSA-uttalelsen om 3-NOP er publisert 18.12.2026. Valio oppdaterte siden 21.12.2026 uten fargeendring. Thise Mejeri er lagt til som grønn. Ingen nye GM-, NGT- eller insektvedtak funnet i EU-tidende 21.–28.12.2026. Ingen gjennomføringsrettsakt for (EU) 2026/1388. Folketing B 24 er fortsatt i utvalg etter første behandling 01.12.2026. TINE er uendret gul før 22.01.2026."
 }
