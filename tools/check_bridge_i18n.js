@@ -8,13 +8,22 @@ const fs = require('fs');
 const path = require('path');
 
 const DOCS = path.join(__dirname, '..', 'docs');
-const PAGES = ['editorial-method.html', 'source-criteria.html'];
+const PAGES = ['research.html', 'app.html', 'privacy.html', 'terms.html', 'search.html'];
 
 let failures = 0;
 
 for (const page of PAGES) {
   const file = path.join(DOCS, page);
+  if (!fs.existsSync(file)) {
+    console.error(`${page}: missing`);
+    failures += 1;
+    continue;
+  }
   const html = fs.readFileSync(file, 'utf8');
+  if (!html.includes('window.PAGE_BRIDGE_TRANSLATIONS')) {
+    console.log(`${page}: no inline bridge dictionary (skipped)`);
+    continue;
+  }
 
   const keys = new Set();
   const attrRe = /data-translate(?:-html)?="([^"]+)"/g;

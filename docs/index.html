@@ -19,8 +19,8 @@
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google" content="notranslate">
-    <meta name="description" content="Mat Sjekk - Skann strekkoder og få risikovarsler om Bovaer, GMO-fiskefôr og insektsmel. Finn bondens butikker og velg ren mat direkte fra gård med fokus på dyrevelferd.">
-    <meta name="keywords" content="matsjekk, bovaer, gmo, strekkodeskanner, matapp, bevisste forbrukere, norge, økologisk mat">
+    <meta name="description" content="Matsjekk viser fargekodet risiko for Bovaer, GMO-fôr, insektmel og NGT, og hjelper deg å finne gårdsbutikker og lokal mat. App fra Einar's Apps.">
+    <meta name="keywords" content="matsjekk, bovaer, gmo-fôr, insektmel, ngt, gårdsbutikk, lokal mat, strekkodeskanner">
     <meta name="author" content="Einar's Apps">
     <meta name="google-site-verification" content="GV5-nGUT1Sq6DlinAh5DvlnnfyzaKJ5Q7DyjQ38X868" />
     <meta name="robots" content="index, follow">
@@ -28,20 +28,30 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://matsjekk.com/">
-    <meta property="og:title" content="Mat Sjekk - Skann mat, velg bevisst">
-    <meta property="og:description" content="Få umiddelbar informasjon om Bovaer, GMO og insektmel i matvarene dine. Gratis app for bevisste forbrukere.">
+    <meta property="og:title" content="Matsjekk – Bovaer, GMO-fôr, insektmel og NGT">
+    <meta property="og:description" content="Fargekodet risiko: Bovaer, GMO-fôr, insektmel og NGT. Finn gårdsbutikker.">
+    <meta property="og:locale" content="nb_NO">
+    <meta property="og:site_name" content="Matsjekk">
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://matsjekk.com/">
-    <meta property="twitter:title" content="Mat Sjekk - Skann mat, velg bevisst">
-    <meta property="twitter:description" content="Få umiddelbar informasjon om Bovaer, GMO og insektmel i matvarene dine.">
+    <meta property="twitter:title" content="Matsjekk – Bovaer, GMO-fôr, insektmel og NGT">
+    <meta property="twitter:description" content="Fargekodet risiko: Bovaer, GMO-fôr, insektmel og NGT. Finn gårdsbutikker.">
     
-    <!-- Google Search Console verification - REPLACE WITH YOUR ACTUAL CODE -->
-    <!-- <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE_HERE"> -->
-    <!-- pages-trigger: 2026-01-18T00:00:00Z -->
-    <!-- pages-rebuild-trigger: 2026-03-21T12:00:00Z -->
-    <title>Mat Sjekk - Skann mat, velg bevisst</title>
+    <link rel="alternate" hreflang="nb" href="https://matsjekk.com/">
+    <link rel="alternate" hreflang="en" href="https://matsjekk.com/?lang=en">
+    <link rel="alternate" hreflang="sv" href="https://matsjekk.com/?lang=sv">
+    <link rel="alternate" hreflang="da" href="https://matsjekk.com/?lang=da">
+    <link rel="alternate" hreflang="fi" href="https://matsjekk.com/?lang=fi">
+    <link rel="alternate" hreflang="de" href="https://matsjekk.com/?lang=de">
+    <link rel="alternate" hreflang="nl" href="https://matsjekk.com/?lang=nl">
+    <link rel="alternate" hreflang="fr" href="https://matsjekk.com/?lang=fr">
+    <link rel="alternate" hreflang="it" href="https://matsjekk.com/?lang=it">
+    <link rel="alternate" hreflang="pt" href="https://matsjekk.com/?lang=pt">
+    <link rel="alternate" hreflang="es" href="https://matsjekk.com/?lang=es">
+    <link rel="alternate" hreflang="x-default" href="https://matsjekk.com/">
+    <title>Matsjekk – Bovaer, GMO-fôr, insektmel og NGT</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.css" />
@@ -52,12 +62,12 @@
         <div class="container">
             <div class="header-row">
                 <div class="brand">
-                    <h1 data-translate="title">🛒 Mat Sjekk</h1>
-                    <p class="tagline" data-translate="tagline">Skann mat, velg bevisst</p>
+                    <h1 data-translate="title">🛒 Matsjekk</h1>
+                    <p class="tagline" data-translate="tagline">Bovaer, GMO-fôr, insektmel og NGT</p>
                 </div>
                 <div class="controls">
-                    <label for="lang-select" class="visually-hidden">Velg språk</label>
-                    <select id="lang-select" aria-label="Velg språk"></select>
+                    <label for="lang-select" class="visually-hidden" data-translate="langSelectLabel">Velg språk</label>
+                    <select id="lang-select" aria-label="Velg språk" data-translate-aria="langSelectLabel"></select>
                     <a class="btn small" href="privacy.html" data-translate="privacy">Personvern</a>
                 </div>
             </div>
@@ -66,7 +76,7 @@
                 <a href="gardsbutikker.html" data-translate="navFarmshops">Gårdsbutikker</a>
                 <a href="okologiske-gardsbutikker.html" data-translate="navOrganicFarmshops">Økologiske gårdsbutikker</a>
                 <a href="innvandrerbutikker.html" data-translate="navImmigrantShops">Innvandrerbutikker</a>
-                <a href="news.html?cb=20260606f">EU-vedtak</a>
+                <a href="news.html?cb=20260606f" data-translate="navEuDecisions">EU-vedtak</a>
                 <a href="research.html" data-translate="navResearch">Forskning</a>
                 <a href="#contact" data-translate="navContact">Kontakt oss</a>
             </nav>
@@ -75,11 +85,11 @@
 
     <main class="container">
         <section class="hero">
-            <h2 data-translate="heroMainTitle">Ren mat direkte fra bonden, med tydelige risikovarsler i butikk.</h2>
-            <p data-translate="heroLead1">Mat Sjekk kombinerer to behov: finn bondens butikker for kortere matkjede, og skann produkter for trafikklys på Bovaer, GMO/NGT og insektsmel.</p>
-            <p data-translate="heroLead2">Målet er mer åpenhet om dyrevelferd, fôrvalg og leverandørkjeder, slik at du kan velge med bedre innsikt.</p>
+            <h2 data-translate="heroMainTitle">Fargekodet risiko for Bovaer, GMO-fôr, insektmel og NGT. Finn gårdsbutikker.</h2>
+            <p data-translate="heroLead1">Matsjekk viser fargekodet risiko knyttet til Bovaer (3-NOP), GMO-fôr, insektmel og nye genomteknikker (NGT), og hjelper deg å finne gårdsbutikker og lokal mat.</p>
+            <p data-translate="heroLead2">Appen gir veiledende vurderinger ut fra merke, produsent, leverandør og åpne kilder. Du tar valgene selv.</p>
             <div class="download-buttons">
-                <a href="https://apps.apple.com/app/mat-sjekk/id6759604589" class="btn btn-primary" target="_blank" rel="noopener" data-app-store-link data-translate="ctaAppStore">
+                <a href="https://apps.apple.com/app/id6759604589" class="btn btn-primary" target="_blank" rel="noopener" data-app-store-link data-translate="ctaAppStore">
                     📱 Last ned på App Store
                 </a>
                 <a href="https://play.google.com/store/apps/details?id=com.ebors.matsjekk" class="btn btn-primary" target="_blank" rel="noopener" data-google-play-link data-translate="ctaGooglePlay">
@@ -92,11 +102,11 @@
             <div class="quick-links big-cta-wrap">
                 <a href="gardsbutikker.html" class="btn btn-primary btn-large" data-translate="ctaFindFarmshops">🏬 Finn Gårdsbutikker</a>
                 <a href="okologiske-gardsbutikker.html" class="btn btn-primary btn-large" data-translate="ctaFindOrganicFarmshops">🌿 Finn Økologiske Gårdsbutikker</a>
-                <p data-translate-html="heroFarmshopCountHtml" style="width:100%;margin:6px 0 0;font-size:.85rem;opacity:.78;text-align:center;">🗺️ Over <strong>60 000</strong> gårdsbutikker, agriturismi og lokalmarkeder kartlagt i Europa — foreløpig register, oppdateres løpende.</p>
+                <p data-translate-html="heroFarmshopCountHtml" style="width:100%;margin:6px 0 0;font-size:.85rem;opacity:.78;text-align:center;">🗺️ <strong>81 480</strong> gårdsbutikker og lokale utsalg i <strong>50</strong> land, blant annet <strong>1 296</strong> i Norge — registeret oppdateres løpende.</p>
                 <a href="innvandrerbutikker.html" class="btn btn-primary btn-large" data-translate="ctaFindImmigrantShops">🛒 Finn Innvandrerbutikker</a>
             </div>
             <div class="urgent-eu-banner" role="note" aria-label="EU-oppdatering" data-translate-html="heroEuBannerHtml">
-                <strong>Viktig EU-oppdatering:</strong> GMO/NGT-regler er i endring. Forbrukermerking kan bli mindre tydelig i enkelte løp, mens krav i frøkjeden fortsatt er sentrale. Mat Sjekk synliggjør dette som regelstatus + forbrukerrisiko.
+                <strong>Viktig EU-oppdatering:</strong> GMO/NGT-regler er i endring. Forbrukermerking kan bli mindre tydelig i enkelte løp, mens krav i frøkjeden fortsatt er sentrale. Matsjekk synliggjør dette som regelstatus + forbrukerrisiko.
                 <a href="news.html?cb=20260606f">Les forklaringen</a>
             </div>
         </section>
@@ -107,8 +117,8 @@
             <div class="qr-grid">
                 <article class="qr-card">
                     <h3>App Store</h3>
-                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fapps.apple.com%2Fapp%2Fmat-sjekk%2Fid6759604589" alt="QR-kode til App Store" loading="lazy" />
-                    <p><a href="https://apps.apple.com/app/mat-sjekk/id6759604589" target="_blank" rel="noopener" data-translate="qrOpenAppStore">Åpne App Store</a></p>
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fapps.apple.com%2Fapp%2Fid6759604589" alt="QR-kode til App Store" loading="lazy" />
+                    <p><a href="https://apps.apple.com/app/id6759604589" target="_blank" rel="noopener" data-app-store-link data-translate="qrOpenAppStore">Åpne App Store</a></p>
                 </article>
                 <article class="qr-card">
                     <h3>Google Play</h3>
@@ -124,12 +134,12 @@
         </section>
 
         <section class="eu-update-focus">
-            <h2 data-translate="whyHeading">Hvorfor mange velger bondens butikk først</h2>
-            <p class="feature-note" data-translate="whyNote">Kortere verdikjede kan gi bedre innsyn i produksjon, dyrevelferd og råvarekvalitet.</p>
+            <h2 data-translate="whyHeading">Finn gårdsbutikker og lokal mat</h2>
+            <p class="feature-note" data-translate="whyNote">Kartet viser gårdsbutikker og lokale utsalg i Norge og mange andre land.</p>
             <div class="eu-update-grid">
                 <article class="eu-card">
-                    <h3 data-translate="whyCard1Title">Ren mat nær kilden</h3>
-                    <p data-translate="whyCard1Text">Direkte handel fra gård og lokale produsenter gjør det enklere å vite hvor maten kommer fra og hvordan den er produsert.</p>
+                    <h3 data-translate="whyCard1Title">Lokal mat nær kilden</h3>
+                    <p data-translate="whyCard1Text">Direkte handel fra gård og lokale produsenter gjør det enklere å se hvor maten kommer fra.</p>
                 </article>
                 <article class="eu-card">
                     <h3 data-translate="whyCard2Title">Dyrevelferd i fokus</h3>
@@ -143,7 +153,7 @@
         </section>
 
         <section class="platform-legend" aria-label="Plattformoversikt">
-            <h2 data-translate="platformHeading">Hvor brukes hva i Mat Sjekk?</h2>
+            <h2 data-translate="platformHeading">Hvor brukes hva i Matsjekk?</h2>
             <p class="feature-note" data-translate="platformNote">I appen skanner du varer i butikk og får trafikklys for risiko. Nettsiden er for å gå dypere: butikksøk, EU-bakgrunn, metode og åpne kilder.</p>
             <div class="platform-chip-row">
                 <span class="platform-chip platform-chip--web" data-translate="platformChipWeb">Hjem: Nettside (best på PC)</span>
@@ -166,34 +176,34 @@
                 </article>
                 <article class="eu-card">
                     <h3 data-translate="euMeansCard3Title">3. Leverandørkjede-risiko blir viktigere</h3>
-                    <p data-translate="euMeansCard3Text">Importør, leverandør og produsentnettverk betyr mer når direkte produktmerking er svak. Mat Sjekk flagger dette som gul risiko der det er relevant.</p>
+                    <p data-translate="euMeansCard3Text">Importør, leverandør og produsentnettverk betyr mer når direkte produktmerking er svak. Matsjekk flagger dette som gul risiko der det er relevant.</p>
                 </article>
             </div>
             <p><a class="btn btn-primary" href="news.html?cb=20260606f" data-translate="euMeansCta">Se EU-vedtak-siden</a></p>
         </section>
 
         <section class="platform-legend" aria-label="Siste oppdateringer">
-            <h2 data-translate="updatesHeading">Siste oppdateringer (juni 2026)</h2>
+            <h2 data-translate="updatesHeading">Siste oppdateringer (desember 2026)</h2>
             <div class="platform-chip-row">
-                <span class="platform-chip platform-chip--mix" data-translate="updatesChip1">EU-fane: søk, filter og delbar lenke (q/topic)</span>
-                <span class="platform-chip platform-chip--mix" data-translate="updatesChip2">EU-fane: tema-seksjoner i fast rekkefølge (GMO, Bovaer, Insektsmel)</span>
-                <span class="platform-chip platform-chip--mix" data-translate="updatesChip3">EU-fane: lokal leselenke + originalkilde per vedtak</span>
-                <span class="platform-chip platform-chip--app" data-translate="updatesChip4">App: tydeligere kildeknapper med originaltittel</span>
+                <span class="platform-chip platform-chip--app" data-translate="updatesChip1">App: versjon 1.1.13 klargjøres for App Store og Google Play</span>
+                <span class="platform-chip platform-chip--app" data-translate="updatesChip2">App: 11 språk i appen</span>
+                <span class="platform-chip platform-chip--mix" data-translate="updatesChip3">Kart: 81 480 gårdsbutikker i 50 land</span>
+                <span class="platform-chip platform-chip--mix" data-translate="updatesChip4">EU-vedtak: Bovaer, GMO/NGT og insektsmel</span>
             </div>
             <p class="feature-note" style="margin-top:0.8rem;" data-translate-html="updatesNoteHtml">Se detaljer under <a href="news.html?cb=20260606f">EU-vedtak</a>.</p>
         </section>
 
         <section>
             <h2 data-translate-html="appWarnsHeadingHtml">Hva appen faktisk varsler om <span class="section-chip section-chip--web">Nettsideinnhold</span></h2>
-            <p data-translate="appWarnsIntro">Mat Sjekk varsler om risikosignaler knyttet til Bovaer, GMO i fôrkjeder og insektsmel. Under er temaene som vurderes i dagens app.</p>
+            <p data-translate="appWarnsIntro">Matsjekk varsler om risikosignaler knyttet til Bovaer, GMO-fôr, insektsmel og NGT. Under er temaene som vurderes i dagens app.</p>
             <div id="app-theme-filter" class="topic-filter-row" role="tablist" aria-label="Filtrer tema">
-                <button class="topic-filter-btn active" type="button" data-filter="all" aria-pressed="true">Vis alle</button>
+                <button class="topic-filter-btn active" type="button" data-filter="all" aria-pressed="true" data-translate="filterAll">Vis alle</button>
                 <button class="topic-filter-btn" type="button" data-filter="bovaer" aria-pressed="false">Bovaer</button>
                 <button class="topic-filter-btn" type="button" data-filter="gmo" aria-pressed="false">GMO/NGT</button>
-                <button class="topic-filter-btn" type="button" data-filter="insect" aria-pressed="false">Insektsmel</button>
-                <button class="topic-filter-btn" type="button" data-filter="supplychain" aria-pressed="false">Leverandørkjede</button>
+                <button class="topic-filter-btn" type="button" data-filter="insect" aria-pressed="false" data-translate="filterInsect">Insektsmel</button>
+                <button class="topic-filter-btn" type="button" data-filter="supplychain" aria-pressed="false" data-translate="filterSupply">Leverandørkjede</button>
             </div>
-            <p id="app-theme-filter-status" class="muted">Viser alle temaer.</p>
+            <p id="app-theme-filter-status" class="muted" data-translate="filterStatusAll">Viser alle temaer.</p>
             <div class="story-grid">
                 <article class="story-card" data-topics="bovaer">
                     <a href="https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02022R0565-20260205" target="_blank" rel="noopener" aria-label="Dokumentasjon for Bovaer">
@@ -205,8 +215,8 @@
                         <p data-translate="story1Text">Vi følger særlig saker om fôrtilsetninger i meierikjeden, merking og forbrukerinformasjon om melk og storfe.</p>
                         <p class="theme-how" data-translate-html="story1How"><strong>Slik havner det i maten:</strong> Bovaer er et fôrtilsetningsstoff som gis til melkekyr for å redusere metanutslipp. Det kommer inn i kjeden via fôret → ku → melk og meieriprodukter.</p>
                         <a class="source-pill" href="#app-theme-filter" data-filter="bovaer" data-translate="story1Pill">Tema: Bovaer i meierikjeden</a>
-                        <p class="theme-explainer">Hva betyr dette for deg? <a href="news.html?cb=20260606f&topic=Bovaer#topic-bovaer">Se forklaring og vedtak for Bovaer</a>.</p>
-                        <p class="image-credit">Illustrasjonsfoto: <a href="https://commons.wikimedia.org/wiki/File:Innerdalst%C3%A5rnet_cows.jpg" target="_blank" rel="noopener">color line</a> (CC BY 2.0, Wikimedia Commons)</p>
+                        <p class="theme-explainer" data-translate-html="story1ExplainHtml">Hva betyr dette for deg? <a href="news.html?cb=20260606f&topic=Bovaer#topic-bovaer">Se forklaring og vedtak for Bovaer</a>.</p>
+                        <p class="image-credit"><span data-translate="imageCreditLabel">Illustrasjonsfoto:</span> <a href="https://commons.wikimedia.org/wiki/File:Innerdalst%C3%A5rnet_cows.jpg" target="_blank" rel="noopener">color line</a> (CC BY 2.0, Wikimedia Commons)</p>
                     </div>
                 </article>
                 <article class="story-card" data-topics="gmo supplychain">
@@ -219,8 +229,8 @@
                         <p data-translate="story2Text">Vi vurderer GMO/NGT-signaler i import- og leverandørkjeder, slik at du ser mulig risiko før varen treffer hylla.</p>
                         <p class="theme-how" data-translate-html="story2How"><strong>Slik havner det i maten:</strong> GMO/NGT-vekster brukes ofte i dyrefôr og importerte råvarer. De kan nå tallerkenen indirekte via fôr → kjøtt/oppdrett, eller direkte som ingrediens i bearbeidede produkter.</p>
                         <a class="source-pill" href="#app-theme-filter" data-filter="gmo" data-translate="story2Pill">Tema: GMO/NGT + leverandørkjede</a>
-                        <p class="theme-explainer">Hva betyr dette for deg? <a href="news.html?cb=20260606f&topic=GMO%2FNGT#topic-gmo">Se forklaring og vedtak for GMO/NGT</a>.</p>
-                        <p class="image-credit">Illustrasjonsfoto: <a href="https://commons.wikimedia.org/wiki/File:Dala_sheep_crossing_Valldalsvegen_in_%C3%98vstest%C3%B8len,_Fjord,_Norway,_2019_July.jpg" target="_blank" rel="noopener">Ximonic (Simo Räsänen)</a> (CC BY-SA 3.0, Wikimedia Commons)</p>
+                        <p class="theme-explainer" data-translate-html="story2ExplainHtml">Hva betyr dette for deg? <a href="news.html?cb=20260606f&topic=GMO%2FNGT#topic-gmo">Se forklaring og vedtak for GMO/NGT</a>.</p>
+                        <p class="image-credit"><span data-translate="imageCreditLabel">Illustrasjonsfoto:</span> <a href="https://commons.wikimedia.org/wiki/File:Dala_sheep_crossing_Valldalsvegen_in_%C3%98vstest%C3%B8len,_Fjord,_Norway,_2019_July.jpg" target="_blank" rel="noopener">Ximonic (Simo Räsänen)</a> (CC BY-SA 3.0, Wikimedia Commons)</p>
                     </div>
                 </article>
                 <article class="story-card" data-topics="gmo insect supplychain">
@@ -233,8 +243,8 @@
                         <p data-translate="story3Text">Appen vurderer risiko i fiskefôrkjeder, inkludert GMO-signaler og mulig indirekte eksponering via leverandørledd.</p>
                         <p class="theme-how" data-translate-html="story3How"><strong>Slik havner det i maten:</strong> Oppdrettsfisk fôres med blandinger som kan inneholde GMO-råvarer. Eksponeringen skjer indirekte: fôr → fisk → fersk oppdrettslaks i butikken.</p>
                         <a class="source-pill" href="#app-theme-filter" data-filter="insect" data-translate="story3Pill">Tema: GMO + insektsmel</a>
-                        <p class="theme-explainer">Hva betyr dette for deg? <a href="news.html?cb=20260606f&topic=Insektsmel#topic-insect">Se forklaring og vedtak for insektsmel</a>.</p>
-                        <p class="image-credit">Illustrasjonsfoto: <a href="https://commons.wikimedia.org/wiki/File:Lachsfarm._Insel_Tysnes_in_Norwegen_IMG_3016WI.jpg" target="_blank" rel="noopener">Kora27</a> (CC BY-SA 4.0, Wikimedia Commons)</p>
+                        <p class="theme-explainer" data-translate-html="story3ExplainHtml">Hva betyr dette for deg? <a href="news.html?cb=20260606f&topic=Insektsmel#topic-insect">Se forklaring og vedtak for insektsmel</a>.</p>
+                        <p class="image-credit"><span data-translate="imageCreditLabel">Illustrasjonsfoto:</span> <a href="https://commons.wikimedia.org/wiki/File:Lachsfarm._Insel_Tysnes_in_Norwegen_IMG_3016WI.jpg" target="_blank" rel="noopener">Kora27</a> (CC BY-SA 4.0, Wikimedia Commons)</p>
                     </div>
                 </article>
                 <article class="story-card" data-topics="insect">
@@ -247,8 +257,8 @@
                         <p data-translate="story4Text">Appen markerer produkter med mulig insekt-eksponering via ingrediens, merking eller leverandørkjede der informasjonen er usikker.</p>
                         <p class="theme-how" data-translate-html="story4How"><strong>Slik havner det i maten:</strong> Insektsmel er godkjent som «novel food» og brukes i fôr og enkelte matvarer. Det kan nå maten via fôr → dyr, eller direkte som ingrediens i bearbeidede produkter.</p>
                         <a class="source-pill" href="#app-theme-filter" data-filter="insect" data-translate="story4Pill">Tema: Insektsmel / novel food</a>
-                        <p class="theme-explainer">Hva betyr dette for deg? <a href="news.html?cb=20260606f&topic=Insektsmel#topic-insect">Se forklaring og vedtak for insektsmel</a>.</p>
-                        <p class="image-credit">Illustrasjonsfoto: <a href="https://commons.wikimedia.org/wiki/File:Fried_grasshoppers_in_Bangkok.jpg" target="_blank" rel="noopener">Thomas Schoch (Mosmas)</a> (CC BY-SA 2.5, Wikimedia Commons)</p>
+                        <p class="theme-explainer" data-translate-html="story4ExplainHtml">Hva betyr dette for deg? <a href="news.html?cb=20260606f&topic=Insektsmel#topic-insect">Se forklaring og vedtak for insektsmel</a>.</p>
+                        <p class="image-credit"><span data-translate="imageCreditLabel">Illustrasjonsfoto:</span> <a href="https://commons.wikimedia.org/wiki/File:Fried_grasshoppers_in_Bangkok.jpg" target="_blank" rel="noopener">Thomas Schoch (Mosmas)</a> (CC BY-SA 2.5, Wikimedia Commons)</p>
                     </div>
                 </article>
             </div>
@@ -256,7 +266,7 @@
 
         <section class="features">
             <h2 data-translate="featuresHeading">Funksjoner <span class="section-chip section-chip--app">Appfunksjoner</span></h2>
-            <p class="feature-note">Funksjonene under er i Mat Sjekk-appen (iOS/Android). Nettsiden brukes primært for butikksøk, metode og kildedokumentasjon.</p>
+            <p class="feature-note" data-translate="featuresNote">Funksjonene under er i Matsjekk-appen (iOS/Android). Nettsiden brukes primært for gårdsbutikkart, EU-vedtak og kildedokumentasjon.</p>
             <div class="feature-grid">
                 <div class="feature-card">
                     <div class="icon">🔍</div>
@@ -270,8 +280,8 @@
                 </div>
                 <div class="feature-card">
                     <div class="icon">🐟</div>
-                    <h3 data-translate="featureGmoTitle">GMO-fiskefôr</h3>
-                    <p data-translate="featureGmoText">Sjekk om oppdrettslaks inneholder GMO-fiskefôr</p>
+                    <h3 data-translate="featureGmoTitle">GMO-fôr</h3>
+                    <p data-translate="featureGmoText">Sjekk mulig kobling til GMO i dyrefôr, blant annet fiskefôr</p>
                 </div>
                 <div class="feature-card">
                     <div class="icon">🦗</div>
@@ -279,14 +289,19 @@
                     <p data-translate="featureInsectText">Varsler om produkter med insektinnhold</p>
                 </div>
                 <div class="feature-card">
-                    <div class="icon">📝</div>
-                    <h3 data-translate="featureListTitle">Handlelister</h3>
-                    <p data-translate="featureListText">Lag og administrer flere handlelister samtidig</p>
+                    <div class="icon">🧬</div>
+                    <h3 data-translate="featureNgtTitle">NGT</h3>
+                    <p data-translate="featureNgtText">Fargekodet varsel ved mulig kobling til nye genomteknikker (NGT)</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🏬</div>
+                    <h3 data-translate="featureFarmTitle">Gårdsbutikker</h3>
+                    <p data-translate="featureFarmText">Finn gårdsbutikker og lokal mat i Norge og mange andre land</p>
                 </div>
                 <div class="feature-card">
                     <div class="icon">🌍</div>
-                    <h3 data-translate="featureLangTitle">17 språk</h3>
-                    <p data-translate="featureLangText">Støtte for norsk, engelsk, svensk, dansk, finsk, tysk, nederlandsk, fransk, italiensk, portugisisk, spansk, koreansk, polsk, russisk, kinesisk, arabisk og thai</p>
+                    <h3 data-translate="featureLangTitle">11 språk</h3>
+                    <p data-translate="featureLangText">Appen finnes på norsk, engelsk, svensk, dansk, finsk, tysk, nederlandsk, fransk, italiensk, portugisisk og spansk</p>
                 </div>
             </div>
         </section>
@@ -310,13 +325,13 @@
         </section>
 
         <section class="about">
-            <h2 data-translate="aboutHeading">Om Mat Sjekk <span class="section-chip section-chip--mix">App + nettside</span></h2>
-            <p data-translate="aboutText1">Mat Sjekk er utviklet for bevisste forbrukere som ønsker full kontroll over hva de kjøper. Appen bruker data fra OpenFoodFacts og andre åpne kilder for å gi deg ærlig informasjon om matvarene dine.</p>
-            <p data-translate="aboutText2">Vi tar ikke stilling til om Bovaer, GMO eller insektmel er bra eller dårlig - vi gir deg bare informasjonen du trenger for å ta dine egne valg.</p>
+            <h2 data-translate="aboutHeading">Om Matsjekk <span class="section-chip section-chip--mix">App + nettside</span></h2>
+            <p data-translate="aboutText1">Matsjekk er utviklet av Einar's Apps for forbrukere som vil se fargekodet risiko for Bovaer, GMO-fôr, insektmel og NGT, og finne gårdsbutikker. Appen bruker data fra OpenFoodFacts og andre åpne kilder.</p>
+            <p data-translate="aboutText2">Vi tar ikke stilling til om Bovaer, GMO-fôr, insektmel eller NGT er bra eller dårlig. Vi gir informasjonen du trenger for å ta dine egne valg.</p>
             <p data-translate-html="aboutMethodLineHtml">Vil du forstå forskningen bak temaene, se <a href="research.html">slik leser du forskning</a>.</p>
             <div class="editorial-grid">
                 <div class="editorial-item" data-translate-html="editorial1Html"><strong>Datakilder</strong><br>OpenFoodFacts, åpne offentlige kilder, og verifiserte nettaviser.</div>
-                <div class="editorial-item" data-translate-html="editorial2Html"><strong>Redaksjonelt fokus</strong><br>Bovaer, insektsmel og GMO i fiskefôr, med europeisk dekning.</div>
+                <div class="editorial-item" data-translate-html="editorial2Html"><strong>Redaksjonelt fokus</strong><br>Bovaer, GMO-fôr, insektsmel og NGT, pluss kart over gårdsbutikker.</div>
                 <div class="editorial-item" data-translate-html="editorial3Html"><strong>Transparens</strong><br>Risikosignaler i appen bygger på sporbare kilder og vises med forklarende tekst.</div>
                 <div class="editorial-item" data-translate-html="editorial4Html"><strong>Oppdatering</strong><br>Risikoregler og butikklister oppdateres løpende for å holde innholdet relevant.</div>
             </div>
@@ -326,7 +341,7 @@
             <h2 data-translate="faqHeading">Vanlige spørsmål <span class="section-chip section-chip--mix">App + nettside</span></h2>
             <details>
                 <summary data-translate="faq1Q">Er appen helt gratis?</summary>
-                <p data-translate="faq1A">Ja, Mat Sjekk er helt gratis å laste ned og bruke. Vi finansieres gjennom annonser.</p>
+                <p data-translate="faq1A">Matsjekk er gratis å laste ned og bruke. Appen viser annonser, og du kan fjerne dem med et engangskjøp.</p>
             </details>
             <details>
                 <summary data-translate="faq2Q">Hvor kommer dataene fra?</summary>
@@ -334,11 +349,11 @@
             </details>
             <details>
                 <summary data-translate="faq3Q">Hvordan vet jeg om informasjonen er korrekt?</summary>
-                <p data-translate="faq3A">Vi baserer oss på offentlig tilgjengelig informasjon om hvilke produsenter som bruker Bovaer, GMO-fiskefôr eller insektmel. Produktdatabasen oppdateres kontinuerlig.</p>
+                <p data-translate="faq3A">Vi baserer oss på offentlig tilgjengelig informasjon om Bovaer, GMO-fôr, insektmel og NGT. Vurderingene er veiledende, og manglende treff betyr ikke at et produkt er uten risiko.</p>
             </details>
             <details>
                 <summary data-translate="faq4Q">Hvilke land støttes?</summary>
-                <p data-translate="faq4A">Appen fungerer i hele verden, men vi har spesialdata for Norge, Sverige, Danmark, Finland, Tyskland, Nederland, Frankrike, Italia, Portugal, Spania og Storbritannia.</p>
+                <p data-translate="faq4A">Appen kan brukes i mange land. Gårdsbutikkartet dekker 50 land, med 1 296 oppføringer i Norge. Publiserte risikoregler finnes for 49 land.</p>
             </details>
             <details>
                 <summary data-translate="faq5Q">Lagrer dere personlig informasjon?</summary>
@@ -356,13 +371,16 @@
 
     <footer>
         <div class="container">
-            <p data-translate="footerCopyright">&copy; 2026 Mat Sjekk / Einar's Apps. Alle rettigheter reservert.</p>
+            <p data-translate="footerCopyright">&copy; 2026 Matsjekk / Einar's Apps. Alle rettigheter reservert.</p>
             <p>
                 <a href="privacy.html" data-translate="privacy">Personvern</a> | 
                 <a href="terms.html" data-translate="terms">Vilkår</a> |
                 <a href="research.html">Slik leser du forskning</a> |
                 <a href="analytics.html" data-translate="analytics">Analytics</a>
             </p>
+            <!-- Buy Me a Coffee: Einar has not provided a URL yet. Uncomment and add the real link when ready.
+            <p><a href="BUY_ME_A_COFFEE_URL">Støtt Matsjekk</a></p>
+            -->
         </div>
     </footer>
 
@@ -371,10 +389,10 @@
             Scan for app
         </button>
         <div id="sticky-qr-panel" class="sticky-qr-panel" hidden>
-            <p class="sticky-qr-title">Last ned Mat Sjekk</p>
+            <p class="sticky-qr-title">Last ned Matsjekk</p>
             <div class="sticky-qr-row">
-                <a href="https://apps.apple.com/app/mat-sjekk/id6759604589" target="_blank" rel="noopener">
-                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=96x96&data=https%3A%2F%2Fapps.apple.com%2Fapp%2Fmat-sjekk%2Fid6759604589" alt="QR App Store" loading="lazy" />
+                <a href="https://apps.apple.com/app/id6759604589" target="_blank" rel="noopener" data-app-store-link>
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=96x96&data=https%3A%2F%2Fapps.apple.com%2Fapp%2Fid6759604589" alt="QR App Store" loading="lazy" />
                     <span>App Store</span>
                 </a>
                 <a href="https://play.google.com/store/apps/details?id=com.ebors.matsjekk" target="_blank" rel="noopener">
@@ -389,8 +407,8 @@
         </div>
     </div>
 
-        <script src="js/site-config.js?v=20260403a"></script>
-        <script src="lang.local.js?v=20260627f"></script>
+        <script src="js/site-config.js?v=20261230a"></script>
+        <script src="lang.local.js?v=20261230a"></script>
         <script src="js/ads-loader.js"></script>
         <script src="js/analytics-loader.js"></script>
         <script src="consent.js"></script>
@@ -487,9 +505,14 @@
                     });
 
                     if (statusEl) {
-                        statusEl.textContent = key === 'all'
-                            ? 'Viser alle temaer.'
-                            : `Filter aktivt: ${labels[key] || key}.`;
+                        const lang = document.documentElement.lang || 'nb';
+                        if (key === 'all') {
+                            statusEl.textContent = lang === 'en' ? 'Showing all topics.' : 'Viser alle temaer.';
+                        } else {
+                            statusEl.textContent = lang === 'en'
+                                ? `Filter active: ${labels[key] || key}.`
+                                : `Filter aktivt: ${labels[key] || key}.`;
+                        }
                     }
                 }
 
