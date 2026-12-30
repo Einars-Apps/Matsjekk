@@ -63,11 +63,11 @@
             <div class="header-row">
                 <div class="brand">
                     <h1 data-translate="title">🛒 Matsjekk</h1>
-                    <p class="tagline" data-translate="tagline">Bovaer, GMO-fôr og insektmel</p>
+                    <p class="tagline" data-translate="tagline">Bovaer, GMO-fôr, insektmel og NGT</p>
                 </div>
                 <div class="controls">
-                    <label for="lang-select" class="visually-hidden">Velg språk</label>
-                    <select id="lang-select" aria-label="Velg språk"></select>
+                    <label for="lang-select" class="visually-hidden" data-translate="langSelectLabel">Velg språk</label>
+                    <select id="lang-select" aria-label="Velg språk" data-translate-aria="langSelectLabel"></select>
                     <a class="btn small" href="privacy.html" data-translate="privacy">Personvern</a>
                 </div>
             </div>
@@ -76,7 +76,7 @@
                 <a href="gardsbutikker.html" data-translate="navFarmshops">Gårdsbutikker</a>
                 <a href="okologiske-gardsbutikker.html" data-translate="navOrganicFarmshops">Økologiske gårdsbutikker</a>
                 <a href="innvandrerbutikker.html" data-translate="navImmigrantShops">Innvandrerbutikker</a>
-                <a href="news.html?cb=20260606f">EU-vedtak</a>
+                <a href="news.html?cb=20260606f" data-translate="navEuDecisions">EU-vedtak</a>
                 <a href="research.html" data-translate="navResearch">Forskning</a>
                 <a href="#contact" data-translate="navContact">Kontakt oss</a>
             </nav>
@@ -197,13 +197,13 @@
             <h2 data-translate-html="appWarnsHeadingHtml">Hva appen faktisk varsler om <span class="section-chip section-chip--web">Nettsideinnhold</span></h2>
             <p data-translate="appWarnsIntro">Matsjekk varsler om risikosignaler knyttet til Bovaer, GMO-fôr, insektsmel og NGT. Under er temaene som vurderes i dagens app.</p>
             <div id="app-theme-filter" class="topic-filter-row" role="tablist" aria-label="Filtrer tema">
-                <button class="topic-filter-btn active" type="button" data-filter="all" aria-pressed="true">Vis alle</button>
+                <button class="topic-filter-btn active" type="button" data-filter="all" aria-pressed="true" data-translate="filterAll">Vis alle</button>
                 <button class="topic-filter-btn" type="button" data-filter="bovaer" aria-pressed="false">Bovaer</button>
                 <button class="topic-filter-btn" type="button" data-filter="gmo" aria-pressed="false">GMO/NGT</button>
-                <button class="topic-filter-btn" type="button" data-filter="insect" aria-pressed="false">Insektsmel</button>
-                <button class="topic-filter-btn" type="button" data-filter="supplychain" aria-pressed="false">Leverandørkjede</button>
+                <button class="topic-filter-btn" type="button" data-filter="insect" aria-pressed="false" data-translate="filterInsect">Insektsmel</button>
+                <button class="topic-filter-btn" type="button" data-filter="supplychain" aria-pressed="false" data-translate="filterSupply">Leverandørkjede</button>
             </div>
-            <p id="app-theme-filter-status" class="muted">Viser alle temaer.</p>
+            <p id="app-theme-filter-status" class="muted" data-translate="filterStatusAll">Viser alle temaer.</p>
             <div class="story-grid">
                 <article class="story-card" data-topics="bovaer">
                     <a href="https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02022R0565-20260205" target="_blank" rel="noopener" aria-label="Dokumentasjon for Bovaer">
@@ -215,8 +215,8 @@
                         <p data-translate="story1Text">Vi følger særlig saker om fôrtilsetninger i meierikjeden, merking og forbrukerinformasjon om melk og storfe.</p>
                         <p class="theme-how" data-translate-html="story1How"><strong>Slik havner det i maten:</strong> Bovaer er et fôrtilsetningsstoff som gis til melkekyr for å redusere metanutslipp. Det kommer inn i kjeden via fôret → ku → melk og meieriprodukter.</p>
                         <a class="source-pill" href="#app-theme-filter" data-filter="bovaer" data-translate="story1Pill">Tema: Bovaer i meierikjeden</a>
-                        <p class="theme-explainer">Hva betyr dette for deg? <a href="news.html?cb=20260606f&topic=Bovaer#topic-bovaer">Se forklaring og vedtak for Bovaer</a>.</p>
-                        <p class="image-credit">Illustrasjonsfoto: <a href="https://commons.wikimedia.org/wiki/File:Innerdalst%C3%A5rnet_cows.jpg" target="_blank" rel="noopener">color line</a> (CC BY 2.0, Wikimedia Commons)</p>
+                        <p class="theme-explainer" data-translate-html="story1ExplainHtml">Hva betyr dette for deg? <a href="news.html?cb=20260606f&topic=Bovaer#topic-bovaer">Se forklaring og vedtak for Bovaer</a>.</p>
+                        <p class="image-credit"><span data-translate="imageCreditLabel">Illustrasjonsfoto:</span> <a href="https://commons.wikimedia.org/wiki/File:Innerdalst%C3%A5rnet_cows.jpg" target="_blank" rel="noopener">color line</a> (CC BY 2.0, Wikimedia Commons)</p>
                     </div>
                 </article>
                 <article class="story-card" data-topics="gmo supplychain">
@@ -229,8 +229,8 @@
                         <p data-translate="story2Text">Vi vurderer GMO/NGT-signaler i import- og leverandørkjeder, slik at du ser mulig risiko før varen treffer hylla.</p>
                         <p class="theme-how" data-translate-html="story2How"><strong>Slik havner det i maten:</strong> GMO/NGT-vekster brukes ofte i dyrefôr og importerte råvarer. De kan nå tallerkenen indirekte via fôr → kjøtt/oppdrett, eller direkte som ingrediens i bearbeidede produkter.</p>
                         <a class="source-pill" href="#app-theme-filter" data-filter="gmo" data-translate="story2Pill">Tema: GMO/NGT + leverandørkjede</a>
-                        <p class="theme-explainer">Hva betyr dette for deg? <a href="news.html?cb=20260606f&topic=GMO%2FNGT#topic-gmo">Se forklaring og vedtak for GMO/NGT</a>.</p>
-                        <p class="image-credit">Illustrasjonsfoto: <a href="https://commons.wikimedia.org/wiki/File:Dala_sheep_crossing_Valldalsvegen_in_%C3%98vstest%C3%B8len,_Fjord,_Norway,_2019_July.jpg" target="_blank" rel="noopener">Ximonic (Simo Räsänen)</a> (CC BY-SA 3.0, Wikimedia Commons)</p>
+                        <p class="theme-explainer" data-translate-html="story2ExplainHtml">Hva betyr dette for deg? <a href="news.html?cb=20260606f&topic=GMO%2FNGT#topic-gmo">Se forklaring og vedtak for GMO/NGT</a>.</p>
+                        <p class="image-credit"><span data-translate="imageCreditLabel">Illustrasjonsfoto:</span> <a href="https://commons.wikimedia.org/wiki/File:Dala_sheep_crossing_Valldalsvegen_in_%C3%98vstest%C3%B8len,_Fjord,_Norway,_2019_July.jpg" target="_blank" rel="noopener">Ximonic (Simo Räsänen)</a> (CC BY-SA 3.0, Wikimedia Commons)</p>
                     </div>
                 </article>
                 <article class="story-card" data-topics="gmo insect supplychain">
@@ -243,8 +243,8 @@
                         <p data-translate="story3Text">Appen vurderer risiko i fiskefôrkjeder, inkludert GMO-signaler og mulig indirekte eksponering via leverandørledd.</p>
                         <p class="theme-how" data-translate-html="story3How"><strong>Slik havner det i maten:</strong> Oppdrettsfisk fôres med blandinger som kan inneholde GMO-råvarer. Eksponeringen skjer indirekte: fôr → fisk → fersk oppdrettslaks i butikken.</p>
                         <a class="source-pill" href="#app-theme-filter" data-filter="insect" data-translate="story3Pill">Tema: GMO + insektsmel</a>
-                        <p class="theme-explainer">Hva betyr dette for deg? <a href="news.html?cb=20260606f&topic=Insektsmel#topic-insect">Se forklaring og vedtak for insektsmel</a>.</p>
-                        <p class="image-credit">Illustrasjonsfoto: <a href="https://commons.wikimedia.org/wiki/File:Lachsfarm._Insel_Tysnes_in_Norwegen_IMG_3016WI.jpg" target="_blank" rel="noopener">Kora27</a> (CC BY-SA 4.0, Wikimedia Commons)</p>
+                        <p class="theme-explainer" data-translate-html="story3ExplainHtml">Hva betyr dette for deg? <a href="news.html?cb=20260606f&topic=Insektsmel#topic-insect">Se forklaring og vedtak for insektsmel</a>.</p>
+                        <p class="image-credit"><span data-translate="imageCreditLabel">Illustrasjonsfoto:</span> <a href="https://commons.wikimedia.org/wiki/File:Lachsfarm._Insel_Tysnes_in_Norwegen_IMG_3016WI.jpg" target="_blank" rel="noopener">Kora27</a> (CC BY-SA 4.0, Wikimedia Commons)</p>
                     </div>
                 </article>
                 <article class="story-card" data-topics="insect">
@@ -257,8 +257,8 @@
                         <p data-translate="story4Text">Appen markerer produkter med mulig insekt-eksponering via ingrediens, merking eller leverandørkjede der informasjonen er usikker.</p>
                         <p class="theme-how" data-translate-html="story4How"><strong>Slik havner det i maten:</strong> Insektsmel er godkjent som «novel food» og brukes i fôr og enkelte matvarer. Det kan nå maten via fôr → dyr, eller direkte som ingrediens i bearbeidede produkter.</p>
                         <a class="source-pill" href="#app-theme-filter" data-filter="insect" data-translate="story4Pill">Tema: Insektsmel / novel food</a>
-                        <p class="theme-explainer">Hva betyr dette for deg? <a href="news.html?cb=20260606f&topic=Insektsmel#topic-insect">Se forklaring og vedtak for insektsmel</a>.</p>
-                        <p class="image-credit">Illustrasjonsfoto: <a href="https://commons.wikimedia.org/wiki/File:Fried_grasshoppers_in_Bangkok.jpg" target="_blank" rel="noopener">Thomas Schoch (Mosmas)</a> (CC BY-SA 2.5, Wikimedia Commons)</p>
+                        <p class="theme-explainer" data-translate-html="story4ExplainHtml">Hva betyr dette for deg? <a href="news.html?cb=20260606f&topic=Insektsmel#topic-insect">Se forklaring og vedtak for insektsmel</a>.</p>
+                        <p class="image-credit"><span data-translate="imageCreditLabel">Illustrasjonsfoto:</span> <a href="https://commons.wikimedia.org/wiki/File:Fried_grasshoppers_in_Bangkok.jpg" target="_blank" rel="noopener">Thomas Schoch (Mosmas)</a> (CC BY-SA 2.5, Wikimedia Commons)</p>
                     </div>
                 </article>
             </div>
@@ -266,7 +266,7 @@
 
         <section class="features">
             <h2 data-translate="featuresHeading">Funksjoner <span class="section-chip section-chip--app">Appfunksjoner</span></h2>
-            <p class="feature-note">Funksjonene under er i Matsjekk-appen (iOS/Android). Nettsiden brukes primært for gårdsbutikkart, EU-vedtak og kildedokumentasjon.</p>
+            <p class="feature-note" data-translate="featuresNote">Funksjonene under er i Matsjekk-appen (iOS/Android). Nettsiden brukes primært for gårdsbutikkart, EU-vedtak og kildedokumentasjon.</p>
             <div class="feature-grid">
                 <div class="feature-card">
                     <div class="icon">🔍</div>
@@ -505,9 +505,14 @@
                     });
 
                     if (statusEl) {
-                        statusEl.textContent = key === 'all'
-                            ? 'Viser alle temaer.'
-                            : `Filter aktivt: ${labels[key] || key}.`;
+                        const lang = document.documentElement.lang || 'nb';
+                        if (key === 'all') {
+                            statusEl.textContent = lang === 'en' ? 'Showing all topics.' : 'Viser alle temaer.';
+                        } else {
+                            statusEl.textContent = lang === 'en'
+                                ? `Filter active: ${labels[key] || key}.`
+                                : `Filter aktivt: ${labels[key] || key}.`;
+                        }
                     }
                 }
 
