@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.13
+
+- Versjon 1.1.13+3627020. Byggnummeret ligger over alle tidligere brukte numre: iOS/TestFlight 3627010, Huawei AppGallery 3626751 og gjeldende pubspec 3626702.
+- iOS deklarerer alle språk appen faktisk støtter (en, nb, sv, da, fi, de, nl, fr, it, es, pt), slik at App Store kan vise de reelle språkene i stedet for bare engelsk.
+- Synlig appnavn er «Matsjekk» på iOS (hjemskjerm) og Android (launcher). Bundle-id og pakkenavn er uendret.
+
 ## Unreleased (working)
 
 - Local Play candidate 1.1.9+3501949. 3501948 is the current internal release and is not reused. The purchase screen states whether the buy button is hidden because the local lifetime right exists, Play is unavailable, or Play did not return the product. Not uploaded.
