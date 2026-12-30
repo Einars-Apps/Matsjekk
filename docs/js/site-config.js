@@ -2,9 +2,13 @@
   'use strict';
 
   const config = {
-    appStoreUrl: 'https://apps.apple.com/app/mat-sjekk/id6759604589',
+    appStoreUrl: 'https://apps.apple.com/app/id6759604589',
     googlePlayUrl: 'https://play.google.com/store/apps/details?id=com.ebors.matsjekk',
     appGalleryUrl: 'https://appgallery.huawei.com/search/Mat%20Sjekk',
+    appVersion: '1.1.13',
+    farmshopCount: 81480,
+    farmshopCountryCount: 50,
+    norwayFarmshopCount: 1296,
     appLanguageNames: [
       'Norsk',
       'English',
@@ -13,16 +17,10 @@
       'Suomi',
       'Deutsch',
       'Nederlands',
-      'Francais',
+      'Français',
       'Italiano',
-      'Portugues',
-      'Espanol',
-      '한국어',
-      'Polski',
-      'Русский',
-      '中文',
-      'العربية',
-      'ภาษาไทย'
+      'Português',
+      'Español'
     ]
   };
 
@@ -43,6 +41,9 @@
     });
     scope.querySelectorAll('[data-app-language-list]').forEach((el) => {
       el.textContent = config.appLanguageNames.join(', ');
+    });
+    scope.querySelectorAll('[data-app-version]').forEach((el) => {
+      el.textContent = config.appVersion;
     });
   }
 
