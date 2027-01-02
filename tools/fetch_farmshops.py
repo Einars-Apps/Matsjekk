@@ -123,6 +123,7 @@ source_record_closure_reason = _quality.source_record_closure_reason
 repair_shop_coordinates = _quality.repair_shop_coordinates
 kartverket_geocode = _quality.kartverket_geocode
 is_excluded_source = _quality.is_excluded_source
+is_excluded_other_source = _quality.is_excluded_other_source
 reset_quality_report = _quality.reset_report
 
 
@@ -801,6 +802,7 @@ def _prepare_archived_items(code, items):
     if code == 'NO':
         cleaned = [item for item in cleaned if not is_excluded_source(item)]
         return merge_cross_source(cleaned)[:MAX_ARCHIVE_ITEMS_PER_COUNTRY]
+    cleaned = [item for item in cleaned if not is_excluded_other_source(item)]
     return dedupe(cleaned)[:MAX_ARCHIVE_ITEMS_PER_COUNTRY]
 
 
@@ -1669,15 +1671,21 @@ def fetch_hanen_gardsbutikker():
     print(f'Fetched {len(items)} Hanen gardsbutikker with coordinates')
     return items
 
+def _drop_excluded_other(cc, items):
+    if cc == 'NO':
+        return items
+    return [item for item in items if not is_excluded_other_source(item)]
+
+
 def _stored_country_items(cc, previous_by_code, archive_by_code, failed_countries, country_name, reason):
     print(f'{reason} for {country_name}', file=sys.stderr)
-    fallback_items = previous_by_code.get(cc, [])
+    fallback_items = _drop_excluded_other(cc, previous_by_code.get(cc, []))
     if fallback_items:
         print(f'  Using fallback from previous dataset for {country_name}: {len(fallback_items)} items')
         archive_by_code[cc] = dedupe(archive_by_code.get(cc, []) + fallback_items)
         failed_countries.append(country_name)
         return fallback_items
-    archived = dedupe(archive_by_code.get(cc, []))
+    archived = _drop_excluded_other(cc, dedupe(archive_by_code.get(cc, [])))
     if archived:
         print(f'  Using fallback from archive for {country_name}: {len(archived)} items')
         failed_countries.append(country_name)
@@ -1747,6 +1755,11 @@ def main():
                     )
                 if cc == 'IT':
                     merged_country_items = _apply_italy_submission_seeds(merged_country_items)
+                if cc != 'NO':
+                    merged_country_items = [
+                        item for item in merged_country_items
+                        if not is_excluded_other_source(item)
+                    ]
                 all_items.extend(merged_country_items)
             else:
                 merged_country_items = dedupe(tagged_current + archive_items) if archive_items else tagged_current
@@ -1760,6 +1773,11 @@ def main():
                     )
                 if cc == 'IT':
                     merged_country_items = _apply_italy_submission_seeds(merged_country_items)
+                if cc != 'NO':
+                    merged_country_items = [
+                        item for item in merged_country_items
+                        if not is_excluded_other_source(item)
+                    ]
                 all_items.extend(merged_country_items)
 
             archive_by_code[cc] = dedupe(archive_by_code.get(cc, []) + merged_country_items)
