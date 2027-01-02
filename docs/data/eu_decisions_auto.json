@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:28:41.346855+00:00",
+  "updated_at": "2027-01-02T05:26:19.623673+00:00",
   "source": "google-news-rss-eu-filter",
   "window_days": 1095,
   "items": [
@@ -92,6 +92,17 @@
       "google_news_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUHBWcjhOb2o5cmtxTmVaZS11Q08xZ3o5RTVNTVRvSHhZNVZJY01uQ3Y0NEJObjJYMEpxYWlzdHdiQ0hOeUplM1dJV1JQOVgtcC1VbW0yQUpTTzJVUW00VU5pSWluTGdJRkVkYlVzRlBzeVJnemZBSHdveEFMbXFGcElwSWx2X2RQeFJzRkd3bG1nTW5CdzFLb0d1X05jM29MMWYyNXQ0Vm14OE9idHZ0SHNJR3BzOWZPRTFIUHZNbGE1b0JmRkVOWW5HdnNhUG5ZbGlnMEZfQXNLNXcwbzJnVEVPWmg2NGM?oc=5"
     },
     {
+      "date": "2026-06-09T07:00:00+00:00",
+      "title": "30-06-2026 17:00 STOA workshop: Europe's future after embracing New Genomic Techniques - European Parliament",
+      "type": "Automatisk oppdaget oppdatering",
+      "topic": "GMO/NGT",
+      "summary": " 30-06-2026 17:00 STOA workshop: Europe's future after embracing New Genomic Techniques &nbsp;&nbsp; European Parliament ",
+      "url": "https://www.europarl.europa.eu/thinktank/fr/events/details/stoa-workshop-europe-s-future-after-embr/20260609WKS07221",
+      "source": "European Parliament",
+      "id": "61efeb1ed0f6d805",
+      "google_news_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPclFMTnZWZTR1SkNSM29YZXFpdGVDbmFnbTJOWHVQXzRYVVhVZjk2Ti1MMkR5ckdsZEpGRmtvbU5sYU1DdXhKUEpNT0NaNVNSS19ESGN2UVZDdURzVk1BOGkyNFlTYzItdkpqT195TDZwM2JpSjJabExTeGNMcnRUQy13UE5UUlRia3B5Zm9lTFgxWGpsOFVLYkNVQ3RFMFhjWnRzRW12R0Y3ZFg0OGlQVUpSaVlJV3M?oc=5"
+    },
+    {
       "date": "2026-03-30T07:10:59+00:00",
       "title": "Consultation on the determination of the status of a novel food under Article 4(2) of Regulation (EU) 2015/2283 - food.ec.europa.eu",
       "type": "Automatisk oppdaget oppdatering",
@@ -112,17 +123,6 @@
       "source": "EUR-Lex",
       "id": "ff0c1e7396c6db9f",
       "google_news_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwM1dJbk1BbmpvNlRmVFNWS21kdjhZUGFVSlhIMWxWWm9SRFk0ZHdocmFuNFJfRF80SkR5SkFmbVdfSlVHbHZlMEVwWHBYZ3V0ZzFPa3lxc2RqNG5VU2lTSl93ZENBaEdOdF8wVGhxU3oyVU55S1dMTy10S3A?oc=5"
-    },
-    {
-      "date": "2025-12-15T08:00:00+00:00",
-      "title": "EUROPEAN COMMISSION Standing Committee on Plants, Animals, Food and Feed Section Novel Food and Toxicological Safety of the Food - food.ec.europa.eu",
-      "type": "Automatisk oppdaget oppdatering",
-      "topic": "Insektsmel",
-      "summary": " EUROPEAN COMMISSION Standing Committee on Plants, Animals, Food and Feed Section Novel Food and Toxicological Safety of the Food &nbsp;&nbsp; food.ec.europa.eu ",
-      "url": "https://food.ec.europa.eu/document/download/b79436a9-7987-4f8d-a728-87c6ac4ca9be_en?filename=reg-com_toxic_20251215_sum.pdf",
-      "source": "food.ec.europa.eu",
-      "id": "8864f6a449d51ee6",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaC05UEJTeVhiV2JDMldtblh4N3RjTTJUdjN1RXJnc1RJX1N0akhCcU1Pb1U0czRPOUp3LWR2Sl9KalFaMkF1LWFmRnd2RE9HX0ZWWTNKM3czOXotMnhaY2lTNk84SWRFZ1g5aGRUdDNtZjhMeUFXb1RoemFpLURJM2J4V0oyUDE4VTh5NUdIU2w5Zm1URnplanFIOWRIaFFZR2hScDFWTmlyb3puVXZkdUNJc1hBcUkwU2YyS01ocVo?oc=5"
     },
     {
       "date": "2025-12-04T08:00:00+00:00",
@@ -200,6 +200,17 @@
       "source": "food.ec.europa.eu",
       "id": "407ad03db6a92783",
       "google_news_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR2pBaEpCekhoVU1SanJYUWpGcjltazlZTmFCSWNsallOX0RzMURKVWdaNTROWGhYYnQxTDZwVG1IUlFWb21DeUJBSGJUYUZKMC12Vjhjc0NqV0V6WkVNcnJKcnZKX3p0cDUzbDR1UFJpa2tPSUlxczM1TF9JWmw4T0ZrSjFxb2RMYkJOaWE0RnhEUE1X?oc=5"
+    },
+    {
+      "date": "2024-08-08T15:53:53+00:00",
+      "title": "1 EN ANNEX ‘ANNEX Template cover letter accompanying an application for novel food EUROPEAN COMMISSION Directorate General Di - EUR-Lex",
+      "type": "Automatisk oppdaget oppdatering",
+      "topic": "Insektsmel",
+      "summary": " 1 EN ANNEX ‘ANNEX Template cover letter accompanying an application for novel food EUROPEAN COMMISSION Directorate General Di &nbsp;&nbsp; EUR-Lex ",
+      "url": "https://eur-lex.europa.eu/resource.html?uri=cellar:9576feda-d4fd-11eb-895a-01aa75ed71a1.0017.02/DOC_2&format=PDF",
+      "source": "EUR-Lex",
+      "id": "886ebc435756833d",
+      "google_news_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZWNmdWhGeW9sbkNzY3hBZFV6SlYzQ2FWTFpKUzVpbDk1NERhRjNMajVCS05oeTFBcVRSdE9sWFR0cHRaSEJKRTZLbkRVSGVJWjlBak9EbE5VTVJsTUwzdmtSNjlUODAzbExsaDVXRmpfbjVqcUhwRWM0NExTdUxIb0dGYUZMMTJSN2pQaVBBcklPVy00bnNOWVo4b294Z1RmWGFnZFFQRklGai1Bd21kSW9R?oc=5"
     },
     {
       "date": "2024-02-02T08:00:00+00:00",
