@@ -355,6 +355,22 @@ def test_osm_closure_tags_and_source_flags():
     assert module.source_record_closure_reason({'active': False}, 'Hanen') == 'Hanen active=False'
 
 
+def test_reviewed_other_country_ids_stay_excluded():
+    module = load_module()
+    assert module._quality.is_excluded_other_source({'id': 4359591109, 'name': 'Systembolaget'})
+    assert module._quality.is_excluded_other_source({'id': '41530300', 'name': 'Feskekörka'})
+    assert module._quality.is_excluded_other_source({'id': 761293929, 'name': 'Winemark'})
+    assert not module._quality.is_excluded_other_source({'id': 457300586, 'name': 'Brunneby Musteri'})
+    assert not module.is_excluded_source({'id': 4359591109, 'name': 'Systembolaget'})
+    kept = module._drop_excluded_other('SE', [
+        {'id': 4359591109, 'name': 'Systembolaget'},
+        {'id': 457300586, 'name': 'Brunneby Musteri'},
+    ])
+    assert [item['name'] for item in kept] == ['Brunneby Musteri']
+    norway = module._drop_excluded_other('NO', [{'id': 4359591109, 'name': 'Systembolaget'}])
+    assert norway[0]['name'] == 'Systembolaget'
+
+
 def test_excluded_non_farm_is_not_prepared_into_norway():
     module = load_module()
     littbonde = _shop(

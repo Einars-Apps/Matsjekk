@@ -936,19 +936,6 @@
     "source": "osm"
   },
   {
-    "id": 1136067073,
-    "name": "Bomgaars",
-    "country": "United States",
-    "region": "West North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 42.4768579,
-    "lon": -96.3322359,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 1155687134,
     "name": "Olive Oil Shops",
     "country": "United States",
@@ -5846,19 +5833,6 @@
     "source": "osm"
   },
   {
-    "id": 3385406167,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "West North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 39.0425609,
-    "lon": -94.5917763,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 3388195592,
     "name": "North Conway Olive Oil Company",
     "country": "United States",
@@ -9684,19 +9658,6 @@
     "source": "osm"
   },
   {
-    "id": 4423880302,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "South Atlantic",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 38.9810254,
-    "lon": -76.5403699,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 4426792833,
     "name": "Waters Winery Tasting Room",
     "country": "United States",
@@ -11448,20 +11409,6 @@
     "source": "osm"
   },
   {
-    "id": 4762141433,
-    "name": "Total Wine",
-    "country": "United States",
-    "region": "FL",
-    "municipality": "Coral Springs",
-    "products": [],
-    "website": "https://www.totalwine.com/store-info/927",
-    "lat": 26.2616169,
-    "lon": -80.2507864,
-    "address": "North University Drive 2564, 33065",
-    "source": "osm",
-    "phone": "+1 954-227-7093"
-  },
-  {
     "id": 4768858627,
     "name": "Superior Discount Liquors",
     "country": "United States",
@@ -11512,19 +11459,6 @@
     "lat": 44.9137387,
     "lon": -85.6524721,
     "address": "Elm Valley Road 4519, 49682",
-    "source": "osm"
-  },
-  {
-    "id": 4786392578,
-    "name": "ABC Fine Wine & Spirits",
-    "country": "United States",
-    "region": "South Atlantic",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 26.2587016,
-    "lon": -80.1040675,
-    "address": null,
     "source": "osm"
   },
   {
@@ -15028,20 +14962,6 @@
     "source": "osm"
   },
   {
-    "id": 5721555828,
-    "name": "Total Wine",
-    "country": "United States",
-    "region": "TX",
-    "municipality": "Lewisville",
-    "products": [],
-    "website": "https://www.totalwine.com/store-info/507",
-    "lat": 33.0088013,
-    "lon": -96.9789473,
-    "address": "South Stemmons Freeway 2325, 75067",
-    "source": "osm",
-    "phone": "+1 214-488-5713"
-  },
-  {
     "id": 5724065520,
     "name": "Ponte Vinyard",
     "country": "United States",
@@ -17013,19 +16933,6 @@
     "website": null,
     "lat": 41.06247,
     "lon": -83.6697727,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 6179492195,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "South Atlantic",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 30.2534575,
-    "lon": -81.5309595,
     "address": null,
     "source": "osm"
   },
@@ -19372,19 +19279,6 @@
     "source": "osm"
   },
   {
-    "id": 6770213868,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "East North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 41.9217214,
-    "lon": -88.2720934,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 6775283894,
     "name": "Clay Hill Corners",
     "country": "United States",
@@ -19489,20 +19383,6 @@
     "lon": -120.4701078,
     "address": null,
     "source": "osm"
-  },
-  {
-    "id": 6789685434,
-    "name": "Total Wine",
-    "country": "United States",
-    "region": "CA",
-    "municipality": "Sacramento",
-    "products": [],
-    "website": "https://www.totalwine.com/store-info/1108",
-    "lat": 38.5969471,
-    "lon": -121.4167539,
-    "address": "Arden Way 2121, 95825",
-    "source": "osm",
-    "phone": "+1 916-921-5328"
   },
   {
     "id": 6791548110,
@@ -20728,19 +20608,6 @@
     "phone": "+1-336-243-7220"
   },
   {
-    "id": 7099312057,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "West North Central",
-    "municipality": "Town & Country",
-    "products": [],
-    "website": null,
-    "lat": 38.6227347,
-    "lon": -90.5164744,
-    "address": "Town and Country Crossing Drive 1146, 63017",
-    "source": "osm"
-  },
-  {
     "id": 7100193724,
     "name": "Bonde",
     "country": "United States",
@@ -20912,20 +20779,6 @@
     "lon": -122.4523637,
     "address": null,
     "source": "osm"
-  },
-  {
-    "id": 7152295152,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "IL",
-    "municipality": "Springfield",
-    "products": [],
-    "website": "https://chwinery.com/",
-    "lat": 39.7667442,
-    "lon": -89.7043434,
-    "address": "Wabash Avenue 2501, 62704",
-    "source": "osm",
-    "phone": "+1-217-321-9100"
   },
   {
     "id": 7165274776,
@@ -26084,19 +25937,6 @@
     "phone": "+1-509-338-4699"
   },
   {
-    "id": 8677030424,
-    "name": "ABC Fine Wine & Spirits",
-    "country": "United States",
-    "region": "South Atlantic",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 28.601118,
-    "lon": -81.3069029,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 8677975849,
     "name": "Bronzeville Winery",
     "country": "United States",
@@ -26819,20 +26659,6 @@
     "source": "osm"
   },
   {
-    "id": 8879253612,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "MI",
-    "municipality": "Clinton Township",
-    "products": [],
-    "website": "https://chwinery.com/locations/michigan/clinton-township",
-    "lat": 42.625895,
-    "lon": -82.9446069,
-    "address": "Hall Road 17440, 48038",
-    "source": "osm",
-    "phone": "+1-586-464-9463"
-  },
-  {
     "id": 8883997338,
     "name": "Lincoln Square Farmers Market",
     "country": "United States",
@@ -27286,19 +27112,6 @@
     "lat": 37.7945732,
     "lon": -122.3988442,
     "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 9004771594,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "OH",
-    "municipality": "Orange",
-    "products": [],
-    "website": null,
-    "lat": 41.448837,
-    "lon": -81.4873103,
-    "address": "Harvard Road 27200, 44122",
     "source": "osm"
   },
   {
@@ -33803,19 +33616,6 @@
     "source": "osm"
   },
   {
-    "id": 10578097674,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "IL",
-    "municipality": "Oak Park",
-    "products": [],
-    "website": null,
-    "lat": 41.8888726,
-    "lon": -87.7997883,
-    "address": "Lake Street 950, 60301",
-    "source": "osm"
-  },
-  {
     "id": 10579000914,
     "name": "Anne Arundel County Farmer's Market",
     "country": "United States",
@@ -34587,20 +34387,6 @@
     "phone": "+1-512-520-4021"
   },
   {
-    "id": 10738239581,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "FL",
-    "municipality": "Tampa",
-    "products": [],
-    "website": "https://chwinery.com/locations/florida/tampa",
-    "lat": 27.9656483,
-    "lon": -82.5121777,
-    "address": "West Boy Scout Boulevard 4110, 33607",
-    "source": "osm",
-    "phone": "+1-813-873-9463"
-  },
-  {
     "id": 10739815858,
     "name": "Imbibe",
     "country": "United States",
@@ -35195,19 +34981,6 @@
     "website": null,
     "lat": 41.7501138,
     "lon": -87.9116904,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 10837806907,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "East North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 41.7520652,
-    "lon": -87.912216,
     "address": null,
     "source": "osm"
   },
@@ -43631,19 +43404,6 @@
     "phone": "+1-276-952-2670"
   },
   {
-    "id": 12302762467,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "East North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.0909163,
-    "lon": -89.5267034,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 12304969977,
     "name": "Union Merchant",
     "country": "United States",
@@ -43922,33 +43682,6 @@
     "lon": -82.3009015,
     "address": null,
     "source": "osm"
-  },
-  {
-    "id": 12362666075,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "OH",
-    "municipality": "Avon",
-    "products": [],
-    "website": null,
-    "lat": 41.4671973,
-    "lon": -82.0060061,
-    "address": "Chester Road 35351, 44011",
-    "source": "osm"
-  },
-  {
-    "id": 12366009758,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "IL",
-    "municipality": "Montgomery",
-    "products": [],
-    "website": "https://chwinery.com/locations/montgomery-il",
-    "lat": 41.7160923,
-    "lon": -88.2885564,
-    "address": "US Route 30 998, 60538",
-    "source": "osm",
-    "phone": "+1 630 756 5400"
   },
   {
     "id": 12372603871,
@@ -45034,19 +44767,6 @@
     "lat": 47.6840095,
     "lon": -122.6911159,
     "address": "Clear Creek Road Northwest 13274, 98383",
-    "source": "osm"
-  },
-  {
-    "id": 12663303698,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "South Atlantic",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 39.0901948,
-    "lon": -77.1773968,
-    "address": null,
     "source": "osm"
   },
   {
@@ -46374,19 +46094,6 @@
     "phone": "+1-270-590-3918"
   },
   {
-    "id": 12856499469,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "AZ",
-    "municipality": "Gilbert",
-    "products": [],
-    "website": null,
-    "lat": 33.3089693,
-    "lon": -111.7474459,
-    "address": "Santan Village Parkway 2290, 85295",
-    "source": "osm"
-  },
-  {
     "id": 12859259728,
     "name": "Silvara Cellars",
     "country": "United States",
@@ -46704,20 +46411,6 @@
     "lon": -84.1752173,
     "address": "North Campbell Station Road 707, 37934",
     "source": "osm"
-  },
-  {
-    "id": 12900739182,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "WI",
-    "municipality": "Greenfield",
-    "products": [],
-    "website": "https://chwinery.com/locations/greenfield-wi",
-    "lat": 42.959679,
-    "lon": -88.0188265,
-    "address": "West Sura Lane 8415, 53228",
-    "source": "osm",
-    "phone": "+1 414-455-4200"
   },
   {
     "id": 12900746008,
@@ -48275,20 +47968,6 @@
     "lon": -75.2796666,
     "address": "Nazareth Road 3627, 18045",
     "source": "osm"
-  },
-  {
-    "id": 13114755230,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "South Atlantic",
-    "municipality": null,
-    "products": [],
-    "website": "https://chwinery.com/locations/greensboro-nc",
-    "lat": 36.0855588,
-    "lon": -79.8313453,
-    "address": "Friendly Center Road 701",
-    "source": "osm",
-    "phone": "+1-743-249-8500"
   },
   {
     "id": 13115537470,
@@ -58474,20 +58153,6 @@
     "phone": "+1 563-940-3830"
   },
   {
-    "id": 317191817,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "IL",
-    "municipality": "South Barrington",
-    "products": [],
-    "website": "https://www.coopershawkwinery.com/",
-    "lat": 42.0737038,
-    "lon": -88.1838729,
-    "address": "West Higgins Road 100, 60010",
-    "source": "osm",
-    "phone": "+1-847-836-9463"
-  },
-  {
     "id": 317687151,
     "name": "Meldrum Fresh Market Stand",
     "country": "United States",
@@ -58835,19 +58500,6 @@
     "lat": 42.5060454,
     "lon": -71.1039363,
     "address": "Main Street 100, 01867",
-    "source": "osm"
-  },
-  {
-    "id": 332359616,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "East North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 42.1498858,
-    "lon": -87.9122047,
-    "address": null,
     "source": "osm"
   },
   {
@@ -59534,19 +59186,6 @@
     "source": "osm"
   },
   {
-    "id": 365010686,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "IL",
-    "municipality": "Downers Grove",
-    "products": [],
-    "website": null,
-    "lat": 41.8321034,
-    "lon": -88.0306771,
-    "address": "Butterfield Road 1801, 60515",
-    "source": "osm"
-  },
-  {
     "id": 365024839,
     "name": "Minhas Kitchen And Winery",
     "country": "United States",
@@ -59999,20 +59638,6 @@
     "source": "osm"
   },
   {
-    "id": 381070235,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "IL",
-    "municipality": "Naperville",
-    "products": [],
-    "website": "https://chwinery.com/locations/illinois/naperville",
-    "lat": 41.8026364,
-    "lon": -88.1257556,
-    "address": "Freedom Drive 1740, 60563",
-    "source": "osm",
-    "phone": "+1 630 245 8000"
-  },
-  {
     "id": 381186241,
     "name": "Blue River Feed Supply",
     "country": "United States",
@@ -60433,19 +60058,6 @@
     "lat": 47.6789087,
     "lon": -122.5304618,
     "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 398283636,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "South Atlantic",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 37.654266,
-    "lon": -77.6218252,
-    "address": "West Broad Street 11792, 23233",
     "source": "osm"
   },
   {
@@ -61968,20 +61580,6 @@
     "phone": "+1-256-810-3752"
   },
   {
-    "id": 453641954,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "IL",
-    "municipality": "Arlington Heights",
-    "products": [],
-    "website": "https://chwinery.com/locations/illinois/arlington-heights",
-    "lat": 42.0507477,
-    "lon": -87.9916769,
-    "address": "West Algonquin Road 798, 60005",
-    "source": "osm",
-    "phone": "+1 847-981-0900"
-  },
-  {
     "id": 453910300,
     "name": "Ryzo Wine Tasting",
     "country": "United States",
@@ -62116,20 +61714,6 @@
     "lon": -72.3081308,
     "address": "Main Road, 11957",
     "source": "osm"
-  },
-  {
-    "id": 460222947,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "VA",
-    "municipality": "Ashburn",
-    "products": [],
-    "website": "https://chwinery.com/locations/virginia/ashburn",
-    "lat": 39.0663534,
-    "lon": -77.4845069,
-    "address": "Belmont Chase Drive 19870, 20147",
-    "source": "osm",
-    "phone": "+1 703-840-0999"
   },
   {
     "id": 460447115,
@@ -63329,19 +62913,6 @@
     "source": "osm"
   },
   {
-    "id": 484252029,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "VA",
-    "municipality": "Reston",
-    "products": [],
-    "website": null,
-    "lat": 38.9544106,
-    "lon": -77.365466,
-    "address": "Sunset Hills Road 12130 A101, 20190",
-    "source": "osm"
-  },
-  {
     "id": 484449331,
     "name": "Feather's Edge Vineyards",
     "country": "United States",
@@ -63579,19 +63150,6 @@
     "lat": 39.1112357,
     "lon": -108.352976,
     "address": "West Second Street 234, 81526",
-    "source": "osm"
-  },
-  {
-    "id": 497276868,
-    "name": "ABC Fine Wine & Spirits",
-    "country": "United States",
-    "region": "FL",
-    "municipality": "Sarasota",
-    "products": [],
-    "website": null,
-    "lat": 27.3894952,
-    "lon": -82.5163954,
-    "address": "37th Street East 8470, 34243",
     "source": "osm"
   },
   {
@@ -64088,19 +63646,6 @@
     "source": "osm"
   },
   {
-    "id": 518102494,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "IL",
-    "municipality": "Oak Lawn",
-    "products": [],
-    "website": null,
-    "lat": 41.6912607,
-    "lon": -87.7409365,
-    "address": "West 111th Street 4830, 60453",
-    "source": "osm"
-  },
-  {
     "id": 518460133,
     "name": "PK UnKorked Wine Shop & Tasting Room",
     "country": "United States",
@@ -64269,20 +63814,6 @@
     "lon": -84.221783,
     "address": "State Route 28 1258, 45150",
     "source": "osm"
-  },
-  {
-    "id": 530351120,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "IL",
-    "municipality": "Deer Park",
-    "products": [],
-    "website": "https://chwinery.com/locations/illinois/kildeer-il",
-    "lat": 42.1603727,
-    "lon": -88.047881,
-    "address": "Rand Road 20423, 60074",
-    "source": "osm",
-    "phone": "+1 224-354-1300"
   },
   {
     "id": 531879139,
@@ -65555,19 +65086,6 @@
     "address": "Oakridge Drive 30940, 53573",
     "source": "osm",
     "phone": "+1 608 647 6600"
-  },
-  {
-    "id": 590547040,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "IL",
-    "municipality": "Orland Park",
-    "products": [],
-    "website": null,
-    "lat": 41.6064384,
-    "lon": -87.7951482,
-    "address": "Harlem Avenue 15690, 60462",
-    "source": "osm"
   },
   {
     "id": 590898949,
@@ -68098,20 +67616,6 @@
     "source": "osm"
   },
   {
-    "id": 697623216,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "OH",
-    "municipality": "Columbus",
-    "products": [],
-    "website": "https://chwinery.com/locations/ohio/columbus",
-    "lat": 40.0541489,
-    "lon": -82.9146849,
-    "address": "The Strand 4230, 43219",
-    "source": "osm",
-    "phone": "+1-614-428-6999"
-  },
-  {
     "id": 697904974,
     "name": "Urban Pine",
     "country": "United States",
@@ -68883,19 +68387,6 @@
     "source": "osm"
   },
   {
-    "id": 732057693,
-    "name": "Bomgaars",
-    "country": "United States",
-    "region": "West North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 42.9827645,
-    "lon": -96.4877822,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 732146814,
     "name": "Point Lookout Vineyards",
     "country": "United States",
@@ -68922,19 +68413,6 @@
     "source": "osm"
   },
   {
-    "id": 733388805,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "East North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 39.6648816,
-    "lon": -84.1065814,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 734276327,
     "name": "Brennan Vineyards",
     "country": "United States",
@@ -68947,19 +68425,6 @@
     "address": "South Austin Street 802, 76442",
     "source": "osm",
     "phone": "+1-325-356-9100"
-  },
-  {
-    "id": 735047563,
-    "name": "Bomgaars",
-    "country": "United States",
-    "region": "West North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 42.7821669,
-    "lon": -96.1830392,
-    "address": "Hawkeye Avenue Southwest 949",
-    "source": "osm"
   },
   {
     "id": 735056206,
@@ -69039,19 +68504,6 @@
     "address": "Southwest Dilley Road 3663, 97116",
     "source": "osm",
     "phone": "+1-503-359-5012"
-  },
-  {
-    "id": 737721031,
-    "name": "Bomgaars",
-    "country": "United States",
-    "region": "West North Central",
-    "municipality": "Fort Dodge",
-    "products": [],
-    "website": null,
-    "lat": 42.5027039,
-    "lon": -94.1511713,
-    "address": "5th Avenue South 3112, 50501",
-    "source": "osm"
   },
   {
     "id": 738871066,
@@ -70251,19 +69703,6 @@
     "source": "osm"
   },
   {
-    "id": 796958671,
-    "name": "ABC Fine Wine & Spirits",
-    "country": "United States",
-    "region": "South Atlantic",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 27.0340785,
-    "lon": -82.2098653,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 797578477,
     "name": "Source Farmhouse Brewery",
     "country": "United States",
@@ -70274,19 +69713,6 @@
     "lat": 40.2820514,
     "lon": -74.172899,
     "address": "Route 34 Northbound 300",
-    "source": "osm"
-  },
-  {
-    "id": 799196009,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "East North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.0313377,
-    "lon": -88.1087389,
-    "address": null,
     "source": "osm"
   },
   {
@@ -70784,19 +70210,6 @@
     "phone": "+1-607-272-9463"
   },
   {
-    "id": 825245138,
-    "name": "ABC Fine Wine & Spirits",
-    "country": "United States",
-    "region": "South Atlantic",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 28.5164845,
-    "lon": -81.3110965,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 825538518,
     "name": "Heron Hill Winery",
     "country": "United States",
@@ -71188,20 +70601,6 @@
     "lon": -117.327122,
     "address": null,
     "source": "osm"
-  },
-  {
-    "id": 837144208,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "South Atlantic",
-    "municipality": null,
-    "products": [],
-    "website": "https://chwinery.com/locations/florida/doral",
-    "lat": 25.8094433,
-    "lon": -80.3306506,
-    "address": null,
-    "source": "osm",
-    "phone": "+1-786-814-4777"
   },
   {
     "id": 837208998,
@@ -71597,19 +70996,6 @@
     "website": null,
     "lat": 47.5210905,
     "lon": -111.2330362,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 851976113,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "South Atlantic",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 36.8167556,
-    "lon": -76.0689289,
     "address": null,
     "source": "osm"
   },
@@ -72286,19 +71672,6 @@
     "source": "osm"
   },
   {
-    "id": 894464481,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "IL",
-    "municipality": "Morton Grove",
-    "products": [],
-    "website": "https://chwinery.com/locations/illinois/morton-grove-il",
-    "lat": 42.0405124,
-    "lon": -87.7947635,
-    "address": "West Dempter Street 6731, 60053",
-    "source": "osm"
-  },
-  {
     "id": 894500096,
     "name": "Boundary Oak Distillery",
     "country": "United States",
@@ -72445,20 +71818,6 @@
     "lon": -77.4049604,
     "address": null,
     "source": "osm"
-  },
-  {
-    "id": 901225732,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "MI",
-    "municipality": "Kentwood",
-    "products": [],
-    "website": "https://chwinery.com/locations/michigan/kentwood-mi",
-    "lat": 42.9131989,
-    "lon": -85.5559205,
-    "address": "28th Street Southeast 4515, 49512",
-    "source": "osm",
-    "phone": "+1 616 730 8466"
   },
   {
     "id": 903972441,
@@ -73148,20 +72507,6 @@
     "lon": -72.3656807,
     "address": "Montauk Highway 240, 11976",
     "source": "osm"
-  },
-  {
-    "id": 946180121,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "MI",
-    "municipality": "Troy",
-    "products": [],
-    "website": "https://chwinery.com/locations/michigan/troy-mi",
-    "lat": 42.5629926,
-    "lon": -83.1447324,
-    "address": "East Big Beaver Road 151, 48083",
-    "source": "osm",
-    "phone": "+1 248 781 8811"
   },
   {
     "id": 946910645,
@@ -76432,19 +75777,6 @@
     "source": "osm"
   },
   {
-    "id": 1022451599,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "East North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 41.5100667,
-    "lon": -87.9217388,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 1022461741,
     "name": "McCraw's Strawberry Ranch",
     "country": "United States",
@@ -77607,19 +76939,6 @@
     "source": "osm"
   },
   {
-    "id": 1055829300,
-    "name": "Bomgaars",
-    "country": "United States",
-    "region": "West North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 42.3502986,
-    "lon": -95.4710071,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 1055894953,
     "name": "Bulleit Distilling Co.",
     "country": "United States",
@@ -77776,20 +77095,6 @@
     "lon": -79.8719741,
     "address": "West Main Street 10021, 16428",
     "source": "osm"
-  },
-  {
-    "id": 1063690294,
-    "name": "Total Wine",
-    "country": "United States",
-    "region": "GA",
-    "municipality": "Brookhaven",
-    "products": [],
-    "website": "https://www.totalwine.com/store-info/804",
-    "lat": 33.8589162,
-    "lon": -84.3420495,
-    "address": "Peachtree Road Northeast 3954, 30319",
-    "source": "osm",
-    "phone": "+1 404-816-7249"
   },
   {
     "id": 1063729910,
@@ -77961,19 +77266,6 @@
     "address": "US 20A 15119, 43567",
     "source": "osm",
     "phone": "+1-419-212-1014"
-  },
-  {
-    "id": 1069640268,
-    "name": "Bomgaars",
-    "country": "United States",
-    "region": "West North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 42.1667868,
-    "lon": -95.7936612,
-    "address": null,
-    "source": "osm"
   },
   {
     "id": 1070032577,
@@ -79636,19 +78928,6 @@
     "source": "osm"
   },
   {
-    "id": 1119724623,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "East North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 39.7637596,
-    "lon": -86.3687143,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 1120019411,
     "name": "Molesky Greenhouses",
     "country": "United States",
@@ -80785,19 +80064,6 @@
     "source": "osm"
   },
   {
-    "id": 1150784309,
-    "name": "Bomgaars",
-    "country": "United States",
-    "region": "West North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.3015205,
-    "lon": -96.5777197,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 1152578109,
     "name": "Georgia Mountain Maples",
     "country": "United States",
@@ -81648,19 +80914,6 @@
     "lat": 41.2570243,
     "lon": -85.3621315,
     "address": "Main Street 6675, 46723",
-    "source": "osm"
-  },
-  {
-    "id": 1189453888,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "AZ",
-    "municipality": "Surprise",
-    "products": [],
-    "website": "https://chwinery.com/locations/arizona/surprise-az",
-    "lat": 33.6067965,
-    "lon": -112.4133718,
-    "address": "West Alexandria Way 16470, 85388",
     "source": "osm"
   },
   {
@@ -82641,20 +81894,6 @@
     "lon": -117.0145584,
     "address": "De Portola Road 39050, 92592",
     "source": "osm"
-  },
-  {
-    "id": 1239003903,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "FL",
-    "municipality": "Orlando",
-    "products": [],
-    "website": null,
-    "lat": 28.4493523,
-    "lon": -81.4694943,
-    "address": "International Drive 8005, 32819",
-    "source": "osm",
-    "phone": "+1 407 956 3400"
   },
   {
     "id": 1240789014,
@@ -84216,19 +83455,6 @@
     "source": "osm"
   },
   {
-    "id": 1311263400,
-    "name": "Bomgaars",
-    "country": "United States",
-    "region": "West North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 42.0190899,
-    "lon": -95.3734558,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 1311893912,
     "name": "Brooks Wine",
     "country": "United States",
@@ -85687,19 +84913,6 @@
     "source": "osm"
   },
   {
-    "id": 1391740975,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "West North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 38.9260682,
-    "lon": -94.3931747,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 1392859577,
     "name": "From Spore to More",
     "country": "United States",
@@ -86343,19 +85556,6 @@
     "phone": "+1-972-772-3645"
   },
   {
-    "id": 1450966610,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "West North Central",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 39.2604362,
-    "lon": -94.6018509,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 1451216812,
     "name": "Septenary",
     "country": "United States",
@@ -86647,20 +85847,6 @@
     "address": "Northwest Williams Canyon Road 27751, 97119",
     "source": "osm",
     "phone": "+1-503-985-7760"
-  },
-  {
-    "id": 1479380206,
-    "name": "Cooper's Hawk",
-    "country": "United States",
-    "region": "MI",
-    "municipality": "Lansing",
-    "products": [],
-    "website": null,
-    "lat": 42.761247,
-    "lon": -84.5216783,
-    "address": "Lake Lansing Road 2101, 48912",
-    "source": "osm",
-    "phone": "+1-517-536-1555"
   },
   {
     "id": 1479895273,

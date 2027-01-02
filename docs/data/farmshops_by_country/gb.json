@@ -19282,32 +19282,6 @@
     "source": "osm"
   },
   {
-    "id": 695694741,
-    "name": "Wine Rack",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 51.4538225,
-    "lon": -0.8981695,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 761293929,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Coleraine",
-    "products": [],
-    "website": "https://winemark.com/store/greenmount/",
-    "lat": 55.1195649,
-    "lon": -6.6821966,
-    "address": "Greenmount Avenue",
-    "source": "osm"
-  },
-  {
     "id": 794286256,
     "name": "McNicoll and Cairnie",
     "country": "United Kingdom",
@@ -19622,19 +19596,6 @@
     "source": "osm"
   },
   {
-    "id": 1287703218,
-    "name": "Wine Rack",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 51.4889478,
-    "lon": -0.1344407,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 1297437367,
     "name": "The Vineyard",
     "country": "United Kingdom",
@@ -19754,19 +19715,6 @@
     "source": "osm"
   },
   {
-    "id": 1578762328,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Coleraine",
-    "products": [],
-    "website": null,
-    "lat": 55.1396744,
-    "lon": -6.6657988,
-    "address": "Milburn Road 123, BT52 1QY",
-    "source": "osm"
-  },
-  {
     "id": 1583027683,
     "name": "The Little Cheese Shop",
     "country": "United Kingdom",
@@ -19777,32 +19725,6 @@
     "lat": 54.3043109,
     "lon": -2.1994049,
     "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 1770023215,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": null,
-    "products": [],
-    "website": "https://winemark.com/store/ashbury",
-    "lat": 54.6483469,
-    "lon": -5.6356997,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 1945540083,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Belfast",
-    "products": [],
-    "website": "https://winemark.com/",
-    "lat": 54.5723098,
-    "lon": -5.9606553,
-    "address": "Lisburn Road",
     "source": "osm"
   },
   {
@@ -19885,45 +19807,6 @@
     "source": "osm"
   },
   {
-    "id": 2445212617,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": null,
-    "products": [],
-    "website": "https://winemark.com/store/woodstock/",
-    "lat": 54.5889103,
-    "lon": -5.9013539,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 2445274147,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Belfast",
-    "products": [],
-    "website": "https://winemark.com/",
-    "lat": 54.5852649,
-    "lon": -5.8890505,
-    "address": "Grand Parade",
-    "source": "osm"
-  },
-  {
-    "id": 2445286882,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Belfast",
-    "products": [],
-    "website": "https://winemark.com/store/bellsbridge/",
-    "lat": 54.5791171,
-    "lon": -5.8973145,
-    "address": "Cregagh Road",
-    "source": "osm"
-  },
-  {
     "id": 2448319442,
     "name": "Loki",
     "country": "United Kingdom",
@@ -19989,19 +19872,6 @@
     "source": "osm"
   },
   {
-    "id": 2608677671,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": "Portaferry",
-    "products": [],
-    "website": "https://winemark.com/",
-    "lat": 54.3820191,
-    "lon": -5.5474573,
-    "address": "The Square 11, BT22 1LW",
-    "source": "osm"
-  },
-  {
     "id": 2642857048,
     "name": "Oeno House",
     "country": "United Kingdom",
@@ -20041,19 +19911,6 @@
     "source": "osm"
   },
   {
-    "id": 2760433947,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Belfast",
-    "products": [],
-    "website": "https://winemark.com/store/castlereagh/",
-    "lat": 54.578197,
-    "lon": -5.8726521,
-    "address": "Knock Road 224-226, BT5 6QD",
-    "source": "osm"
-  },
-  {
     "id": 2874723946,
     "name": "George Mewes Cheese",
     "country": "United Kingdom",
@@ -20064,19 +19921,6 @@
     "lat": 55.9590567,
     "lon": -3.2148812,
     "address": "Dean Park Street 3, EH4 1JN",
-    "source": "osm"
-  },
-  {
-    "id": 2964371515,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": "Newtownards",
-    "products": [],
-    "website": null,
-    "lat": 54.6012172,
-    "lon": -5.6767568,
-    "address": "Donaghadee Road",
     "source": "osm"
   },
   {
@@ -20103,19 +19947,6 @@
     "lat": 52.36752,
     "lon": -2.7210352,
     "address": "Castle Street 18, SY8 1AT",
-    "source": "osm"
-  },
-  {
-    "id": 3023216892,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Belfast",
-    "products": [],
-    "website": "https://winemark.com/store/lockview/",
-    "lat": 54.5731977,
-    "lon": -5.9318665,
-    "address": "Lockview Road",
     "source": "osm"
   },
   {
@@ -20277,33 +20108,6 @@
     "lon": -2.0506017,
     "address": null,
     "source": "osm"
-  },
-  {
-    "id": 3522446401,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Larne",
-    "products": [],
-    "website": "https://winemark.com/store/larne/",
-    "lat": 54.8579421,
-    "lon": -5.8325141,
-    "address": "Upper Cairncastle Road",
-    "source": "osm"
-  },
-  {
-    "id": 3595312243,
-    "name": "Wine Rack",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": "Farnham",
-    "products": [],
-    "website": "https://www.winerack.co.uk/store/farnham/",
-    "lat": 51.2017464,
-    "lon": -0.7979763,
-    "address": "Ridgway Road 68, GU9 8NS",
-    "source": "osm",
-    "phone": "+44 1252 715321"
   },
   {
     "id": 3613512701,
@@ -20506,19 +20310,6 @@
     "source": "osm"
   },
   {
-    "id": 3874851605,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Belfast",
-    "products": [],
-    "website": "https://winemark.com/store/belmont/",
-    "lat": 54.600425,
-    "lon": -5.8759751,
-    "address": "Belmont Road",
-    "source": "osm"
-  },
-  {
     "id": 3884943463,
     "name": "Cornelius",
     "country": "United Kingdom",
@@ -20560,19 +20351,6 @@
     "source": "osm"
   },
   {
-    "id": 4014638638,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": null,
-    "products": [],
-    "website": "https://winemark.com/store/rosetta/",
-    "lat": 54.5706586,
-    "lon": -5.9014339,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 4029070153,
     "name": "Love Cheese",
     "country": "United Kingdom",
@@ -20583,32 +20361,6 @@
     "lat": 53.963415,
     "lon": -1.0847941,
     "address": "Gillygate 16, YO31 7EQ",
-    "source": "osm"
-  },
-  {
-    "id": 4038588664,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Belfast",
-    "products": [],
-    "website": "https://winemark.com/store/sunnyside/",
-    "lat": 54.5764289,
-    "lon": -5.9179017,
-    "address": "Ormeau Road 419-421, BT7 3GQ",
-    "source": "osm"
-  },
-  {
-    "id": 4077376156,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Mallusk",
-    "products": [],
-    "website": "https://winemark.com/",
-    "lat": 54.6750783,
-    "lon": -5.9880273,
-    "address": null,
     "source": "osm"
   },
   {
@@ -20713,19 +20465,6 @@
     "website": null,
     "lat": 51.3708549,
     "lon": -0.4630001,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 4230031380,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": null,
-    "products": [],
-    "website": "https://winemark.com/store/the-village/",
-    "lat": 54.672848,
-    "lon": -5.9614812,
     "address": null,
     "source": "osm"
   },
@@ -20928,19 +20667,6 @@
     "phone": "+44 1254 822581"
   },
   {
-    "id": 4656373400,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Northern Ireland",
-    "municipality": "Portadown",
-    "products": [],
-    "website": "https://winemark.com/",
-    "lat": 54.4232227,
-    "lon": -6.4281115,
-    "address": "Gilford Road",
-    "source": "osm"
-  },
-  {
     "id": 4697524005,
     "name": "The Wine Chambers",
     "country": "United Kingdom",
@@ -21074,19 +20800,6 @@
     "source": "osm"
   },
   {
-    "id": 4831380176,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Dundonald",
-    "products": [],
-    "website": "https://winemark.com/",
-    "lat": 54.5946249,
-    "lon": -5.816194,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 4901049541,
     "name": "Cheers Wine Merchants",
     "country": "United Kingdom",
@@ -21193,19 +20906,6 @@
     "address": "Eastgate 37, EH45 8AE",
     "source": "osm",
     "phone": "+44 1721 722500"
-  },
-  {
-    "id": 5043285519,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Belfast",
-    "products": [],
-    "website": "https://winemark.com/",
-    "lat": 54.5551453,
-    "lon": -5.9071757,
-    "address": "Saintfield Road",
-    "source": "osm"
   },
   {
     "id": 5043809254,
@@ -21317,32 +21017,6 @@
     "lat": 52.2366686,
     "lon": -0.8929047,
     "address": "Derngate 11, NN1 1TY",
-    "source": "osm"
-  },
-  {
-    "id": 5181111869,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Belfast",
-    "products": [],
-    "website": "https://winemark.com/",
-    "lat": 54.5794506,
-    "lon": -5.9345567,
-    "address": "Stranmillis Road",
-    "source": "osm"
-  },
-  {
-    "id": 5181261552,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Northern Ireland",
-    "municipality": "Moira",
-    "products": [],
-    "website": "https://winemark.com/",
-    "lat": 54.4796948,
-    "lon": -6.2309388,
-    "address": "Main Street 16, BT67 0LE",
     "source": "osm"
   },
   {
@@ -22258,19 +21932,6 @@
     "source": "osm"
   },
   {
-    "id": 6816153209,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Portrush",
-    "products": [],
-    "website": "https://winemark.com/",
-    "lat": 55.1906959,
-    "lon": -6.6557354,
-    "address": "Coleraine Road, BT56 8HN",
-    "source": "osm"
-  },
-  {
     "id": 6840393142,
     "name": "Pip Wine Shop",
     "country": "United Kingdom",
@@ -22578,19 +22239,6 @@
     "source": "osm"
   },
   {
-    "id": 7176852702,
-    "name": "Jeroboams",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": null,
-    "products": [],
-    "website": "https://jeroboams.co.uk/",
-    "lat": 51.5149063,
-    "lon": -0.2050849,
-    "address": "Elgin Crescent 13",
-    "source": "osm"
-  },
-  {
     "id": 7195328860,
     "name": "Butler's Wine Cellar",
     "country": "United Kingdom",
@@ -22601,32 +22249,6 @@
     "lat": 50.8290897,
     "lon": -0.1226532,
     "address": "Queen's Park Road, BN2 9XJ",
-    "source": "osm"
-  },
-  {
-    "id": 7201417691,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Belfast",
-    "products": [],
-    "website": "https://winemark.com/",
-    "lat": 54.606342,
-    "lon": -5.8706058,
-    "address": "Holywood Road",
-    "source": "osm"
-  },
-  {
-    "id": 7243183728,
-    "name": "Wine Rack",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": "Epsom",
-    "products": [],
-    "website": null,
-    "lat": 51.309819,
-    "lon": -0.2405627,
-    "address": "Tattenham Crescent 29-31, KT18 5QJ",
     "source": "osm"
   },
   {
@@ -22694,20 +22316,6 @@
     "lon": -1.0608023,
     "address": "Bridge Street 4, YO62 5BG",
     "source": "osm"
-  },
-  {
-    "id": 7433744061,
-    "name": "Jeroboams",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": "London",
-    "products": [],
-    "website": "https://jeroboams.co.uk/stores/high-street-kensington/",
-    "lat": 51.4988168,
-    "lon": -0.2001582,
-    "address": "Kensington High Street 254",
-    "source": "osm",
-    "phone": "+44 20 7348 0644"
   },
   {
     "id": 7525968285,
@@ -22948,20 +22556,6 @@
     "lon": -1.5378048,
     "address": "Augusta Place",
     "source": "osm"
-  },
-  {
-    "id": 8041975874,
-    "name": "Jeroboams",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": null,
-    "products": [],
-    "website": "https://jeroboams.co.uk/about-us/shops/knightsbridge/",
-    "lat": 51.4961992,
-    "lon": -0.1648531,
-    "address": "Walton Street 56",
-    "source": "osm",
-    "phone": "+44 20 7589 2020"
   },
   {
     "id": 8096694267,
@@ -24852,19 +24446,6 @@
     "source": "osm"
   },
   {
-    "id": 11343688879,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 55.171628,
-    "lon": -6.7105334,
-    "address": "Coleraine Road 173, BT55 7HU",
-    "source": "osm"
-  },
-  {
     "id": 11367061918,
     "name": "Dionysus Wines",
     "country": "United Kingdom",
@@ -24919,19 +24500,6 @@
     "phone": "+44 1223 311100"
   },
   {
-    "id": 11528412880,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 54.5035179,
-    "lon": -6.0578841,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 11543633497,
     "name": "Sheldons Wine cellars",
     "country": "United Kingdom",
@@ -24954,19 +24522,6 @@
     "website": null,
     "lat": 57.1389121,
     "lon": -2.0969826,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 11573783232,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 55.1322658,
-    "lon": -6.6785831,
     "address": null,
     "source": "osm"
   },
@@ -25088,19 +24643,6 @@
     "address": "Chestnut Terrace 4, CW6 0DP",
     "source": "osm",
     "phone": "+44 1829 863722"
-  },
-  {
-    "id": 11787388957,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Belfast",
-    "products": [],
-    "website": null,
-    "lat": 54.5889332,
-    "lon": -5.9349448,
-    "address": "Bradbury Place",
-    "source": "osm"
   },
   {
     "id": 11796273778,
@@ -25605,19 +25147,6 @@
     "source": "osm"
   },
   {
-    "id": 12380970275,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Northern Ireland",
-    "municipality": "Banbridge",
-    "products": [],
-    "website": null,
-    "lat": 54.3493456,
-    "lon": -6.2754298,
-    "address": "Scarva Street",
-    "source": "osm"
-  },
-  {
     "id": 12386085083,
     "name": "The Terrace And Wine Bar",
     "country": "United Kingdom",
@@ -25643,19 +25172,6 @@
     "lat": 55.9513678,
     "lon": -3.1846552,
     "address": "East Market Street, EH8 8FS",
-    "source": "osm"
-  },
-  {
-    "id": 12395959289,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 54.8197803,
-    "lon": -7.473401,
-    "address": null,
     "source": "osm"
   },
   {
@@ -25982,19 +25498,6 @@
     "phone": "+44 1995 213121"
   },
   {
-    "id": 12842010144,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 54.6084218,
-    "lon": -5.5308602,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 12851256893,
     "name": "The Cheese Lady",
     "country": "United Kingdom",
@@ -26262,19 +25765,6 @@
     "source": "osm"
   },
   {
-    "id": 13198575938,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 54.6694539,
-    "lon": -5.9572787,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 13201540024,
     "name": "Six Towns",
     "country": "United Kingdom",
@@ -26423,19 +25913,6 @@
     "phone": "+44 20 7183 4380"
   },
   {
-    "id": 13340855712,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 54.6440535,
-    "lon": -5.921665,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 13391699225,
     "name": "The Cheese Hamlet",
     "country": "United Kingdom",
@@ -26446,19 +25923,6 @@
     "lat": 53.4174899,
     "lon": -2.2317248,
     "address": "Wilmslow Road 706, M20 2DW",
-    "source": "osm"
-  },
-  {
-    "id": 13391748096,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 54.629037,
-    "lon": -5.9635717,
-    "address": null,
     "source": "osm"
   },
   {
@@ -26553,19 +26017,6 @@
     "lat": 56.7981994,
     "lon": -3.1642154,
     "address": "Glen Prosen, DD8 4SD",
-    "source": "osm"
-  },
-  {
-    "id": 13617110788,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 54.6405276,
-    "lon": -5.6519603,
-    "address": null,
     "source": "osm"
   },
   {
@@ -27546,19 +26997,6 @@
     "source": "osm"
   },
   {
-    "id": 149780185,
-    "name": "Wine Rack",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": "Weybridge",
-    "products": [],
-    "website": "http://www.winerack.co.uk/Store.aspx?id=17",
-    "lat": 51.3712327,
-    "lon": -0.4509198,
-    "address": "Temple Market, Queens Road 3-4, KT13 9DL",
-    "source": "osm"
-  },
-  {
     "id": 154769939,
     "name": "Czerwik",
     "country": "United Kingdom",
@@ -27596,20 +27034,6 @@
     "lon": -1.8341614,
     "address": "Beacon Street, WS13 7AA",
     "source": "osm"
-  },
-  {
-    "id": 159741210,
-    "name": "Jeroboams",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": "London",
-    "products": [],
-    "website": "https://jeroboams.co.uk/stores/holland-park/",
-    "lat": 51.5070369,
-    "lon": -0.2066563,
-    "address": "Holland Park Avenue 96",
-    "source": "osm",
-    "phone": "+44 20 7727 9359"
   },
   {
     "id": 159926769,
@@ -28212,20 +27636,6 @@
     "source": "osm"
   },
   {
-    "id": 303825731,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Belfast",
-    "products": [],
-    "website": "https://winemark.com/",
-    "lat": 54.5930088,
-    "lon": -5.889279,
-    "address": "Beersbridge Road 294, BT5 5DX",
-    "source": "osm",
-    "phone": "+44 28 9045 7807"
-  },
-  {
     "id": 305159457,
     "name": "Horsham Cellar",
     "country": "United Kingdom",
@@ -28455,19 +27865,6 @@
     "lat": 51.4197676,
     "lon": -0.4199294,
     "address": "The Parade 13",
-    "source": "osm"
-  },
-  {
-    "id": 348561725,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 54.5217238,
-    "lon": -6.0601281,
-    "address": null,
     "source": "osm"
   },
   {
@@ -28727,19 +28124,6 @@
     "address": "PH16 5JP",
     "source": "osm",
     "phone": "+44 1796 472095"
-  },
-  {
-    "id": 380200997,
-    "name": "Jeroboams",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": "London",
-    "products": [],
-    "website": null,
-    "lat": 51.4253918,
-    "lon": -0.2170726,
-    "address": "High Street 77, SW19 5EG",
-    "source": "osm"
   },
   {
     "id": 382238801,
@@ -29066,20 +28450,6 @@
     "source": "osm"
   },
   {
-    "id": 453082809,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Ballymena",
-    "products": [],
-    "website": "https://winemark.com/",
-    "lat": 54.8545383,
-    "lon": -6.275761,
-    "address": "Old Antrim Road 12, BT42 2BJ",
-    "source": "osm",
-    "phone": "+44 28 2565 4042"
-  },
-  {
     "id": 456121838,
     "name": "Paxton And Whitfield Cheesemongers",
     "country": "United Kingdom",
@@ -29256,19 +28626,6 @@
     "source": "osm"
   },
   {
-    "id": 492193403,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Newtownabbey",
-    "products": [],
-    "website": "https://winemark.com/store/the-ivy/",
-    "lat": 54.6899888,
-    "lon": -5.910685,
-    "address": "Jordanstown Road",
-    "source": "osm"
-  },
-  {
     "id": 497785780,
     "name": "Sacred Distillery",
     "country": "United Kingdom",
@@ -29427,19 +28784,6 @@
     "source": "osm"
   },
   {
-    "id": 533458457,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Coleraine",
-    "products": [],
-    "website": null,
-    "lat": 55.1351611,
-    "lon": -6.6625708,
-    "address": "Bushmills Road",
-    "source": "osm"
-  },
-  {
     "id": 537705042,
     "name": "The Oxford Wine Company",
     "country": "United Kingdom",
@@ -29502,32 +28846,6 @@
     "lat": 57.6623787,
     "lon": -2.9631044,
     "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 545052426,
-    "name": "Jeroboams",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": "London",
-    "products": [],
-    "website": null,
-    "lat": 51.493985,
-    "lon": -0.1511442,
-    "address": "Elizabeth Street 50-52",
-    "source": "osm"
-  },
-  {
-    "id": 547497220,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Carrickfergus",
-    "products": [],
-    "website": "https://winemark.com/store/carrickfergus/",
-    "lat": 54.7177304,
-    "lon": -5.8199413,
-    "address": "Woodburn Road",
     "source": "osm"
   },
   {
@@ -29785,19 +29103,6 @@
     "phone": "+441444456354"
   },
   {
-    "id": 616144906,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Belfast",
-    "products": [],
-    "website": "https://winemark.com/store/the-dub/",
-    "lat": 54.5552596,
-    "lon": -5.9662146,
-    "address": "Upper Malone Road",
-    "source": "osm"
-  },
-  {
     "id": 629759098,
     "name": "Shepherd Market Wine House",
     "country": "United Kingdom",
@@ -30016,19 +29321,6 @@
     "address": "HS9 5XF",
     "source": "osm",
     "phone": "+44 1871 810582"
-  },
-  {
-    "id": 690306971,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Antrim",
-    "products": [],
-    "website": "https://winemark.com/store/antrim",
-    "lat": 54.714709,
-    "lon": -6.2189284,
-    "address": "High Street 26-32, BT41 4AN",
-    "source": "osm"
   },
   {
     "id": 695629966,
@@ -31718,19 +31010,6 @@
     "source": "osm"
   },
   {
-    "id": 1137051755,
-    "name": "Wine Rack",
-    "country": "United Kingdom",
-    "region": "England",
-    "municipality": "Sheffield",
-    "products": [],
-    "website": null,
-    "lat": 53.3672794,
-    "lon": -1.4993142,
-    "address": "Sharrow Vale Road 341-343, S11 8ZG",
-    "source": "osm"
-  },
-  {
     "id": 1147759309,
     "name": "Kinsbrook Vineyard",
     "country": "United Kingdom",
@@ -31767,19 +31046,6 @@
     "lat": 50.9481837,
     "lon": -0.4458036,
     "address": "Southlands Lane, RH20 2JU",
-    "source": "osm"
-  },
-  {
-    "id": 1173822063,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Scotland",
-    "municipality": "Larne",
-    "products": [],
-    "website": "https://winemark.com/store/broadway/",
-    "lat": 54.8512888,
-    "lon": -5.8192374,
-    "address": "Broadway",
     "source": "osm"
   },
   {
@@ -32090,19 +31356,6 @@
     "lat": 56.4539135,
     "lon": -6.9396068,
     "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 1348086001,
-    "name": "Winemark",
-    "country": "United Kingdom",
-    "region": "Northern Ireland",
-    "municipality": "Hillsborough",
-    "products": [],
-    "website": "https://winemark.com/store/hillsborough/",
-    "lat": 54.4608054,
-    "lon": -6.0840936,
-    "address": "The Square 5, BT26 6AG",
     "source": "osm"
   },
   {

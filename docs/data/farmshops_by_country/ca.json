@@ -1,18 +1,5 @@
 [
   {
-    "id": 267314479,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.6393081,
-    "lon": -79.3804665,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 267314749,
     "name": "The Wine Shop",
     "country": "Canada",
@@ -175,19 +162,6 @@
     "phone": "+1-250-493-6274"
   },
   {
-    "id": 605016257,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.6885215,
-    "lon": -79.3906587,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 621962785,
     "name": "Salt Spring Island Cheese",
     "country": "Canada",
@@ -212,19 +186,6 @@
     "lat": 44.6634941,
     "lon": -63.6583347,
     "address": "Lacewood Drive 287",
-    "source": "osm"
-  },
-  {
-    "id": 829545645,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 45.3984691,
-    "lon": -75.7372174,
-    "address": "Wellington Street West 1320",
     "source": "osm"
   },
   {
@@ -342,19 +303,6 @@
     "lat": 44.0046336,
     "lon": -78.9211215,
     "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 1213568749,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": "Toronto",
-    "products": [],
-    "website": null,
-    "lat": 43.66566,
-    "lon": -79.3804862,
-    "address": "Wellesley Street East 77",
     "source": "osm"
   },
   {
@@ -548,19 +496,6 @@
     "source": "osm"
   },
   {
-    "id": 1968499457,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.3981389,
-    "lon": -79.7474474,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 1973987824,
     "name": "Vinestrie",
     "country": "Canada",
@@ -639,19 +574,6 @@
     "lat": 45.3766456,
     "lon": -75.6470805,
     "address": "Walkley Road 1574",
-    "source": "osm"
-  },
-  {
-    "id": 2122906081,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.7236077,
-    "lon": -79.2991075,
-    "address": null,
     "source": "osm"
   },
   {
@@ -800,19 +722,6 @@
     "source": "osm"
   },
   {
-    "id": 2398840932,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.7064057,
-    "lon": -79.3896111,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 2400999716,
     "name": "Le Barbocheux",
     "country": "Canada",
@@ -822,19 +731,6 @@
     "website": null,
     "lat": 47.4128877,
     "lon": -61.7905464,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 2477847935,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.6707734,
-    "lon": -79.3896698,
     "address": null,
     "source": "osm"
   },
@@ -917,19 +813,6 @@
     "address": null,
     "source": "osm",
     "phone": "+1-905-339-1604"
-  },
-  {
-    "id": 2681580826,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": "https://www.winerack.com/",
-    "lat": 43.6440214,
-    "lon": -79.369253,
-    "address": null,
-    "source": "osm"
   },
   {
     "id": 2695792677,
@@ -1200,32 +1083,6 @@
     "source": "osm"
   },
   {
-    "id": 3410784120,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": "Mississauga",
-    "products": [],
-    "website": null,
-    "lat": 43.5833789,
-    "lon": -79.7599648,
-    "address": "Meadowvale Town Centre Circle 6677",
-    "source": "osm"
-  },
-  {
-    "id": 3444992048,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": "https://www.winerack.com/",
-    "lat": 43.5079448,
-    "lon": -79.8369679,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 3451273266,
     "name": "The Wine Shop",
     "country": "Canada",
@@ -1237,20 +1094,6 @@
     "lon": -79.4487754,
     "address": null,
     "source": "osm"
-  },
-  {
-    "id": 3465464196,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": "East York",
-    "products": [],
-    "website": "https://winerack.com",
-    "lat": 43.6895338,
-    "lon": -79.2910232,
-    "address": "Danforth Avenue 3003, M4C 1M9",
-    "source": "osm",
-    "phone": "+14166944880"
   },
   {
     "id": 3497204532,
@@ -1707,19 +1550,6 @@
     "source": "osm"
   },
   {
-    "id": 3976485266,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.5838012,
-    "lon": -79.7778652,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 3997798097,
     "name": "The Wine Shop",
     "country": "Canada",
@@ -1849,19 +1679,6 @@
     "phone": "+1-819-687-2434"
   },
   {
-    "id": 4210755290,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 45.4175641,
-    "lon": -75.6899133,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 4211270019,
     "name": "Konzelmann Estate Winery",
     "country": "Canada",
@@ -1981,19 +1798,6 @@
     "lat": 49.4945103,
     "lon": -119.6075679,
     "address": "400",
-    "source": "osm"
-  },
-  {
-    "id": 4308220424,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.1972422,
-    "lon": -79.5683236,
-    "address": null,
     "source": "osm"
   },
   {
@@ -2234,19 +2038,6 @@
     "lat": 43.9597403,
     "lon": -79.3048695,
     "address": "McCowan Road 12442",
-    "source": "osm"
-  },
-  {
-    "id": 4400524818,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 44.1671109,
-    "lon": -77.3578474,
-    "address": null,
     "source": "osm"
   },
   {
@@ -2771,19 +2562,6 @@
     "source": "osm"
   },
   {
-    "id": 4781903123,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 45.4150884,
-    "lon": -75.6966382,
-    "address": "Bank Street 296",
-    "source": "osm"
-  },
-  {
     "id": 4783356570,
     "name": "Vignoble Rivière du Chêne",
     "country": "Canada",
@@ -3090,19 +2868,6 @@
     "lat": 44.7146826,
     "lon": -63.6790247,
     "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 5010475434,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": "Toronto",
-    "products": [],
-    "website": null,
-    "lat": 43.6831186,
-    "lon": -79.419242,
-    "address": "St. Clair Avenue West 522",
     "source": "osm"
   },
   {
@@ -3493,19 +3258,6 @@
     "source": "osm"
   },
   {
-    "id": 5394615012,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.4769924,
-    "lon": -80.5255785,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 5418559222,
     "name": "Domaine les Brome Léon Courville",
     "country": "Canada",
@@ -3531,20 +3283,6 @@
     "lon": -114.471897,
     "address": null,
     "source": "osm"
-  },
-  {
-    "id": 5438116121,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": "Toronto",
-    "products": [],
-    "website": null,
-    "lat": 43.6783944,
-    "lon": -79.3467977,
-    "address": "Danforth Avenue 573",
-    "source": "osm",
-    "phone": "+1-416-465-6241"
   },
   {
     "id": 5464950922,
@@ -3583,19 +3321,6 @@
     "website": null,
     "lat": 45.9918978,
     "lon": -66.6524541,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 5546015596,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.7741769,
-    "lon": -79.4131056,
     "address": null,
     "source": "osm"
   },
@@ -4138,19 +3863,6 @@
     "lat": 45.9666769,
     "lon": -62.6324322,
     "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 5720834521,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": "Toronto",
-    "products": [],
-    "website": null,
-    "lat": 43.655354,
-    "lon": -79.4186592,
-    "address": "College Street 714",
     "source": "osm"
   },
   {
@@ -4700,19 +4412,6 @@
     "source": "osm"
   },
   {
-    "id": 6138154560,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.6413545,
-    "lon": -79.4146071,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 6165067017,
     "name": "Distillerie Fils du Roy Québec",
     "country": "Canada",
@@ -4801,19 +4500,6 @@
     "lat": 47.4219309,
     "lon": -70.3771239,
     "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 6201102885,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": "Toronto",
-    "products": [],
-    "website": null,
-    "lat": 43.6441743,
-    "lon": -79.4195069,
-    "address": "Queen Street West 1018",
     "source": "osm"
   },
   {
@@ -4934,19 +4620,6 @@
     "address": "Tufford Road 4390, L0R 1B1",
     "source": "osm",
     "phone": "+1-905-563-6758"
-  },
-  {
-    "id": 6302634257,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.639776,
-    "lon": -79.5375556,
-    "address": "Dundas Street West 5230",
-    "source": "osm"
   },
   {
     "id": 6309798875,
@@ -5105,19 +4778,6 @@
     "source": "osm"
   },
   {
-    "id": 6335841666,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": "Toronto",
-    "products": [],
-    "website": null,
-    "lat": 43.6669267,
-    "lon": -79.4032279,
-    "address": "Bloor Street West 320, M5S 1W5",
-    "source": "osm"
-  },
-  {
     "id": 6340806327,
     "name": "Blue Door Wine Shop",
     "country": "Canada",
@@ -5128,19 +4788,6 @@
     "lat": 43.6609796,
     "lon": -79.4308037,
     "address": "Bloor Street West 1010, M6H 1M2",
-    "source": "osm"
-  },
-  {
-    "id": 6341542344,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": "Toronto",
-    "products": [],
-    "website": null,
-    "lat": 43.6585752,
-    "lon": -79.4422792,
-    "address": "Bloor Street West 1298",
     "source": "osm"
   },
   {
@@ -5157,33 +4804,6 @@
     "source": "osm"
   },
   {
-    "id": 6369142349,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": "https://www.winerack.com/",
-    "lat": 43.647468,
-    "lon": -79.4032587,
-    "address": "Queen Street West 560",
-    "source": "osm",
-    "phone": "+1-416-504-3647"
-  },
-  {
-    "id": 6386975407,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": "Toronto",
-    "products": [],
-    "website": null,
-    "lat": 43.6436246,
-    "lon": -79.4048841,
-    "address": "King Street West 746",
-    "source": "osm"
-  },
-  {
     "id": 6392713962,
     "name": "8th Generation Vineyard",
     "country": "Canada",
@@ -5196,32 +4816,6 @@
     "address": "Highway 97 6807, V0H 1Z9",
     "source": "osm",
     "phone": "+1-250-494-1783"
-  },
-  {
-    "id": 6401671405,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.688272,
-    "lon": -79.3004043,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 6402291786,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.6617405,
-    "lon": -79.3364541,
-    "address": null,
-    "source": "osm"
   },
   {
     "id": 6405130187,
@@ -5435,19 +5029,6 @@
     "source": "osm"
   },
   {
-    "id": 6491294181,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.6655839,
-    "lon": -79.4692958,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 6496863267,
     "name": "The Wine Shop",
     "country": "Canada",
@@ -5497,19 +5078,6 @@
     "website": null,
     "lat": 43.1884816,
     "lon": -79.2277533,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 6510233958,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.1783196,
-    "lon": -79.2080463,
     "address": null,
     "source": "osm"
   },
@@ -5786,19 +5354,6 @@
     "lat": 44.5970241,
     "lon": -79.4246173,
     "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 6627737844,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": "Barrie",
-    "products": [],
-    "website": null,
-    "lat": 44.4150294,
-    "lon": -79.7114097,
-    "address": "Bayfield Street",
     "source": "osm"
   },
   {
@@ -6110,19 +5665,6 @@
     "phone": "+1-613-283-7707"
   },
   {
-    "id": 6786838507,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.6103723,
-    "lon": -79.5475893,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 6841349908,
     "name": "Zehns",
     "country": "Canada",
@@ -6241,32 +5783,6 @@
     "source": "osm"
   },
   {
-    "id": 6983940306,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.0104741,
-    "lon": -81.2407935,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 6984883862,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 42.9951061,
-    "lon": -81.2532398,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 6985168434,
     "name": "MacNutts Maple Syrup",
     "country": "Canada",
@@ -6289,19 +5805,6 @@
     "website": null,
     "lat": 42.9826235,
     "lon": -81.2504657,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 6985635283,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.0191168,
-    "lon": -81.3093384,
     "address": null,
     "source": "osm"
   },
@@ -6541,20 +6044,6 @@
     "lon": -80.2493465,
     "address": "Carden Street 6, N1H 3A2",
     "source": "osm"
-  },
-  {
-    "id": 7237675001,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": "Ancaster",
-    "products": [],
-    "website": "https://www.winerack.com",
-    "lat": 43.2168,
-    "lon": -79.9878497,
-    "address": "Wilson Street West 32, L9G 1N2",
-    "source": "osm",
-    "phone": "+1-905-304-1884"
   },
   {
     "id": 7282497918,
@@ -7123,19 +6612,6 @@
     "source": "osm"
   },
   {
-    "id": 7613863406,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.0030748,
-    "lon": -79.2865483,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 7618628061,
     "name": "JoieFarm",
     "country": "Canada",
@@ -7257,19 +6733,6 @@
     "source": "osm"
   },
   {
-    "id": 7685186827,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.6605882,
-    "lon": -79.3599308,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 7719527042,
     "name": "Tinhorn Creek Winery",
     "country": "Canada",
@@ -7379,19 +6842,6 @@
     "address": "Boucherie Road 3725",
     "source": "osm",
     "phone": "+1-778-754-1118"
-  },
-  {
-    "id": 7799201742,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.0906911,
-    "lon": -79.0730746,
-    "address": null,
-    "source": "osm"
   },
   {
     "id": 7855530514,
@@ -9423,19 +8873,6 @@
     "phone": "+1-819-694-0324"
   },
   {
-    "id": 9333081628,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.5449477,
-    "lon": -80.2523844,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 9368284162,
     "name": "The Gardens at Spences Bridge",
     "country": "Canada",
@@ -10660,32 +10097,6 @@
     "phone": "+1 604 859 1199"
   },
   {
-    "id": 10307872744,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.6392354,
-    "lon": -79.4102499,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 10537349938,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 44.2647011,
-    "lon": -76.5725375,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 10557465356,
     "name": "Peasant Cheese Shop",
     "country": "Canada",
@@ -11279,19 +10690,6 @@
     "source": "osm"
   },
   {
-    "id": 11158271036,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.6789272,
-    "lon": -79.2985783,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 11162007403,
     "name": "Hidden Valley Garden",
     "country": "Canada",
@@ -11543,19 +10941,6 @@
     "website": null,
     "lat": 45.4144472,
     "lon": -75.8078299,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 11367697262,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 44.2366512,
-    "lon": -76.5694933,
     "address": null,
     "source": "osm"
   },
@@ -12644,32 +12029,6 @@
     "lat": 49.234648,
     "lon": -122.6351452,
     "address": "Laity Street 12745",
-    "source": "osm"
-  },
-  {
-    "id": 12307616884,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 44.1097616,
-    "lon": -79.5801668,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 12349064056,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.5846759,
-    "lon": -79.6450508,
-    "address": null,
     "source": "osm"
   },
   {
@@ -14105,19 +13464,6 @@
     "source": "osm"
   },
   {
-    "id": 12995864477,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.684869,
-    "lon": -79.3173582,
-    "address": "Danforth Avenue 1862",
-    "source": "osm"
-  },
-  {
     "id": 12996599001,
     "name": "Play Estate Winery",
     "country": "Canada",
@@ -14166,19 +13512,6 @@
     "website": null,
     "lat": 46.3951615,
     "lon": -63.7409632,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 13000091531,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.5080447,
-    "lon": -79.6308154,
     "address": null,
     "source": "osm"
   },
@@ -14263,19 +13596,6 @@
     "address": "Danforth Road 1774",
     "source": "osm",
     "phone": "+1-877-403-4224"
-  },
-  {
-    "id": 13046735172,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 46.5204957,
-    "lon": -80.939834,
-    "address": null,
-    "source": "osm"
   },
   {
     "id": 13049258701,
@@ -14383,19 +13703,6 @@
     "source": "osm"
   },
   {
-    "id": 13093235190,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.6578692,
-    "lon": -79.7256932,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 13097356254,
     "name": "Château Ste-Agnès",
     "country": "Canada",
@@ -14476,19 +13783,6 @@
     "phone": "+1-250-306-4694"
   },
   {
-    "id": 13116962677,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 46.4534421,
-    "lon": -81.0035716,
-    "address": null,
-    "source": "osm"
-  },
-  {
     "id": 13120502864,
     "name": "Sweet Ridge Farms",
     "country": "Canada",
@@ -14525,19 +13819,6 @@
     "lat": 44.3382338,
     "lon": -77.5794353,
     "address": "Stirling Marmora Road 3346",
-    "source": "osm"
-  },
-  {
-    "id": 13139781518,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 46.4907178,
-    "lon": -81.001414,
-    "address": null,
     "source": "osm"
   },
   {
@@ -14748,19 +14029,6 @@
     "source": "osm"
   },
   {
-    "id": 13283901283,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": "Chatham",
-    "products": [],
-    "website": null,
-    "lat": 42.4320995,
-    "lon": -82.2181511,
-    "address": "St. Clair Street 791, N7M 5J7",
-    "source": "osm"
-  },
-  {
     "id": 13283901295,
     "name": "Sarah's Farm Market",
     "country": "Canada",
@@ -14823,19 +14091,6 @@
     "website": null,
     "lat": 53.740953,
     "lon": -112.8048737,
-    "address": null,
-    "source": "osm"
-  },
-  {
-    "id": 13356550266,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.87413,
-    "lon": -79.7294445,
     "address": null,
     "source": "osm"
   },
@@ -16387,19 +15642,6 @@
     "source": "osm"
   },
   {
-    "id": 528200979,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 45.4778719,
-    "lon": -75.5148135,
-    "address": "Place-d'Orléans Drive 110",
-    "source": "osm"
-  },
-  {
     "id": 531365786,
     "name": "Henry of Pelham",
     "country": "Canada",
@@ -16644,32 +15886,6 @@
     "lat": 51.0319299,
     "lon": -114.0712029,
     "address": "4 Street SW 2310, T2S 1X2",
-    "source": "osm"
-  },
-  {
-    "id": 573225419,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 45.3451961,
-    "lon": -75.7312567,
-    "address": "Merivale Road 1642",
-    "source": "osm"
-  },
-  {
-    "id": 583062302,
-    "name": "Wine Rack",
-    "country": "Canada",
-    "region": "Ontario",
-    "municipality": null,
-    "products": [],
-    "website": null,
-    "lat": 43.8807327,
-    "lon": -78.8820229,
-    "address": null,
     "source": "osm"
   },
   {
